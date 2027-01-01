@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
+  Activity,
   AlertTriangle,
   BarChart3,
   Bus,
@@ -41,20 +42,13 @@ interface NavGroup {
   roles: (UserRole | 'all')[];
 }
 
-const ROLE_LABELS: Record<UserRole, string> = {
-  driver: 'Driver',
-  mechanic: 'Mechanic',
-  manager: 'Manager',
-  route_planner: 'Route Planner',
-};
-
 export function AppShell() {
   const navigate = useNavigate();
   const location = useLocation();
   const { mode, setMode, fontScale, decreaseFont, resetFont, increaseFont } = useTheme();
   const { lang, setLang, t } = useLanguage();
   const p = PLAIN[lang];
-  const { role, setRole } = useRole();
+  const { role, setRole, selectedBusId, setSelectedBusId } = useRole();
   const { selectedDay, setSelectedDay, availableDays, isLoading } = useSelectedDay();
   const healthQuery = useHealth();
   const incidentsQuery = useIncidents(undefined, 15_000);
@@ -64,73 +58,116 @@ export function AppShell() {
   const [a11yOpen, setA11yOpen] = useState(false);
   const [tourOpen, setTourOpen] = useState(false);
 
-  const isDriverView = role === 'driver' || location.pathname === '/report';
+  const isLanding = location.pathname === '/';
+  // Show safety banner ONLY inside Driver pages — NEVER on the landing page!
+  const isDriverView = !isLanding && (role === 'driver' || location.pathname === '/report');
+  const onRoutesSection = location.pathname.startsWith('/routes');
+  const showModuleToggle = !isLanding && (role === 'manager' || role === 'mechanic');
 
   // Auto-open coach tour on first visit for each role
   useEffect(() => {
-    if (!role) return;
+    if (!role || isLanding) return;
     const key = `fleet-tour-seen-${role}`;
     if (!window.localStorage.getItem(key)) {
       setTourOpen(true);
       window.localStorage.setItem(key, '1');
     }
-  }, [role]);
+  }, [role, isLanding]);
+
+  const ROLE_LABELS: Record<UserRole, string> = {
+    driver: p.roleDriver,
+    mechanic: p.roleMechanic,
+    manager: p.roleManager,
+    route_planner: p.roleRoutePlanner,
+  };
 
   const canSee = (allowed: (UserRole | 'all')[]) => {
     if (!role) return allowed.includes('all');
     return allowed.includes('all') || allowed.includes(role);
   };
 
-  // Exact left sidebar order requested:
-  // Today, Fleet Health (Buses to check, All buses), Routes,
-  // Incidents (Report, Open incidents), Reports (Model results, Governance), Help
-  const navGroups: NavGroup[] = [
+  // Dedicated bus-scoped sidebar for Driver
+  const driverNavGroups: NavGroup[] = [
+    ...(selectedBusId
+      ? [
+          {
+            id: 'my-bus',
+            label: `My Bus (${selectedBusId})`,
+            to: `/buses/${encodeURIComponent(selectedBusId)}`,
+            icon: Bus,
+            roles: ['driver'] as (UserRole | 'all')[],
+          },
+          {
+            id: 'my-route',
+            label: 'My Route',
+            to: `/routes?bus=${encodeURIComponent(selectedBusId)}`,
+            icon: MapPin,
+            roles: ['driver'] as (UserRole | 'all')[],
+          },
+        ]
+      : []),
+    {
+      id: 'report',
+      label: p.navReport,
+      to: '/report',
+      icon: FileWarning,
+      roles: ['driver'],
+    },
+    {
+      id: 'help',
+      label: p.navHelp,
+      to: '/help',
+      icon: HelpCircle,
+      roles: ['driver'],
+    },
+  ];
+
+  // Unified sidebar for Mechanic & Manager (plus Route Planner fallback)
+  const staffNavGroups: NavGroup[] = [
     {
       id: 'today',
-      label: 'Today',
+      label: p.navToday,
       to: '/today',
       icon: Home,
       roles: ['all'],
     },
     {
       id: 'fleet-health',
-      label: 'Fleet Health',
+      label: p.navFleetHealth,
       icon: Wrench,
-      roles: ['mechanic', 'manager'],
+      roles: ['mechanic', 'manager', 'route_planner'],
       children: [
-        { to: '/overview', label: 'Buses to check', icon: LayoutDashboard },
-        { to: '/buses', label: 'All buses', icon: Bus },
+        { to: '/overview', label: p.navBusesToCheck, icon: LayoutDashboard },
+        { to: '/buses', label: p.navAllBuses, icon: Bus },
       ],
     },
     {
       id: 'routes',
-      label: 'Routes',
+      label: p.navRoutes,
       to: '/routes',
       icon: MapPin,
-      roles: ['manager', 'route_planner'],
+      roles: ['manager', 'mechanic', 'route_planner'],
     },
     {
       id: 'incidents',
-      label: 'Incidents',
+      label: p.navIncidents,
       icon: Siren,
-      roles: ['driver', 'mechanic', 'manager'],
+      roles: ['mechanic', 'manager'],
       children:
-        role === 'driver'
-          ? [{ to: '/report', label: 'Report', icon: FileWarning }]
-          : role === 'mechanic'
+        role === 'mechanic'
           ? [
               {
                 to: '/incidents',
-                label: 'Open incidents',
+                label: p.navOpenIncidents,
                 icon: Siren,
                 badge: openIncidentCount,
               },
             ]
           : [
-              { to: '/report', label: 'Report', icon: FileWarning },
+              { to: '/report', label: p.navReport, icon: FileWarning },
               {
                 to: '/incidents',
-                label: 'Open incidents',
+                label: p.navOpenIncidents,
                 icon: Siren,
                 badge: openIncidentCount,
               },
@@ -138,16 +175,13 @@ export function AppShell() {
     },
     {
       id: 'reports',
-      label: 'Reports',
+      label: p.navReports,
       icon: BarChart3,
       roles: ['manager', 'route_planner'],
-      children:
-        role === 'route_planner'
-          ? [{ to: '/governance', label: 'Governance', icon: ShieldCheck }]
-          : [
-              { to: '/model', label: 'Model results', icon: BarChart3 },
-              { to: '/governance', label: 'Governance', icon: ShieldCheck },
-            ],
+      children: [
+        { to: '/model', label: p.navModelResults, icon: BarChart3 },
+        { to: '/governance', label: p.navGovernance, icon: ShieldCheck },
+      ],
     },
     {
       id: 'help',
@@ -158,23 +192,25 @@ export function AppShell() {
     },
   ];
 
-  const visibleGroups = navGroups.filter((g) => canSee(g.roles));
+  const visibleGroups =
+    role === 'driver' ? driverNavGroups : staffNavGroups.filter((g) => canSee(g.roles));
 
   const handleChangeRole = () => {
     setRole(null);
+    setSelectedBusId(null);
     navigate('/');
   };
 
   const modelVersion = healthQuery.data?.model_version ?? '—';
   const trainedAt = healthQuery.data?.trained_at_utc ?? '—';
   const largeTextClass = role === 'driver' || role === 'mechanic' ? 'text-[18px]' : '';
-  const showSidebar = role !== null || location.pathname !== '/';
+  const showSidebar = !isLanding;
 
   return (
     <div className="min-h-screen flex flex-col bg-bg text-body dark:bg-slate-950 dark:text-slate-100">
       {/* Top Accessibility Bar */}
       <div className="bg-slate-100 dark:bg-slate-900 border-b border-slate-300 dark:border-slate-800 px-4 py-1.5 text-xs">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div className="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <a
             href="#main-content"
             className="font-semibold text-primary dark:text-indigo-300 hover:underline focus:outline-none"
@@ -279,31 +315,67 @@ export function AppShell() {
 
       {/* Header landmark */}
       <header role="banner" className="bg-bg dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-          <Link to="/" className="flex items-center gap-2.5 min-w-0">
-            <BusWheelLogo className="w-9 h-9 shrink-0" />
-            <div className="min-w-0">
-              <div className="text-sm sm:text-base font-bold leading-tight truncate text-primary dark:text-slate-100">
-                {t.appTitle}
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-4 min-w-0">
+            <Link to="/" className="flex items-center gap-2.5 min-w-0 shrink-0">
+              <BusWheelLogo className="w-9 h-9 shrink-0" />
+              <div className="min-w-0">
+                <div className="text-sm sm:text-base font-bold leading-tight truncate text-primary dark:text-slate-100">
+                  {t.appTitle}
+                </div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-400 truncate flex items-center gap-1">
+                  <Bus className="w-3 h-3 shrink-0" aria-hidden="true" />
+                  <span>
+                    {role && !isLanding
+                      ? `${ROLE_LABELS[role]}${selectedBusId && role === 'driver' ? ` · ${selectedBusId}` : ''}`
+                      : t.appSubtitle}
+                  </span>
+                </div>
               </div>
-              <div className="text-[11px] text-slate-600 dark:text-slate-400 truncate flex items-center gap-1">
-                <Bus className="w-3 h-3 shrink-0" aria-hidden="true" />
-                <span>
-                  {role ? `${ROLE_LABELS[role]} · Fleet Health & Routes` : 'Choose your role'}
-                </span>
+            </Link>
+
+            {/* Top-left [ Fleet Health | Route Engine ] toggle for Manager & Mechanic */}
+            {showModuleToggle && (
+              <div
+                role="navigation"
+                aria-label="Module switcher"
+                className="hidden sm:inline-flex items-center rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-1 gap-1"
+              >
+                <Link
+                  to="/overview"
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
+                    !onRoutesSection
+                      ? 'bg-primary text-white shadow-xs'
+                      : 'text-slate-700 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700'
+                  }`}
+                >
+                  <Activity className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>{p.moduleFleetHealth}</span>
+                </Link>
+                <Link
+                  to="/routes"
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
+                    onRoutesSection
+                      ? 'bg-emerald-600 text-white shadow-xs'
+                      : 'text-slate-700 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-700'
+                  }`}
+                >
+                  <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>{p.moduleRouteEngine}</span>
+                </Link>
               </div>
-            </div>
-          </Link>
+            )}
+          </div>
 
           <div className="flex items-center gap-2 lg:gap-3 shrink-0">
-            {role && (
+            {!isLanding && role && (
               <button
                 type="button"
                 onClick={handleChangeRole}
                 className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold hover:bg-primary-tint dark:hover:bg-slate-800 whitespace-nowrap"
               >
                 <RefreshCw className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>{p.changeRole}</span>
+                <span>{role === 'driver' ? 'Switch bus / role' : p.changeRole}</span>
               </button>
             )}
 
@@ -317,30 +389,32 @@ export function AppShell() {
               ?
             </button>
 
-            <label className="inline-flex items-center gap-1 text-xs text-slate-700 dark:text-slate-300">
-              <Calendar className="w-4 h-4 text-slate-500" aria-hidden="true" />
-              <span className="sr-only">{t.dayLabel}</span>
-              <select
-                value={selectedDay ?? ''}
-                disabled={isLoading || availableDays.length === 0}
-                onChange={(e) => setSelectedDay(Number(e.target.value))}
-                className="rounded-lg border border-slate-300 dark:border-slate-700 bg-bg dark:bg-slate-800 px-2 py-1.5 text-xs font-semibold"
-              >
-                {availableDays.length === 0 ? (
-                  <option value="">...</option>
-                ) : (
-                  availableDays.map((d) => (
-                    <option key={d} value={d}>
-                      {t.dayLabel} {d}
-                    </option>
-                  ))
-                )}
-              </select>
-            </label>
+            {!isLanding && (
+              <label className="inline-flex items-center gap-1 text-xs text-slate-700 dark:text-slate-300">
+                <Calendar className="w-4 h-4 text-slate-500" aria-hidden="true" />
+                <span className="sr-only">{t.dayLabel}</span>
+                <select
+                  value={selectedDay ?? ''}
+                  disabled={isLoading || availableDays.length === 0}
+                  onChange={(e) => setSelectedDay(Number(e.target.value))}
+                  className="rounded-lg border border-slate-300 dark:border-slate-700 bg-bg dark:bg-slate-800 px-2 py-1.5 text-xs font-semibold"
+                >
+                  {availableDays.length === 0 ? (
+                    <option value="">...</option>
+                  ) : (
+                    availableDays.map((d) => (
+                      <option key={d} value={d}>
+                        {t.dayLabel} {d}
+                      </option>
+                    ))
+                  )}
+                </select>
+              </label>
+            )}
           </div>
         </div>
 
-        {/* Safety banner shown on every driver page */}
+        {/* Safety banner shown ONLY inside Driver views (never on landing page!) */}
         {isDriverView && (
           <div
             role="alert"
@@ -353,7 +427,7 @@ export function AppShell() {
       </header>
 
       {/* Body: Left Sidebar + Main */}
-      <div className="flex-1 flex max-w-7xl w-full mx-auto">
+      <div className="flex-1 flex max-w-[1600px] w-full mx-auto">
         {showSidebar && (
           <aside
             aria-label="Sidebar navigation"
@@ -439,7 +513,7 @@ export function AppShell() {
 
       {/* Footer landmark */}
       <footer role="contentinfo" className="bg-primary text-white mt-auto">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs">
           <div className="space-y-1">
             <p className="font-medium">
               {t.footerModelVersion}: <span className="font-mono">{modelVersion}</span> ·{' '}
@@ -460,7 +534,7 @@ export function AppShell() {
               className="inline-flex items-center gap-1 underline underline-offset-2 hover:text-indigo-200 font-medium"
             >
               <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Model results</span>
+              <span>{p.navModelResults}</span>
             </Link>
             <Link
               to="/governance"

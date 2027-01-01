@@ -79,6 +79,12 @@ export interface FleetRiskItem {
   top_reason_2: string;
   top_reason_3: string;
   delta: number | null;
+  gtfs_route_id?: string;
+  route_short_name?: string;
+  route_long_name?: string;
+  first_departure_time?: string;
+  stops_count?: number;
+  bus_daily_trips?: number;
 }
 
 export interface FleetRiskResponse {
@@ -583,4 +589,148 @@ export interface OpsModelReportsResponse {
   fuel_report_md: string;
   oil_report_md: string;
   data_note: string;
+}
+
+/* ---------- Vijayawada GTFS & Live Anonymous Passenger Counts ---------- */
+
+export interface GtfsSummaryResponse {
+  source: string;
+  source_label: string;
+  routes_count: number;
+  stops_count: number;
+  trips_count: number;
+  stop_times_count: number;
+  shapes_points: number;
+  demand_weight_source: string;
+  trip_purpose_shares: Record<string, number>;
+}
+
+export interface GtfsRouteItem {
+  route_id: string;
+  route_short_name: string;
+  route_long_name: string;
+  trips_count: number;
+  stops_count?: number;
+  length_km?: number;
+  assigned_buses?: string[];
+  assigned_bus_count?: number;
+}
+
+export interface GtfsRoutesResponse {
+  source: string;
+  total: number;
+  items: GtfsRouteItem[];
+}
+
+export interface TrafficPrediction {
+  hour: number;
+  minute: number;
+  weekend: boolean;
+  length_km: number;
+  stop_count: number;
+  avg_speed_kmph: number;
+  predicted_duration_min: number;
+  free_flow_min: number;
+  traffic_delay_min: number;
+  delay_ratio: number;
+  traffic_level: 'Free flow' | 'Moderate traffic' | 'Heavy traffic' | string;
+  reason: string;
+  label?: string;
+}
+
+export interface GtfsStopItem {
+  stop_id: string;
+  stop_name: string;
+  lat: number | null;
+  lon: number | null;
+  demand_weight: number;
+  stop_category: string;
+  scheduled_time?: string;
+}
+
+export interface GtfsBusAllocation {
+  bus_id: string;
+  osm_route_id: string;
+  gtfs_route_id: string;
+  gtfs_short_name: string;
+  gtfs_long_name: string;
+  stops_count: number;
+  length_km: number;
+  route_total_trips: number;
+  bus_daily_trips: number;
+  first_departure_time: string;
+  seats: number;
+  depot: string;
+}
+
+export interface GtfsRouteDetailResponse {
+  route_id: string;
+  route_short_name: string;
+  route_long_name: string;
+  trips_count: number;
+  stops_count: number;
+  length_km: number;
+  shape_points: [number, number][];
+  stops: GtfsStopItem[];
+  departures: string[];
+  assigned_buses: GtfsBusAllocation[];
+  traffic: TrafficPrediction;
+  hourly_traffic: TrafficPrediction[];
+  passengers: {
+    peak_occupancy: number;
+    peak_load_pct: number;
+    crowding: CrowdingBand;
+    total_boardings: number;
+    period: string;
+  };
+}
+
+export interface BusSyncedResponse extends GtfsBusAllocation {
+  all_stops_count: number;
+  stops_preview: GtfsStopItem[];
+  traffic: TrafficPrediction;
+  compare_3pm: TrafficPrediction;
+  compare_6pm: TrafficPrediction;
+  hourly_traffic: TrafficPrediction[];
+  live_passengers: {
+    peak_occupancy: number;
+    peak_load_pct: number;
+    crowding: CrowdingBand;
+    total_boardings: number;
+    period: string;
+  };
+}
+
+export type CrowdingBand = 'Seats available' | 'Busy' | 'Full' | 'Overcrowded';
+
+export interface LiveBusPassenger {
+  bus_id: string;
+  route_id: string;
+  current_stop: string;
+  boarded: number;
+  alighted: number;
+  occupancy: number;
+  seats: number;
+  load_pct: number;
+  crowding: CrowdingBand;
+}
+
+export interface LiveRoutePassengerSummary {
+  route_id: string;
+  active_buses: number;
+  avg_occupancy: number;
+  avg_load_pct: number;
+  crowding: CrowdingBand;
+  overcrowded_buses: number;
+}
+
+export interface LivePassengersResponse {
+  timestamp: string;
+  hour: number;
+  minute: number;
+  weekend: boolean;
+  period: string;
+  buses: LiveBusPassenger[];
+  route_summary: LiveRoutePassengerSummary[];
+  overcrowded_routes: string[];
 }

@@ -1,11 +1,44 @@
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { AlertTriangle, Check, Download, MapPin, X } from 'lucide-react';
-import { apiClient, useDecideRoute, useFleetOpsSummary, useRoutes, useSuggestions } from '../api';
+import {
+  AlertTriangle,
+  Bus,
+  Check,
+  Clock,
+  Download,
+  MapPin,
+  Search,
+  X,
+} from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Cell,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from 'recharts';
+import {
+  apiClient,
+  useBusSynced,
+  useDecideRoute,
+  useFleetOpsSummary,
+  useGtfsRouteDetail,
+  useGtfsRoutes,
+  useRoutes,
+  useSuggestions,
+} from '../api';
 import { Card } from '../components/Card';
 import { ErrorState } from '../components/ErrorState';
+import { LivePassengersPanel } from '../components/LivePassengersPanel';
 import { Skeleton } from '../components/Skeleton';
+import { useLanguage } from '../context/LanguageContext';
+import { useRole } from '../context/RoleContext';
+import { PLAIN } from '../i18n/plain';
 import {
   calculateTripPlan,
   defaultSpeedForRoute,
@@ -21,11 +54,12 @@ import type {
 
 const INK = '#14171c';
 const ROUTE_BLUE = '#257de0';
+const GTFS_GREEN = '#059669';
 const SUG_ORANGE = '#f47230';
 const GREY_STOP = '#7d8694';
 const RED_NONE = '#d23334';
 
-type RoutesTab = 'with' | 'without';
+type RoutesTab = 'with' | 'without' | 'gtfs';
 type WithoutList = 'new' | 'places' | 'roads';
 type FormKind = 'Accepted with edits' | 'Rejected' | null;
 
@@ -37,16 +71,32 @@ function escapeHtml(raw: string): string {
 }
 
 export function RoutesPage() {
+  const { lang } = useLanguage();
+  const { role, selectedBusId } = useRole();
+  const p = PLAIN[lang];
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialGtfs = searchParams.get('gtfs');
+  const busParam = searchParams.get('bus') || (role === 'driver' ? selectedBusId : null);
+  const isDriverScoped = Boolean(busParam) && role === 'driver';
+  const driverSyncedQuery = useBusSynced(isDriverScoped ? busParam! : undefined, 15, false);
+  const driverGtfsId = driverSyncedQuery.data?.gtfs_route_id ?? null;
+
   const routesQuery = useRoutes();
   const suggestionsQuery = useSuggestions();
   const opsSummaryQuery = useFleetOpsSummary();
   const decideMutation = useDecideRoute();
+
   const healthySpareCount = opsSummaryQuery.data?.healthy_spare_buses.length ?? 0;
   const fleetAvgLPerKm = opsSummaryQuery.data?.fleet_avg_l_per_km ?? 1.07;
 
-  const [tab, setTab] = useState<RoutesTab>('with');
+  const [tab, setTab] = useState<RoutesTab>(initialGtfs ? 'gtfs' : 'with');
   const [withoutList, setWithoutList] = useState<WithoutList>('new');
   const [selectedRouteId, setSelectedRouteId] = useState<string | null>(null);
+  const [selectedGtfsId, setSelectedGtfsId] = useState<string | null>(initialGtfs);
+  const [gtfsSearch, setGtfsSearch] = useState('');
+  const [trafficHour, setTrafficHour] = useState(15);
+  const [trafficWeekend, setTrafficWeekend] = useState(false);
+
   const [openSugId, setOpenSugId] = useState<{ with: string | null; without: string | null }>({
     with: null,
     without: null,
@@ -63,7 +113,13 @@ export function RoutesPage() {
   const [hours, setHours] = useState<number>(16);
   const [everyMin, setEveryMin] = useState<number>(15);
 
-  const mapContainerRef = useRef<HTMLDivElement | null>(null);
+  const gtfsRoutesQuery = useGtfsRoutes(gtfsSearch, 400);
+  const gtfsDetailQuery = useGtfsRouteDetail(selectedGtfsId, trafficHour, trafficWeekend);
+  const gtfsDetail = gtfsDetailQuery.data;
+
+  // Bulletproof Leaflet map lifecycle (callback ref + StrictMode-safe + ResizeObserver)
+  const [mapEl, setMapEl] = useState<HTMLDivElement | null>(null);
+  const [mapReady, setMapReady] = useState(false);
   const mapRef = useRef<L.Map | null>(null);
   const baseLayerRef = useRef<L.LayerGroup | null>(null);
   const overlayLayerRef = useRef<L.LayerGroup | null>(null);
@@ -77,14 +133,35 @@ export function RoutesPage() {
   );
   const withSuggestions = useMemo(() => sugs.filter((s) => isInTab(s, 'with')), [sugs]);
   const nonePlaces = useMemo(
-    () => (net ? net.places.filter((p) => p.group === 'none') : []),
+    () => (net ? net.places.filter((pItem) => pItem.group === 'none') : []),
     [net]
   );
-  const activeSugId = openSugId[tab];
+  const activeSugId = tab === 'gtfs' ? null : openSugId[tab];
   const activeSug = useMemo(
     () => sugs.find((s) => s.id === activeSugId) ?? null,
     [sugs, activeSugId]
   );
+
+  // Sync URL ?gtfs=... param or Driver's assigned bus route into state
+  useEffect(() => {
+    if (isDriverScoped && driverGtfsId) {
+      setSelectedGtfsId(driverGtfsId);
+      setTab('gtfs');
+      return;
+    }
+    const param = searchParams.get('gtfs');
+    if (param) {
+      setSelectedGtfsId(param);
+      setTab('gtfs');
+    }
+  }, [searchParams, isDriverScoped, driverGtfsId]);
+
+  const selectGtfsRoute = (rid: string) => {
+    setSelectedGtfsId(rid);
+    setTab('gtfs');
+    setSearchParams({ gtfs: rid });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   const calcItem = useMemo(() => {
     if (!net) return null;
@@ -102,23 +179,22 @@ export function RoutesPage() {
     [calcKm, speedKmh, restMin, hours, everyMin]
   );
 
-  // Sync default speed when calcItem changes
   useEffect(() => {
     if (calcItem?.length_km != null) {
       setSpeedKmh(defaultSpeedForRoute(calcItem.length_km));
     }
   }, [calcItem?.length_km, calcId]);
 
-  // Initialise Leaflet map once container mounts and data arrives
+  // Initialize Leaflet map strictly when DOM node is attached (works in React 18 StrictMode)
   useEffect(() => {
-    if (!mapContainerRef.current || mapRef.current || !net) return;
-    const map = L.map(mapContainerRef.current, {
+    if (!mapEl) return;
+    const map = L.map(mapEl, {
       zoomSnap: 0.25,
       scrollWheelZoom: false,
-      preferCanvas: true,
+      preferCanvas: false,
     });
     map.attributionControl.setPrefix('Leaflet');
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18,
       attribution: '© OpenStreetMap contributors',
     }).addTo(map);
@@ -126,21 +202,31 @@ export function RoutesPage() {
     baseLayerRef.current = L.layerGroup().addTo(map);
     overlayLayerRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
+    setMapReady(true);
+
+    const resizeObs = new ResizeObserver(() => {
+      map.invalidateSize();
+    });
+    resizeObs.observe(mapEl);
+    const t = window.setTimeout(() => map.invalidateSize(), 150);
 
     return () => {
+      window.clearTimeout(t);
+      resizeObs.disconnect();
       map.remove();
       mapRef.current = null;
       baseLayerRef.current = null;
       overlayLayerRef.current = null;
+      setMapReady(false);
     };
-  }, [net]);
+  }, [mapEl]);
 
-  // Redraw map layers whenever state changes
+  // Draw map layers whenever data/tab/selection changes
   useEffect(() => {
     const map = mapRef.current;
     const base = baseLayerRef.current;
     const overlay = overlayLayerRef.current;
-    if (!map || !base || !overlay || !net) return;
+    if (!mapReady || !map || !base || !overlay || !net) return;
 
     base.clearLayers();
     overlay.clearLayers();
@@ -155,145 +241,184 @@ export function RoutesPage() {
         permanent,
       });
 
-    const chosen = net.routes.filter(
-      (r) =>
-        tab === 'with' &&
-        (r.route_id === selectedRouteId || activeSug?.routes.includes(r.route_id))
-    );
     const look: L.LatLngExpression[] = [];
 
-    if (tab === 'without') {
-      if (net.road_lines.stop?.length) {
-        L.polyline(net.road_lines.stop as L.LatLngExpression[][], {
-          color: GREY_STOP,
-          weight: 1.5,
-          opacity: 0.8,
-          interactive: false,
-        }).addTo(base);
-      }
-      if (net.road_lines.none?.length) {
-        L.polyline(net.road_lines.none as L.LatLngExpression[][], {
-          color: RED_NONE,
+    if (tab === 'gtfs') {
+      // Faint context OSM routes
+      for (const r of net.routes) {
+        L.polyline(r.lines as L.LatLngExpression[][], {
+          color: ROUTE_BLUE,
           weight: 2,
-          opacity: activeSug || selectedSpot ? 0.45 : 0.9,
+          opacity: 0.25,
           interactive: false,
         }).addTo(base);
       }
-    }
 
-    for (const r of net.routes) {
-      L.polyline(r.lines as L.LatLngExpression[][], {
-        color: ROUTE_BLUE,
-        weight: chosen.includes(r) ? 6 : 3,
-        opacity: chosen.length && !chosen.includes(r) ? 0.35 : 1,
-        interactive: false,
-      }).addTo(base);
-    }
-
-    if (tab === 'with') {
-      for (const r of chosen.length ? chosen : net.routes) {
-        for (const [name, lat, lon] of r.stops) {
-          tip(dot([lat, lon], 5, '#fff', ROUTE_BLUE), name).addTo(overlay);
+      if (gtfsDetail) {
+        if (gtfsDetail.shape_points.length >= 2) {
+          L.polyline(gtfsDetail.shape_points as L.LatLngExpression[], {
+            color: '#fff',
+            weight: 9,
+            interactive: false,
+          }).addTo(overlay);
+          L.polyline(gtfsDetail.shape_points as L.LatLngExpression[], {
+            color: GTFS_GREEN,
+            weight: 5,
+            interactive: false,
+          }).addTo(overlay);
+          look.push(...(gtfsDetail.shape_points as L.LatLngExpression[]));
         }
-      }
-      if (chosen.length) {
-        look.push(...(chosen.flatMap((r) => r.lines.flat()) as L.LatLngExpression[]));
+        gtfsDetail.stops.forEach((st, idx) => {
+          if (st.lat == null || st.lon == null) return;
+          const isEnd = idx === 0 || idx === gtfsDetail.stops.length - 1;
+          tip(
+            dot([st.lat, st.lon], isEnd ? 7 : 4.5, isEnd ? GTFS_GREEN : '#fff', isEnd ? INK : GTFS_GREEN),
+            `${idx + 1}. ${st.stop_name}${st.scheduled_time ? ` (${st.scheduled_time})` : ''}`,
+            isEnd
+          ).addTo(overlay);
+          if (!gtfsDetail.shape_points.length) {
+            look.push([st.lat, st.lon]);
+          }
+        });
       } else {
-        look.push(
-          ...(net.routes
-            .filter((r) => r.length_km < 25)
-            .flatMap((r) => r.lines.flat()) as L.LatLngExpression[])
-        );
+        look.push(...(net.routes.flatMap((r) => r.lines.flat()) as L.LatLngExpression[]));
       }
     } else {
-      for (const at of net.stops) {
-        L.circleMarker(at as L.LatLngExpression, {
-          radius: 2,
-          stroke: false,
-          fillColor: INK,
-          fillOpacity: 1,
+      const chosen = net.routes.filter(
+        (r) =>
+          tab === 'with' &&
+          (r.route_id === selectedRouteId || activeSug?.routes.includes(r.route_id))
+      );
+
+      if (tab === 'without') {
+        if (net.road_lines.stop?.length) {
+          L.polyline(net.road_lines.stop as L.LatLngExpression[][], {
+            color: GREY_STOP,
+            weight: 1.5,
+            opacity: 0.8,
+            interactive: false,
+          }).addTo(base);
+        }
+        if (net.road_lines.none?.length) {
+          L.polyline(net.road_lines.none as L.LatLngExpression[][], {
+            color: RED_NONE,
+            weight: 2,
+            opacity: activeSug || selectedSpot ? 0.45 : 0.9,
+            interactive: false,
+          }).addTo(base);
+        }
+      }
+
+      for (const r of net.routes) {
+        L.polyline(r.lines as L.LatLngExpression[][], {
+          color: ROUTE_BLUE,
+          weight: chosen.includes(r) ? 6 : 3,
+          opacity: chosen.length && !chosen.includes(r) ? 0.35 : 1,
           interactive: false,
         }).addTo(base);
       }
-      for (const p of nonePlaces) {
-        tip(
-          dot([p.lat, p.lon], 5.5, RED_NONE),
-          `${p.name}: ${p.stop_km.toFixed(1)} km to a stop`
-        ).addTo(overlay);
-      }
-      if (!activeSug && !selectedSpot) {
-        look.push(...net.places.map((p) => [p.lat, p.lon] as L.LatLngExpression));
-      }
-    }
 
-    if (activeSug) {
-      if (activeSug.path && activeSug.path.length > 0) {
-        L.polyline(activeSug.path as L.LatLngExpression[], {
-          color: '#fff',
-          weight: 11,
-          interactive: false,
-        }).addTo(overlay);
-        L.polyline(activeSug.path as L.LatLngExpression[], {
-          color: SUG_ORANGE,
-          weight: 6,
-          interactive: false,
-        }).addTo(overlay);
-        tip(
-          dot(activeSug.path[0] as L.LatLngExpression, 7, INK),
-          activeSug.kind === 'Extend' ? `${activeSug.routes[0]} ends here` : 'Start',
-          true
-        ).addTo(overlay);
-        look.splice(
-          0,
-          look.length,
-          ...(activeSug.path as L.LatLngExpression[]),
-          ...activeSug.places.map((p) => [p[1], p[2]] as L.LatLngExpression)
-        );
+      if (tab === 'with') {
+        for (const r of chosen.length ? chosen : net.routes) {
+          for (const [name, lat, lon] of r.stops) {
+            tip(dot([lat, lon], 5, '#fff', ROUTE_BLUE), name).addTo(overlay);
+          }
+        }
+        if (chosen.length) {
+          look.push(...(chosen.flatMap((r) => r.lines.flat()) as L.LatLngExpression[]));
+        } else {
+          look.push(
+            ...(net.routes
+              .filter((r) => r.length_km < 25)
+              .flatMap((r) => r.lines.flat()) as L.LatLngExpression[])
+          );
+        }
       } else {
-        look.splice(
-          0,
-          look.length,
-          ...activeSug.places.map((p) => [p[1], p[2]] as L.LatLngExpression)
-        );
+        for (const at of net.stops) {
+          L.circleMarker(at as L.LatLngExpression, {
+            radius: 2,
+            stroke: false,
+            fillColor: INK,
+            fillOpacity: 1,
+            interactive: false,
+          }).addTo(base);
+        }
+        for (const pItem of nonePlaces) {
+          tip(
+            dot([pItem.lat, pItem.lon], 5.5, RED_NONE),
+            `${pItem.name}: ${pItem.stop_km.toFixed(1)} km to a stop`
+          ).addTo(overlay);
+        }
+        if (!activeSug && !selectedSpot) {
+          look.push(...net.places.map((pItem) => [pItem.lat, pItem.lon] as L.LatLngExpression));
+        }
       }
-      activeSug.places.forEach(([name, lat, lon]) => {
-        tip(
-          dot([lat, lon], 7, SUG_ORANGE, INK),
-          name,
-          activeSug.places.length < 5
-        ).addTo(overlay);
-      });
-    }
 
-    if (selectedSpot) {
-      if ('lines' in selectedSpot && selectedSpot.lines?.length) {
-        L.polyline(selectedSpot.lines as L.LatLngExpression[][], {
-          color: INK,
-          weight: 6,
-          interactive: false,
-        }).addTo(overlay);
-        look.push(...(selectedSpot.lines.flat() as L.LatLngExpression[]));
-      } else if ('lat' in selectedSpot) {
-        tip(
-          dot([selectedSpot.lat, selectedSpot.lon], 9, RED_NONE, INK),
-          `${selectedSpot.name}: ${selectedSpot.stop_km.toFixed(1)} km to a stop`,
-          true
-        ).addTo(overlay);
-        look.push([selectedSpot.lat, selectedSpot.lon]);
+      if (activeSug) {
+        if (activeSug.path && activeSug.path.length > 0) {
+          L.polyline(activeSug.path as L.LatLngExpression[], {
+            color: '#fff',
+            weight: 11,
+            interactive: false,
+          }).addTo(overlay);
+          L.polyline(activeSug.path as L.LatLngExpression[], {
+            color: SUG_ORANGE,
+            weight: 6,
+            interactive: false,
+          }).addTo(overlay);
+          tip(
+            dot(activeSug.path[0] as L.LatLngExpression, 7, INK),
+            activeSug.kind === 'Extend' ? `${activeSug.routes[0]} ends here` : 'Start',
+            true
+          ).addTo(overlay);
+          look.splice(
+            0,
+            look.length,
+            ...(activeSug.path as L.LatLngExpression[]),
+            ...activeSug.places.map((pt) => [pt[1], pt[2]] as L.LatLngExpression)
+          );
+        } else {
+          look.splice(
+            0,
+            look.length,
+            ...activeSug.places.map((pt) => [pt[1], pt[2]] as L.LatLngExpression)
+          );
+        }
+        activeSug.places.forEach(([name, lat, lon]) => {
+          tip(
+            dot([lat, lon], 7, SUG_ORANGE, INK),
+            name,
+            activeSug.places.length < 5
+          ).addTo(overlay);
+        });
+      }
+
+      if (selectedSpot) {
+        if ('lines' in selectedSpot && selectedSpot.lines?.length) {
+          L.polyline(selectedSpot.lines as L.LatLngExpression[][], {
+            color: INK,
+            weight: 6,
+            interactive: false,
+          }).addTo(overlay);
+          look.push(...(selectedSpot.lines.flat() as L.LatLngExpression[]));
+        } else if ('lat' in selectedSpot) {
+          tip(
+            dot([selectedSpot.lat, selectedSpot.lon], 9, RED_NONE, INK),
+            `${selectedSpot.name}: ${selectedSpot.stop_km.toFixed(1)} km to a stop`,
+            true
+          ).addTo(overlay);
+          look.push([selectedSpot.lat, selectedSpot.lon]);
+        }
       }
     }
 
     map.invalidateSize();
     if (look.length > 0) {
-      map.fitBounds(L.latLngBounds(look), { padding: [40, 40], maxZoom: 14, animate: false });
+      map.fitBounds(L.latLngBounds(look), { padding: [36, 36], maxZoom: 14, animate: false });
     }
-  }, [net, tab, selectedRouteId, activeSug, selectedSpot, nonePlaces]);
+  }, [mapReady, net, tab, selectedRouteId, activeSug, selectedSpot, nonePlaces, gtfsDetail]);
 
-  const handleDecision = async (
-    id: string,
-    decision: RouteDecisionValue,
-    note = ''
-  ) => {
+  const handleDecision = async (id: string, decision: RouteDecisionValue, note = '') => {
     setFormError('');
     if ((decision === 'Accepted with edits' || decision === 'Rejected') && !note.trim()) {
       setFormError('Write a short note first.');
@@ -339,62 +464,72 @@ export function RoutesPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-primary dark:text-slate-100">
-            Routes
+            {isDriverScoped && busParam
+              ? `${busParam} — ${gtfsDetail ? `Route ${gtfsDetail.route_short_name}: ${gtfsDetail.route_long_name}` : 'Assigned Route'}`
+              : p.routesTitle}
           </h1>
           <p className="text-sm text-slate-600 dark:text-slate-400">
-            Real OpenStreetMap routes, stops, and coverage gaps. People make every decision.
+            {isDriverScoped
+              ? 'Showing only your assigned bus route, stops, departure timings, and traffic forecast.'
+              : p.routesSubtitle}
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        {!isDriverScoped && (
           <a
             href={apiClient.getRouteReportUrl()}
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-bg dark:bg-slate-900 text-sm font-semibold hover:bg-primary-tint dark:hover:bg-slate-800"
           >
             <Download className="w-4 h-4" aria-hidden="true" />
-            <span>Export accepted</span>
+            <span>{p.exportAccepted}</span>
           </a>
-        </div>
+        )}
       </div>
 
-      {/* Section tabs */}
-      <div
-        role="tablist"
-        aria-label="Routes sections"
-        className="inline-flex rounded-lg border border-slate-300 dark:border-slate-700 overflow-hidden bg-bg dark:bg-slate-900"
-      >
-        {(
-          [
-            ['with', 'Routes with buses'],
-            ['without', 'Routes without buses'],
-          ] as [RoutesTab, string][]
-        ).map(([value, label]) => (
-          <button
-            key={value}
-            type="button"
-            role="tab"
-            aria-selected={tab === value}
-            onClick={() => {
-              setTab(value);
-              setFormKind(null);
-              setFormError('');
-              setSelectedSpot(null);
-            }}
-            className={`px-4 py-2 text-sm font-semibold transition-colors ${
-              tab === value
-                ? 'bg-primary text-white'
-                : 'text-slate-700 dark:text-slate-300 hover:bg-primary-tint dark:hover:bg-slate-800'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
+      {/* Section tabs (hidden in Driver single-bus view) */}
+      {!isDriverScoped && (
+        <div
+          role="tablist"
+          aria-label="Routes sections"
+          className="inline-flex flex-wrap rounded-lg border border-slate-300 dark:border-slate-700 overflow-hidden bg-bg dark:bg-slate-900"
+        >
+          {(
+            [
+              ['with', p.routesTabWith],
+              ['without', p.routesTabWithout],
+              ['gtfs', p.routesTabGtfs],
+            ] as [RoutesTab, string][]
+          ).map(([value, label]) => (
+            <button
+              key={value}
+              type="button"
+              role="tab"
+              aria-selected={tab === value}
+              onClick={() => {
+                setTab(value);
+                setFormKind(null);
+                setFormError('');
+                setSelectedSpot(null);
+                if (value === 'gtfs' && !selectedGtfsId) {
+                  setSelectedGtfsId('301');
+                }
+              }}
+              className={`px-4 py-2 text-sm font-semibold transition-colors ${
+                tab === value
+                  ? 'bg-primary text-white'
+                  : 'text-slate-700 dark:text-slate-300 hover:bg-primary-tint dark:hover:bg-slate-800'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Main split: Left panel + Leaflet map */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div className="lg:col-span-5 space-y-4">
-          {tab === 'with' ? (
+          {tab === 'with' && (
             <>
               <Card className="p-4 space-y-3">
                 <h2 className="text-base font-bold">{net.routes.length} bus routes on the map</h2>
@@ -491,7 +626,9 @@ export function RoutesPage() {
                 ))}
               </div>
             </>
-          ) : (
+          )}
+
+          {tab === 'without' && (
             <Card className="p-4 space-y-4">
               <div>
                 <h2 className="text-base font-bold">Places where no bus was found</h2>
@@ -510,7 +647,8 @@ export function RoutesPage() {
                 <AlertTriangle className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0 mt-0.5" />
                 <span>
                   <strong>Check before deciding.</strong> OpenStreetMap has only {net.routes.length}{' '}
-                  of the city&apos;s bus routes, so a bus may already run to some of these places.
+                  of the city&apos;s bus routes, so switch to the <strong>All 331 GTFS routes</strong>{' '}
+                  tab to verify real coverage.
                 </span>
               </p>
 
@@ -552,8 +690,7 @@ export function RoutesPage() {
                 <div className="space-y-3">
                   <p className="text-xs text-slate-600 dark:text-slate-400">
                     {freshSuggestions.length} new routes would reach{' '}
-                    {freshSuggestions.reduce((n, s) => n + s.places.length, 0)} of these places. Each
-                    one starts at a bus stand and follows real roads.
+                    {freshSuggestions.reduce((n, s) => n + s.places.length, 0)} of these places.
                   </p>
                   {tabSuggestions.map((s) => (
                     <SuggestionCard
@@ -587,13 +724,14 @@ export function RoutesPage() {
 
               {withoutList === 'places' && (
                 <ol className="space-y-2 max-h-[420px] overflow-y-auto pr-1">
-                  {nonePlaces.map((p) => {
-                    const active = selectedSpot && 'lat' in selectedSpot && selectedSpot.name === p.name;
+                  {nonePlaces.map((pItem) => {
+                    const active =
+                      selectedSpot && 'lat' in selectedSpot && selectedSpot.name === pItem.name;
                     return (
-                      <li key={`${p.name}-${p.lat}-${p.lon}`}>
+                      <li key={`${pItem.name}-${pItem.lat}-${pItem.lon}`}>
                         <button
                           type="button"
-                          onClick={() => setSelectedSpot(active ? null : p)}
+                          onClick={() => setSelectedSpot(active ? null : pItem)}
                           className={`w-full text-left px-3 py-2 rounded-lg border text-sm transition-colors ${
                             active
                               ? 'border-risk-high bg-red-50 dark:bg-red-950/30'
@@ -601,13 +739,13 @@ export function RoutesPage() {
                           }`}
                         >
                           <div className="flex items-center justify-between gap-2">
-                            <span className="font-semibold">{p.name}</span>
+                            <span className="font-semibold">{pItem.name}</span>
                             <span className="text-xs font-bold tabular-nums text-risk-high">
-                              {p.stop_km.toFixed(1)} km
+                              {pItem.stop_km.toFixed(1)} km
                             </span>
                           </div>
                           <div className="text-xs text-slate-500">
-                            {p.kind.charAt(0).toUpperCase() + p.kind.slice(1)}. Distance to the
+                            {pItem.kind.charAt(0).toUpperCase() + pItem.kind.slice(1)}. Distance to
                             nearest mapped stop.
                           </div>
                         </button>
@@ -620,7 +758,8 @@ export function RoutesPage() {
               {withoutList === 'roads' && (
                 <ol className="space-y-2 max-h-[420px] overflow-y-auto pr-1">
                   {net.roads.map((r, i) => {
-                    const active = selectedSpot && 'none_km' in selectedSpot && selectedSpot.name === r.name;
+                    const active =
+                      selectedSpot && 'none_km' in selectedSpot && selectedSpot.name === r.name;
                     return (
                       <li key={`${r.name}-${i}`}>
                         <button
@@ -649,55 +788,301 @@ export function RoutesPage() {
               )}
             </Card>
           )}
+
+          {tab === 'gtfs' && isDriverScoped && gtfsDetail && (
+            <Card className="p-4 space-y-4">
+              <div>
+                <h2 className="text-base font-bold">
+                  Route {gtfsDetail.route_short_name} — Ordered Stops ({gtfsDetail.stops_count})
+                </h2>
+                <p className="text-xs text-slate-500">
+                  {gtfsDetail.length_km.toFixed(1)} km one-way · {gtfsDetail.trips_count} scheduled
+                  GTFS trips
+                </p>
+              </div>
+              {gtfsDetail.departures.length > 0 && (
+                <div className="space-y-1">
+                  <div className="text-[11px] font-bold uppercase text-slate-500">
+                    Scheduled Departures
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {gtfsDetail.departures.slice(0, 12).map((tm) => (
+                      <span
+                        key={tm}
+                        className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[11px] font-semibold tabular-nums"
+                      >
+                        {tm}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <ol className="space-y-1.5 max-h-[380px] overflow-y-auto pr-1 text-xs">
+                {gtfsDetail.stops.map((st, idx) => (
+                  <li
+                    key={`${st.stop_id}-${idx}`}
+                    className="flex items-center justify-between gap-2 px-2.5 py-2 rounded border border-slate-200 dark:border-slate-800"
+                  >
+                    <span className="font-medium">
+                      <span className="font-bold text-primary dark:text-indigo-300 mr-1.5">
+                        {idx + 1}.
+                      </span>
+                      {st.stop_name}
+                    </span>
+                    {st.scheduled_time && (
+                      <span className="text-slate-500 tabular-nums shrink-0">
+                        {st.scheduled_time}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </Card>
+          )}
+
+          {tab === 'gtfs' && !isDriverScoped && (
+            <Card className="p-4 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="text-base font-bold">
+                  {p.gtfsNetworkTitle} ({gtfsRoutesQuery.data?.total ?? 0})
+                </h2>
+              </div>
+              <label className="relative block">
+                <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
+                <input
+                  type="text"
+                  value={gtfsSearch}
+                  onChange={(e) => setGtfsSearch(e.target.value)}
+                  placeholder="Search route number or stop (e.g. 301, Amaravati, 5G)…"
+                  className="w-full pl-9 pr-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-bg dark:bg-slate-900 text-xs"
+                />
+              </label>
+
+              <div className="space-y-1.5 max-h-[430px] overflow-y-auto pr-1 text-xs">
+                {(gtfsRoutesQuery.data?.items ?? []).map((rt) => {
+                  const active =
+                    selectedGtfsId === rt.route_id ||
+                    selectedGtfsId === rt.route_short_name ||
+                    gtfsDetail?.route_id === rt.route_id;
+                  return (
+                    <button
+                      key={rt.route_id}
+                      type="button"
+                      onClick={() => selectGtfsRoute(rt.route_id)}
+                      className={`w-full text-left px-3 py-2 rounded-lg border transition-colors ${
+                        active
+                          ? 'border-emerald-600 bg-emerald-50/80 dark:bg-emerald-950/30'
+                          : 'border-slate-200 dark:border-slate-800 hover:border-primary/60'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-bold text-primary dark:text-indigo-300">
+                          {rt.route_short_name}
+                        </span>
+                        <div className="flex items-center gap-1.5 tabular-nums">
+                          {rt.assigned_bus_count ? (
+                            <span className="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-200 text-[10px] font-bold">
+                              {rt.assigned_bus_count} bus{rt.assigned_bus_count > 1 ? 'es' : ''}
+                            </span>
+                          ) : null}
+                          <span className="text-slate-500">{rt.length_km ?? 0} km</span>
+                        </div>
+                      </div>
+                      <div className="text-slate-700 dark:text-slate-300 truncate">
+                        {rt.route_long_name}
+                      </div>
+                      <div className="text-[11px] text-slate-500">
+                        {rt.stops_count ?? 0} stops · {rt.trips_count} trips
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </Card>
+          )}
         </div>
 
-        {/* Right: Leaflet Map */}
-        <Card className="lg:col-span-7 p-3 space-y-3 lg:sticky lg:top-4">
-          <div
-            ref={mapContainerRef}
-            className="w-full h-[460px] rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700 z-0"
-            aria-label="OpenStreetMap bus routes and coverage map"
-          />
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-700 dark:text-slate-300">
-            <LegendLine color={ROUTE_BLUE} label="Has a bus route" />
-            {tab === 'with' ? (
-              <LegendDot color="#fff" border={ROUTE_BLUE} label="Bus stop" />
-            ) : (
-              <>
-                <LegendLine color={GREY_STOP} label="Probably has a bus (stop within 1 km)" />
-                <LegendLine color={RED_NONE} label="No bus found" />
-                <LegendDot color={RED_NONE} border="#fff" label="Place with no bus found" />
-                <LegendDot color={INK} border={INK} label="Bus stop" />
-              </>
-            )}
-            {activeSug && (
-              <>
-                {activeSug.path && (
-                  <LegendLine
-                    color={SUG_ORANGE}
-                    label={tab === 'with' ? 'Suggested extension' : 'Suggested route'}
-                  />
+        {/* Right: Leaflet Map + GTFS Traffic & Synced Buses Drawer */}
+        <div className="lg:col-span-7 space-y-4 lg:sticky lg:top-4">
+          <Card className="p-3 space-y-3">
+            <div
+              ref={setMapEl}
+              style={{ height: '460px', width: '100%', minHeight: '460px' }}
+              className="rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 relative z-0"
+              aria-label="OpenStreetMap bus routes and coverage map"
+            />
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-700 dark:text-slate-300">
+              {tab === 'gtfs' ? (
+                <>
+                  <LegendLine color={GTFS_GREEN} label="Selected GTFS route" />
+                  <LegendDot color="#fff" border={GTFS_GREEN} label="GTFS stop" />
+                  <LegendLine color={ROUTE_BLUE} label="Core OSM routes" />
+                </>
+              ) : (
+                <>
+                  <LegendLine color={ROUTE_BLUE} label="Has a bus route" />
+                  {tab === 'with' ? (
+                    <LegendDot color="#fff" border={ROUTE_BLUE} label="Bus stop" />
+                  ) : (
+                    <>
+                      <LegendLine color={GREY_STOP} label="Probably has a bus (stop within 1 km)" />
+                      <LegendLine color={RED_NONE} label="No bus found" />
+                      <LegendDot color={RED_NONE} border="#fff" label="Place with no bus found" />
+                      <LegendDot color={INK} border={INK} label="Bus stop" />
+                    </>
+                  )}
+                  {activeSug && (
+                    <>
+                      {activeSug.path && (
+                        <LegendLine
+                          color={SUG_ORANGE}
+                          label={tab === 'with' ? 'Suggested extension' : 'Suggested route'}
+                        />
+                      )}
+                      <LegendDot color={SUG_ORANGE} border={INK} label="Place to serve" />
+                    </>
+                  )}
+                </>
+              )}
+            </div>
+            <p className="text-[11px] text-slate-500 flex items-center gap-1">
+              <MapPin className="w-3 h-3 shrink-0" aria-hidden="true" />
+              <span>Map data © OpenStreetMap contributors</span>
+            </p>
+          </Card>
+
+          {/* Synced GTFS Route Detail + ML Traffic Duration Curve */}
+          {tab === 'gtfs' && gtfsDetail && (
+            <Card className="p-5 space-y-4">
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h3 className="text-lg font-bold text-primary dark:text-slate-100">
+                    Route {gtfsDetail.route_short_name} — {gtfsDetail.route_long_name}
+                  </h3>
+                  <p className="text-xs text-slate-600 dark:text-slate-400">
+                    {gtfsDetail.stops_count} stops · {gtfsDetail.trips_count} trips ·{' '}
+                    {gtfsDetail.length_km.toFixed(1)} km · Peak load{' '}
+                    {gtfsDetail.passengers.peak_load_pct.toFixed(0)}% (
+                    {gtfsDetail.passengers.crowding})
+                  </p>
+                </div>
+                <div className="inline-flex rounded-lg border border-slate-300 dark:border-slate-700 overflow-hidden text-xs">
+                  <button
+                    type="button"
+                    onClick={() => setTrafficWeekend(false)}
+                    className={`px-2.5 py-1 font-semibold ${!trafficWeekend ? 'bg-primary text-white' : ''}`}
+                  >
+                    {p.weekday}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setTrafficWeekend(true)}
+                    className={`px-2.5 py-1 font-semibold ${trafficWeekend ? 'bg-primary text-white' : ''}`}
+                  >
+                    {p.weekend}
+                  </button>
+                </div>
+              </div>
+
+              {/* Assigned Fleet Health Buses */}
+              <div className="space-y-1.5">
+                <div className="text-xs font-bold uppercase text-slate-500 flex items-center gap-1.5">
+                  <Bus className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Assigned Fleet Health Buses ({gtfsDetail.assigned_buses.length})</span>
+                </div>
+                {gtfsDetail.assigned_buses.length === 0 ? (
+                  <p className="text-xs text-slate-500">
+                    No buses from the 60-bus depot pool currently assigned to this GTFS route.
+                  </p>
+                ) : (
+                  <div className="flex flex-wrap gap-2">
+                    {gtfsDetail.assigned_buses.map((b) => (
+                      <Link
+                        key={b.bus_id}
+                        to={`/buses/${encodeURIComponent(b.bus_id)}`}
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-emerald-300 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/30 text-xs font-bold text-emerald-800 dark:text-emerald-200 hover:bg-emerald-100"
+                      >
+                        <Bus className="w-3 h-3" aria-hidden="true" />
+                        <span>{b.bus_id}</span>
+                        <span className="font-normal text-[10px]">({b.first_departure_time})</span>
+                      </Link>
+                    ))}
+                  </div>
                 )}
-                <LegendDot color={SUG_ORANGE} border={INK} label="Place to serve" />
-              </>
-            )}
-          </div>
-          <p className="text-[11px] text-slate-500 flex items-center gap-1">
-            <MapPin className="w-3 h-3 shrink-0" aria-hidden="true" />
-            <span>Map data © OpenStreetMap contributors</span>
-          </p>
-        </Card>
+              </div>
+
+              {/* ML Traffic-Aware Trip Duration Chart (5 AM - 11 PM) */}
+              <div className="space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span className="font-bold flex items-center gap-1.5">
+                    <Clock className="w-4 h-4 text-primary" aria-hidden="true" />
+                    <span>Trip Duration by Departure Hour (ML Traffic Model)</span>
+                  </span>
+                  <span className="font-semibold text-primary dark:text-indigo-300">
+                    {String(trafficHour).padStart(2, '0')}:00 →{' '}
+                    {gtfsDetail.traffic.predicted_duration_min} min (
+                    {gtfsDetail.traffic.traffic_level})
+                  </span>
+                </div>
+
+                <label className="block text-xs">
+                  <input
+                    type="range"
+                    min={5}
+                    max={23}
+                    value={trafficHour}
+                    onChange={(e) => setTrafficHour(Number(e.target.value))}
+                    className="w-full accent-primary"
+                  />
+                </label>
+
+                <div className="h-44 w-full">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <BarChart data={gtfsDetail.hourly_traffic}>
+                      <CartesianGrid strokeDasharray="3 3" opacity={0.3} />
+                      <XAxis dataKey="label" tick={{ fontSize: 10 }} />
+                      <YAxis tick={{ fontSize: 10 }} unit="m" width={36} />
+                      <Tooltip
+                        formatter={(val: number) => [`${val} min`, 'Predicted trip']}
+                      />
+                      <Bar dataKey="predicted_duration_min" radius={[4, 4, 0, 0]}>
+                        {gtfsDetail.hourly_traffic.map((entry) => (
+                          <Cell
+                            key={entry.hour}
+                            fill={
+                              entry.traffic_level === 'Heavy traffic'
+                                ? '#dc2626'
+                                : entry.traffic_level === 'Moderate traffic'
+                                ? '#f59e0b'
+                                : '#059669'
+                            }
+                          />
+                        ))}
+                      </Bar>
+                    </BarChart>
+                  </ResponsiveContainer>
+                </div>
+                <p className="text-[11px] text-slate-600 dark:text-slate-400">
+                  {gtfsDetail.traffic.reason}
+                </p>
+              </div>
+            </Card>
+          )}
+        </div>
       </div>
 
-      {/* Trip Calculator */}
+      {/* Live Anonymous Passenger Load & Vijayawada GTFS Explorer (staff only) */}
+      {!isDriverScoped && <LivePassengersPanel onSelectGtfsRoute={selectGtfsRoute} />}
+
+      {/* Trip Calculator (staff only) */}
+      {!isDriverScoped && (
       <Card className="p-5 space-y-5">
         <div>
           <h2 className="text-lg font-bold">
             How long is a trip, and how many buses are needed?
           </h2>
           <p className="text-xs text-slate-500 mt-0.5">
-            An estimate. The speed, break and working day are assumptions. Time a real ride, then
-            move the speed until the trip time matches.
+            Estimate trips and fleet size. Speed, break, and working day can be adjusted freely.
           </p>
         </div>
 
@@ -765,10 +1150,7 @@ export function RoutesPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div
-              className="grid grid-cols-2 sm:grid-cols-4 gap-3"
-              aria-live="polite"
-            >
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3" aria-live="polite">
               <CalcTile value={formatMinutes(calc.rideMin)} label="for one trip, one way" />
               <CalcTile value={String(calc.tripsPerBus)} label="trips a day for one bus" />
               <CalcTile
@@ -832,6 +1214,7 @@ export function RoutesPage() {
           </div>
         </div>
       </Card>
+      )}
     </div>
   );
 }
@@ -869,7 +1252,8 @@ function SuggestionCard({
     .join('. ');
   const d = s.decision;
   const routeKm = s.length_km ?? 0;
-  const plan = routeKm > 0 ? calculateTripPlan(routeKm, defaultSpeedForRoute(routeKm), 10, 16, 15) : null;
+  const plan =
+    routeKm > 0 ? calculateTripPlan(routeKm, defaultSpeedForRoute(routeKm), 10, 16, 15) : null;
   const estDieselPerDay = plan ? Math.round(routeKm * 2 * plan.tripsPerBus * fleetAvgLPerKm) : 0;
   const shortBuses = plan ? healthySpareCount < plan.busesNeeded : false;
 
@@ -942,9 +1326,6 @@ function SuggestionCard({
                   needed).
                 </p>
               )}
-              <p className="text-[10px] text-slate-500">
-                Synthetic fleet &amp; fuel estimates ({fleetAvgLPerKm.toFixed(2)} L/km).
-              </p>
             </div>
           )}
 

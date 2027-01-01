@@ -4,6 +4,7 @@ import type {
   BusOilResponse,
   BusOpsResponse,
   BusSensorsResponse,
+  BusSyncedResponse,
   BusTyreHistoryResponse,
   BusTyresResponse,
   DaysResponse,
@@ -14,12 +15,16 @@ import type {
   FleetRiskResponse,
   FleetSummaryResponse,
   GovernanceResponse,
+  GtfsRouteDetailResponse,
+  GtfsRoutesResponse,
+  GtfsSummaryResponse,
   HealthResponse,
   IncidentCreate,
   IncidentItem,
   IncidentListResponse,
   IncidentStatusUpdate,
   JobCardResponse,
+  LivePassengersResponse,
   ModelImportanceResponse,
   ModelPerformanceResponse,
   OpsModelReportsResponse,
@@ -160,4 +165,27 @@ export const apiClient = {
       body: JSON.stringify(payload),
     }),
   getOpsModelReports: () => requestJson<OpsModelReportsResponse>('/model/ops-reports'),
+  getGtfsSummary: () => requestJson<GtfsSummaryResponse>('/gtfs/summary'),
+  getGtfsRoutes: (search = '', limit = 400) => {
+    const qs = new URLSearchParams();
+    if (search.trim()) qs.set('search', search.trim());
+    qs.set('limit', String(limit));
+    return requestJson<GtfsRoutesResponse>(`/gtfs/routes?${qs.toString()}`);
+  },
+  getGtfsRouteDetail: (routeId: string, hour = 15, weekend = false) =>
+    requestJson<GtfsRouteDetailResponse>(
+      `/gtfs/routes/${encodeURIComponent(routeId)}/detail?hour=${hour}&weekend=${weekend}`
+    ),
+  getBusSynced: (busId: string, hour = 15, weekend = false) =>
+    requestJson<BusSyncedResponse>(
+      `/buses/${encodeURIComponent(busId)}/synced?hour=${hour}&weekend=${weekend}`
+    ),
+  getLivePassengers: (params?: { hour?: number; minute?: number; weekend?: boolean }) => {
+    const qs = new URLSearchParams();
+    if (params?.hour !== undefined) qs.set('hour', String(params.hour));
+    if (params?.minute !== undefined) qs.set('minute', String(params.minute));
+    if (params?.weekend !== undefined) qs.set('weekend', String(params.weekend));
+    const q = qs.toString();
+    return requestJson<LivePassengersResponse>(`/passengers/live${q ? `?${q}` : ''}`);
+  },
 };

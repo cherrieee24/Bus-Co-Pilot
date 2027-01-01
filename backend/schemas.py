@@ -82,6 +82,12 @@ class FleetRiskItem(BaseModel):
     top_reason_2: str
     top_reason_3: str
     delta: float | None
+    gtfs_route_id: str = ""
+    route_short_name: str = ""
+    route_long_name: str = ""
+    first_departure_time: str = ""
+    stops_count: int = 0
+    bus_daily_trips: int = 0
 
 
 class FleetRiskResponse(BaseModel):

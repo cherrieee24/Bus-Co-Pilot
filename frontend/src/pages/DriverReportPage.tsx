@@ -18,6 +18,7 @@ import { Card } from '../components/Card';
 import { DictateButton, ReadAloudButton } from '../components/VoiceControls';
 import { useSelectedDay } from '../context/DayContext';
 import { useLanguage } from '../context/LanguageContext';
+import { useRole } from '../context/RoleContext';
 import type { IncidentType } from '../types';
 
 const PROBLEM_OPTIONS: {
@@ -87,12 +88,13 @@ function friendlyIncidentStatus(status: string): string {
 
 export function DriverReportPage() {
   const { lang } = useLanguage();
+  const { selectedBusId } = useRole();
   const { selectedDay } = useSelectedDay();
   const riskQuery = useFleetRisk({ day: selectedDay, sort: 'bus_id', order: 'asc' });
   const createIncident = useCreateIncident();
 
   const [step, setStep] = useState<1 | 2 | 3 | 4 | 5>(1);
-  const [busId, setBusId] = useState('BUS-001');
+  const [busId, setBusId] = useState(selectedBusId || 'BUS-001');
   const [problemKey, setProblemKey] = useState('flat_tyre');
   const [tyrePosition, setTyrePosition] = useState('tyre_fl_kpa');
   const [reporterCode, setReporterCode] = useState('DRV-01');

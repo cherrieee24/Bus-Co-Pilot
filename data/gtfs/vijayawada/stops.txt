@@ -1,0 +1,1526 @@
+stop_id,stop_name,stop_lat,stop_lon
+vijayawada-AAFSsGel,Vuyyuru Centre,16.365308,80.842382
+vijayawada-ABApICsB,Mutyalampadu X Road,16.663122,80.618897
+vijayawada-ACLQcnWN,Ramachandra Puram X Road,16.590986,80.703714
+vijayawada-ADOfVjPs,Sarada College,16.520208,80.632254
+vijayawada-AEXHIxbB,Sbi,16.591856,80.524676
+vijayawada-AFWCXlWh,Sfs School,16.681,80.798396
+vijayawada-AHuCDOeO,Enikepadu,16.514083,80.705949
+vijayawada-AJUnqmyZ,Pasuvula Hospital Or Indira Gandhi Stadium,16.503321,80.638364
+vijayawada-AKLFgbxx,Nunna Bus Stop,16.578986,80.684704
+vijayawada-AKPTOjJY,Akunuru Malli Pelli,16.398648,80.823905
+vijayawada-ALUiTpSU,Vagu Centre,16.527028,80.611063
+vijayawada-ALcvCfOM,Ampapuram,16.597254,80.893397
+vijayawada-ALoFtpob,Barlapudi X Road,16.25793,80.903098
+vijayawada-AMdoSRvT,Seetharamapuram,16.582199,80.657138
+vijayawada-ANMyBNSZ,Donka,16.562811,80.727212
+vijayawada-APJuYfXz,Mulapadu,16.609236,80.472601
+vijayawada-APwpqRyA,Veerankilakulu,16.290781,80.866062
+vijayawada-ATWnGOjU,Mangalagiri Or Mile Stone,16.431341,80.870963
+vijayawada-ATpBgmOk,Pedapulipaka 1,16.461555,80.686361
+vijayawada-ATwLGVQn,Ramalayam,16.430962,80.696807
+vijayawada-AUaTfoDQ,Central Exchange Colony,16.510807,80.666205
+vijayawada-AUwkpQJu,Ck Reddy Road,16.520011,80.626611
+vijayawada-AVygQaHY,Pedakonduru,16.394385,80.688146
+vijayawada-AWvwMCfz,Srr College,16.518719,80.648867
+vijayawada-AXRMxuhv,Veranki Village,16.298397,80.854698
+vijayawada-AYShpqUw,Bandaru Lakulu,16.510648,80.622607
+vijayawada-AaWWzvHr,Rice Mill,16.359812,80.838239
+vijayawada-AbGTIUgk,Royyuru,16.39206,80.73873
+vijayawada-AbGuaDPT,Moguluru Centre,16.635332,80.335407
+vijayawada-AeelsILb,Pinnamaneni Hospital,16.553852,80.829828
+vijayawada-AefIjLA,Ramesh Hospital,16.505246,80.660976
+vijayawada-AfMzxsBS,Chemical Factory,16.711822,80.34543
+vijayawada-AhOcLIKR,Shri Sai English Medium School,16.680601,80.575925
+vijayawada-AhyWysDp,Aacham Palam,16.221533,80.87124
+vijayawada-AkFzVook,Ranga Boma,16.496567,80.690598
+vijayawada-AlsKjAWW,Boppana Oil Mill,16.452296,80.771412
+vijayawada-AnyEtJge,Mile Stone,16.564992,80.371526
+vijayawada-ApBYwxKP,Radharanga Nagar,16.437471,80.585613
+vijayawada-ArEQwUdu,Bb Gudem Rice Mill,16.578138,80.788342
+vijayawada-AtGIccnl,Wholesale Market,16.534784,80.590339
+vijayawada-AyWGEjMJ,Poppula Mill,16.486371,80.68024
+vijayawada-AypiVYuQ,Pushpa Hotel,16.509416,80.637911
+vijayawada-AythCsFx,Saipuram,16.376702,80.891149
+vijayawada-BBCxwMTf,Dulipudipalem,16.289658,80.83262
+vijayawada-BCllZkEt,Bank Colony,16.513891,80.668812
+vijayawada-BGTlNnzN,Mustabad High School,16.56238,80.727225
+vijayawada-BGkUHobe,Gvrm X Road,16.477613,80.771022
+vijayawada-BKsQxLOh,Pathuru,16.465795,80.636183
+vijayawada-BLNAEyyN,Tandava Lakshmi By Pass,16.369512,80.839084
+vijayawada-BLbkDWov,Punadipadu,16.444683,80.770111
+vijayawada-BMNlSNz,Ramavarappadu,16.524,80.684786
+vijayawada-BNgqLJhQ,Government Press,16.526962,80.638935
+vijayawada-BQDFduyL,Meri Matha Church,16.523341,80.660064
+vijayawada-BVXEdnfv,Patamata lanka Bridge,16.489797,80.654445
+vijayawada-BVXbXkIh,Mile Stone,16.316533,80.72877
+vijayawada-BVmygjAq,Pedapulipaka Road,16.459996,80.682473
+vijayawada-BYuOGVOm,Katuru,16.421984,80.858626
+vijayawada-BgtgDoIh,Manipal Or Sundharayya Nagar,16.484233,80.619419
+vijayawada-Bhftdrtj,Gopavanipalem X Road,16.357059,80.894804
+vijayawada-BlILDhbq,Rayanapadu X Road Or Nallakunta,16.557897,80.568004
+vijayawada-BmcjSrmP,Gollagudem,16.640623,80.72516
+vijayawada-BoNGmWKT,Khazipet,16.568442,80.542476
+vijayawada-BqqdzBxb,Urmila Nagar,16.545212,80.603015
+vijayawada-BrjqBRBI,Pathuru X Road,16.471091,80.614554
+vijayawada-BsdKdVKv,Maruthi Nagar,16.51765,80.646439
+vijayawada-BsvtjSPv,Bandaru Lakulu,16.508621,80.622862
+vijayawada-BtjdfyxO,Mylavaram,16.761722,80.642433
+vijayawada-BuuLYAHd,Ganapavaram X Road,16.758689,80.67966
+vijayawada-BxtkcEZn,Mbt,16.518538,80.696418
+vijayawada-BywuvKkD,Wagon Work Shop Colony,16.586692,80.550136
+vijayawada-BzKDGMlJ,Donabanda,16.634451,80.436893
+vijayawada-BzRndMcy,Pathapadu,16.579689,80.664613
+vijayawada-CByCTDtu,Mic College,16.696362,80.366773
+vijayawada-CDhryRUP,Pappula Millu Or Seetannapeta Gate,16.521467,80.628652
+vijayawada-CJdOLHj,Kotturu,16.61002,80.55135
+vijayawada-CKWzLjNY,Devarapalli Gudem,16.293556,80.825378
+vijayawada-CPolSucl,Uppaluru Railway Gate,16.492737,80.776739
+vijayawada-CRqJXEuT,American Hospital,16.503586,80.631217
+vijayawada-CTFIOYDf,Fish Market,16.521873,80.61367
+vijayawada-CTnQeWlN,Seetanagaram Boat Gate,16.492994,80.602241
+vijayawada-CUehjxtm,Autonagar Bus Terminal,16.49002,80.67177
+vijayawada-CVkGkIAT,Bapulapadu X Road,16.633635,80.961348
+vijayawada-CWHGUPle,Penamaluru Centre,16.471303,80.720032
+vijayawada-CWxXShXQ,Patamata lanka Bridge,16.489809,80.654469
+vijayawada-CbpufYjU,Kunderu Colony,16.40893,80.833535
+vijayawada-CdZXVvXs,Kasaranenivaripalem Road,16.416908,80.729472
+vijayawada-CfYZDGu,Postal Colony,16.494268,80.662682
+vijayawada-CgpQCtzS,Kotturu Tadepalli,16.607603,80.618183
+vijayawada-ClKTzWBt,Kondapalli Bridge Or Station,16.62783,80.546681
+vijayawada-CnzjIOYm,Keesara Toll Gate,16.718178,80.324758
+vijayawada-CopKZSow,Gannavaram Railway Station,16.552063,80.792808
+vijayawada-CpnGqekm,Yerrabalem,16.463587,80.566293
+vijayawada-CrOUWAgK,Chevuturu,16.695699,80.600043
+vijayawada-CuoyuGEM,Siddhartha College,16.505948,80.647462
+vijayawada-CvIFistZ,Guntupalli,16.566323,80.548715
+vijayawada-CvOLEbk,Batlapenumarru,16.28845,80.91323
+vijayawada-CxBpnpIw,Ramavarappadu Ring,16.524136,80.677012
+vijayawada-CyYVkBha,Chodavaram,16.42838,80.701041
+vijayawada-CzfthMyr,Ambapuram Panchayat,16.565388,80.62826
+vijayawada-DCdvmTEn,Rajulapalem,16.854467,80.563183
+vijayawada-DEWcQfE,Gandhi Bomma Centre,16.539611,80.800347
+vijayawada-DLyshkkO,Challapalli Bunglaw,16.512586,80.623002
+vijayawada-DPllnIX,Bhavanipuram Police Station Or Water Tank,16.536159,80.593565
+vijayawada-DTzjZWLM,Maseedu Centre,16.362911,80.845663
+vijayawada-DWBqqMwj,Nidamanuru By Pass,16.511043,80.715861
+vijayawada-DWfSiSPd,Vijayawada Railway Station,16.517621,80.619862
+vijayawada-DZYbJKtI,NTR Circle,16.496587,80.658142
+vijayawada-DZYnsDog,Budameru Vantena,16.528885,80.63812
+vijayawada-DbUZGmzR,Kurumaddali,16.332152,80.928045
+vijayawada-DciNHDVe,Joji Nagar Church,16.537539,80.599348
+vijayawada-DcmwclCV,Kandrika,16.835093,80.49767
+vijayawada-DixxLDdH,Munagapadu Or Mile Stone,16.705121,80.545901
+vijayawada-DjPiBBWm,Santhi Theater,16.51798,80.628846
+vijayawada-DjWdwrAP,Kapileswarapuram,16.323975,80.865046
+vijayawada-DlcKsyqQ,Mustabad Railway Bridge,16.54438,80.723301
+vijayawada-DnipxhFI,Autonagar Uc Centre,16.502971,80.674585
+vijayawada-DpByRIvm,Ampapuram,16.597108,80.893145
+vijayawada-DpwfrqRx,Ramana Baddilu,16.53611,80.606818
+vijayawada-DrmRiCAU,Hanumantapuram,16.302823,80.885442
+vijayawada-DsZtQkaY,Gopuvanipalem Adda Road,16.348635,80.892149
+vijayawada-Dvbfmgeh,Kr Market,16.511956,80.614844
+vijayawada-DvmaVDJe,Chinaorgirala,16.37548,80.824318
+vijayawada-DxcTodcD,Mile Stone,16.309779,80.749381
+vijayawada-EBAUlbPG,Lingaiah Palem,16.539398,80.494399
+vijayawada-EDRhgLqX,Apsara Centre,16.513416,80.625595
+vijayawada-EFtMTHUq,Gudlavalleru Engineering College,16.35021,81.044608
+vijayawada-EIDWeNoy,Rayanapadu X Road Or Nallakunta,16.558193,80.567657
+vijayawada-EMyMOEzh,Bandaru Lakulu,16.509132,80.624122
+vijayawada-ENBIzNpm,Satyanarayanapuram,16.627012,80.447037
+vijayawada-EOcbvZuu,Sub Collector Office Rythu,16.507046,80.628422
+vijayawada-ESFTosFd,Priya Pickles,16.473115,80.715093
+vijayawada-EVZugAtn,Nandamuru X Road Or Mile Stone,16.444596,80.863921
+vijayawada-EVbGqQHo,Rajeev Gandhi Park,16.507979,80.612179
+vijayawada-EYpgeeeg,American Hospital,16.58221,80.690677
+vijayawada-EcqnptBg,Mic College,16.696106,80.367567
+vijayawada-EdZkqwDJ,Mandadam Gachhu Centre,16.519252,80.525615
+vijayawada-EfMdCiwO,Manikonda,16.447967,80.833343
+vijayawada-EfwOhlWD,Nuts Foundry,16.564678,80.676872
+vijayawada-EgQDkuuv,Ganapavaram,16.73836,80.689667
+vijayawada-EhkpYAKM,City Terminal 7,16.50997,80.61694
+vijayawada-Ejnyysnx,Mudunuru,16.405727,80.904143
+vijayawada-EkSdTtEX,Mile Stone,16.474095,80.83648
+vijayawada-EkmTjnMM,Gurrajupalem,16.738149,80.6324
+vijayawada-EsBglpuU,Ananthavaram Or Mile Stone,16.546744,80.406683
+vijayawada-EszsbHq,Gollanapalli Centre,16.60398,80.77769
+vijayawada-EuQuBDlE,Apsp Betalien,16.434019,80.582989
+vijayawada-EwDxqHYA,Choragudi,16.243438,80.873095
+vijayawada-EyROnaTN,Pamarru Centre,16.32306,80.960886
+vijayawada-FILKbXYk,Pathuru X Road,16.481785,80.621658
+vijayawada-FKTjOWRY,Atkuru,16.565088,80.85097
+vijayawada-FKbFGorH,Ice Factory,16.526776,80.633767
+vijayawada-FKxZHKlw,Madhunapuram,16.275683,80.827517
+vijayawada-FLoLHsv,Gurunanak Colony,16.503178,80.666637
+vijayawada-FNMATObt,Time Hospital Ashok Nagar,16.487566,80.677554
+vijayawada-FPurPJTb,Chegireddypadu,16.665404,80.625595
+vijayawada-FSSvimD,NTR Circle,16.49634,80.65741
+vijayawada-FUKhRMCd,Mile Stone,16.704375,80.799965
+vijayawada-FULbXITy,Vinayak Theater,16.508548,80.664297
+vijayawada-FVMPPqfx,H P Petrol Pump,16.568704,80.856794
+vijayawada-FYXKYFCr,Pedakonduru,16.394339,80.688171
+vijayawada-FdKfMkjQ,Chirravuru,16.430073,80.65791
+vijayawada-FiRSTtcW,Monja Nagar,16.470086,80.697677
+vijayawada-FiSpFsVA,Surampalli Ramalayam,16.59336,80.72363
+vijayawada-FlGSxAt,Eelaprolu Gate,16.58448,80.556139
+vijayawada-FluqGCuo,Manikonda High School,16.449338,80.824874
+vijayawada-FmaXvPHQ,Mile Stone,16.348425,81.038248
+vijayawada-FpwxQiha,Nunna High School,16.5766,80.681618
+vijayawada-FrBdXEiJ,Sai Baba Temple,16.526184,80.634462
+vijayawada-FtFpPkd,Gandigunta,16.373407,80.835098
+vijayawada-FuGmxCxx,The Gandhi Co op Bank,16.754785,80.641009
+vijayawada-FvnLdeni,Balaji Nagar,16.472263,80.697406
+vijayawada-FyUlRIZC,Remidicherla,16.799496,80.498439
+vijayawada-FzkKtanl,Loyalo College,16.50625,80.65795
+vijayawada-GCDCnrul,Sachivalayam,16.514298,80.51691
+vijayawada-GDIJOLP,Mandadam Colony,16.517653,80.528249
+vijayawada-GEDsXuXb,Therissa Nagar,16.763713,80.857982
+vijayawada-GFVIPWS,Vijaya Talkies,16.514231,80.632606
+vijayawada-GGFTQxR,Lankapalli,16.221847,80.844458
+vijayawada-GHyBHYXM,Rcm High School Mahila,16.600577,80.620232
+vijayawada-GIxUVuAQ,Modu Lingaiah Palem,16.531301,80.508341
+vijayawada-GKIlFcTe,Kunderu Colony,16.408946,80.833577
+vijayawada-GMipmBkd,Purushottampatnam,16.560415,80.759141
+vijayawada-GNQYELqL,Stella College,16.501504,80.657879
+vijayawada-GNuqoaki,Kcp Colony,16.359284,80.840441
+vijayawada-GOhckuCr,Mile Stone,16.3712,80.897336
+vijayawada-GPhzVXjm,Maredumaka,16.472215,80.825355
+vijayawada-GQDblejV,Ramavarappadu,16.524057,80.684951
+vijayawada-GTbjpGdD,Ayyappa Nagar,16.487106,80.670279
+vijayawada-GVLGMxTh,Kundavari Kandrika,16.5792,80.668836
+vijayawada-GWtGSaEZ,Apparao Peta,16.581669,80.644727
+vijayawada-GXXHRLgD,Old Bus Stand,16.430693,80.566058
+vijayawada-GbyCTYJf,Lbr Engineering College,16.748378,80.637111
+vijayawada-GgezBWJH,Ambedkar Colony,16.455527,80.713901
+vijayawada-GlQINouK,Mile Stone,16.539805,80.475516
+vijayawada-GmTlDzBS,Prakash Nagar,16.546424,80.64816
+vijayawada-GmvrZeZD,Maruthi Nagar,16.763688,80.292158
+vijayawada-GnFmGnTQ,Kandrika,16.551404,80.659351
+vijayawada-GnqEpkUX,Rayapudi Centre,16.546453,80.478716
+vijayawada-GoWgkVyI,Undrapudi,16.301763,80.955238
+vijayawada-GomEcEuP,Ponnavaram X Road,16.71249,80.399024
+vijayawada-GwcYDTqN,Venkateswara Swamy Temple,16.357527,80.867168
+vijayawada-HBMCBGyJ,New Rajarajeswaripeta,16.536276,80.62896
+vijayawada-HBWEdslj,Wagon Work Shop Office,16.595666,80.551139
+vijayawada-HCdEmXQf,Eelaprolu Gate,16.584476,80.556178
+vijayawada-HEZsRoXt,Mile Stone,16.463665,80.696904
+vijayawada-HGvliOah,Cheruvu Katta,16.577092,80.570341
+vijayawada-HHfEwWqC,Chakalivaripalem,16.392489,80.909597
+vijayawada-HHgShJRX,Mile Stone,16.475967,80.560507
+vijayawada-HIkMbQXq,Rotari Nagar,16.540402,80.608055
+vijayawada-HKdmPoPt,American Hospital,16.582222,80.690661
+vijayawada-HLHlfPyR,Gosala Centre,16.448435,80.748539
+vijayawada-HMkStstd,Cement Factory,16.523915,80.63156
+vijayawada-HPSmfVoB,Padavalarevu,16.524614,80.658346
+vijayawada-HQHtoxkD,High School Road,16.493144,80.665215
+vijayawada-HROsCypB,Telladevarapadu Or Ramanannapalem,16.734226,80.525597
+vijayawada-HSXWarAH,Pathuru,16.465794,80.636167
+vijayawada-HSpRuEdj,Munagapadu,16.70327,80.54703
+vijayawada-HSucsmTv,Sara Kottu Centre,16.542067,80.581068
+vijayawada-HTQPOVQ,Pwd Grounds American Hospital,16.506061,80.630839
+vijayawada-HVEuIFsC,Benz Circle,16.497861,80.65414
+vijayawada-HVZINRjv,Nepalle,16.410398,80.808003
+vijayawada-HWmYAnAX,RCM Church,16.387921,80.695832
+vijayawada-HZlGBiXn,Challapalli Bunglaw,16.51333,80.62309
+vijayawada-HakNCVIL,Mile Stone,16.461209,80.696719
+vijayawada-HbFeiZoR,Nri College,16.659096,80.743046
+vijayawada-HbvEMJTI,Auto Nagar Colony,16.501913,80.670557
+vijayawada-Hevmcnqk,One Tone Railway Station,16.51946,80.61831
+vijayawada-HhPmmjuC,Gudlavalleru Engineering College,16.350165,81.044459
+vijayawada-HjJULKp,Srk Engineering College,16.516943,80.699559
+vijayawada-HkFepFeP,Bb Gudem,16.565922,80.791684
+vijayawada-HlxaxpLM,Gas Pipeline,16.613629,80.586966
+vijayawada-HmYOAkfZ,Kollafaram,16.407075,80.854564
+vijayawada-HqkfPvQH,Proddutur Village,16.40693,80.77325
+vijayawada-HqtEyoys,Mile Stone,16.475961,80.560485
+vijayawada-HryOPcoD,Eluru Lakulu,16.517157,80.623159
+vijayawada-HshNiWMW,Kolanukonda,16.457603,80.608382
+vijayawada-HsvlOzLG,Government Press,16.527431,80.638424
+vijayawada-HvObZmxk,Mile Stone,16.689496,80.791523
+vijayawada-HyiAQwsD,Vattigudipadu,16.731434,80.868352
+vijayawada-IFiAapPx,Ramchandrapuram Road,16.413151,80.666916
+vijayawada-IIjUbzwv,Canal Bridge,16.584671,80.556035
+vijayawada-IIkZAlzJ,Thotapalli,16.647017,80.784507
+vijayawada-IIrXQrJ,Paritala,16.659623,80.410687
+vijayawada-IKtoFdkW,Four Pillar Centre,16.524434,80.604053
+vijayawada-IMafAWCJ,Surampalli X Road,16.601855,80.716081
+vijayawada-IOAfVWMa,Mullapudi,16.303853,80.897269
+vijayawada-IPnXGGCY,Foremen Bunglaw,16.529755,80.61926
+vijayawada-IPtTLYd,Vykuntapuram Clony,16.561295,80.412383
+vijayawada-ITgkbHzS,Chaitanya College,16.468448,80.72668
+vijayawada-IWUdOYKr,Government Press,16.52751,80.63898
+vijayawada-IbWRCxrg,Penamaluru Centre,16.471067,80.720274
+vijayawada-IbXBDndo,Lakshmi Talkies,16.361626,80.849016
+vijayawada-IdnMnNFA,Lakshmi Prasanna,16.7687,80.290425
+vijayawada-IeTTLpAs,Panja Centre,16.521543,80.616833
+vijayawada-IgOqRndI,Sara Kottu Centre,16.542008,80.580973
+vijayawada-IgbsgRBk,Dondapadu Centre,16.545652,80.45374
+vijayawada-IiRpyRDk,Annavaram,16.828159,80.843623
+vijayawada-IjlUoWbJ,Surayapalem,16.54935,80.56248
+vijayawada-IoVwVVgv,Hanuman Junction,16.63492,80.969924
+vijayawada-IourUihM,Usha Rama Engineering College,16.580226,80.873819
+vijayawada-IqjrOHAz,Old Bus Stand,16.511388,80.620312
+vijayawada-IsAoklvr,Arugolanu,16.561731,80.95654
+vijayawada-ItTAfRLj,Pothavarappadu,16.66713,80.754718
+vijayawada-Iydhoyij,Kileswarapuram,16.604944,80.486349
+vijayawada-JAbSMobA,Movva,16.225199,80.913357
+vijayawada-JAdYdhwm,Joji Nagar Church,16.537776,80.599516
+vijayawada-JCwURqfz,Kanchikacharla X Road,16.81193,80.46848
+vijayawada-JFzwrirs,Gollapudi Or Mile Stone,16.53989,80.582524
+vijayawada-JLQKjXt,Maadalavarigudem,16.614451,80.719783
+vijayawada-JLfjclpq,Velpuru,16.49429,80.759025
+vijayawada-JMXHqkFw,Mustabad High School,16.56238,80.727243
+vijayawada-JOcfGySw,Srinivasa Theater,16.474324,80.711704
+vijayawada-JOiedxN,Christian Palem,16.26863,80.76922
+vijayawada-JOuegcSR,Gangineni,16.753189,80.522622
+vijayawada-JPuHePep,Poorna Patta,16.520073,80.625759
+vijayawada-JTbBlANk,Venkateswara Foundries,16.531596,80.58876
+vijayawada-JYiFcEDz,Lakshmi Prasanna,16.768646,80.290459
+vijayawada-JdBhrSi,Hanuman Temple,16.80787,80.63005
+vijayawada-JdfNxNLc,Remidicherla,16.79941,80.49838
+vijayawada-JfdPexri,Surayapalem,16.558557,80.565546
+vijayawada-JfxhNJMZ,Kondapalli Ida,16.641487,80.558005
+vijayawada-JhCrqdWC,Padavalarevu,16.524507,80.658305
+vijayawada-JivPgYDb,Loyalo College,16.506153,80.657878
+vijayawada-JjJrmILf,Khazipet,16.568359,80.542204
+vijayawada-JksoQCnX,Airport X Road,16.527494,80.785756
+vijayawada-JkyLvmCD,Chemical Factory,16.455737,80.771766
+vijayawada-JlIbchDW,Vuyyuru,16.360408,80.852137
+vijayawada-JlizzUiO,Ainampudi,16.352147,81.001402
+vijayawada-JnPcjTTs,Pidikondalapalem,16.294398,80.853569
+vijayawada-JqIdsSDD,Theater Centre,16.528582,80.466683
+vijayawada-JvCwQKFx,Ganganamma Gudi,16.538288,80.64095
+vijayawada-KAFncIU,Alluru,16.773072,80.444543
+vijayawada-KBPQgDfh,Gaddipadu X Road Or Mile Stone,16.303488,80.867128
+vijayawada-KFVUvgzt,Kannur Shivalayam,16.499043,80.690973
+vijayawada-KFjsZqRU,Kuchipudi Bus Stand,16.256134,80.914337
+vijayawada-KHRbrkUS,Thotapalli,16.646979,80.784491
+vijayawada-KIjYzSWi,Borupalem,16.562765,80.456216
+vijayawada-KItDsDB,Kommamuru,16.34489,80.82608
+vijayawada-KJEHUGNH,Prakash Nagar,16.54638,80.648353
+vijayawada-KMNLyxqA,Edupugallu X Road,16.450931,80.745301
+vijayawada-KNDAXDAd,Sitara,16.532805,80.606113
+vijayawada-KNLQiIDL,Krishnayapalem,16.48856,80.558326
+vijayawada-KNnWeCEp,Chvr Chettu Nutakki X Road,16.42056,80.649029
+vijayawada-KOjeyyYU,Green Lands,16.718397,80.863922
+vijayawada-KQAlGhGp,Nidamanuru Godowns,16.50955,80.724231
+vijayawada-KQovcKnw,Old Bus Stand,16.430685,80.566141
+vijayawada-KRUBJdJL,Poppula Mill,16.486189,80.680362
+vijayawada-KRZOdEOl,Essar Oil Bunk,16.276994,80.746849
+vijayawada-KVZoclgE,Kanchikacherla Petrol Pump,16.680811,80.392923
+vijayawada-KYUQsZPt,Chinna Agiripalli,16.661346,80.784723
+vijayawada-KYaDbCjP,Kollafaram,16.406996,80.854518
+vijayawada-KYxiEjZL,Veerankilakulu,16.290764,80.866123
+vijayawada-KbpqJCGl,Cinemahall Centre,16.43768,80.763665
+vijayawada-KdSJKwzj,Kesarapalli X Road,16.521578,80.775793
+vijayawada-KdwnWgPV,Yerrapalem,16.8217,80.46676
+vijayawada-KfJynuHx,Sri Kanaka Durga Matha Temple,16.561486,80.844431
+vijayawada-KflzHjme,Mile Stone,16.343682,80.805259
+vijayawada-KhrDmedE,Patamata,16.494973,80.661414
+vijayawada-KjFHwmsy,Jujjuru,16.74449,80.41955
+vijayawada-KjZGvsmZ,Juvvanapudi,16.411424,80.926275
+vijayawada-KndcknQR,Singannagudem,16.673736,80.767866
+vijayawada-KoBLkTkh,Mantada,16.355744,80.878078
+vijayawada-KqcDzXrK,Budameru Vantena,16.528889,80.638342
+vijayawada-KtkLGdBN,Dav School,16.609628,80.535214
+vijayawada-KvJMjIVF,Ramavarappadu Ring,16.523704,80.677252
+vijayawada-LBTzYIqs,Kkr College,16.511371,80.741888
+vijayawada-LCAqLZIe,Eluru Lakulu,16.516808,80.623208
+vijayawada-LCdwMGMG,Tadigadapa Centre,16.47912,80.698529
+vijayawada-LGKyrmA,Duggiralapadu X Road,16.76412,80.51404
+vijayawada-LKgFJcLQ,Dabakotlu Centre,16.537573,80.636433
+vijayawada-LLLqZMZA,Thulluru Bus Stop,16.529508,80.470251
+vijayawada-LLtrHBuR,Nimra College,16.602058,80.506083
+vijayawada-LMNHvRoX,Anjaneya Swamy Temple,16.519185,80.651859
+vijayawada-LNAUiCVR,Drain Bridge,16.404198,80.744226
+vijayawada-LPYzvGST,Chennupati Petrol Bunk Or Pvp Mall,16.502194,80.642052
+vijayawada-LRGONKWV,Narayana College,16.458047,80.738345
+vijayawada-LVszJmDY,Vallabhpuram,16.352318,80.720038
+vijayawada-LXTBLPZF,Santhi Nagar Kavuluru X,16.628782,80.55075
+vijayawada-LYeWluPQ,Pottipadu,16.575761,80.867798
+vijayawada-LZNmqtoZ,Pappula Millu Or Seetannapeta Gate,16.521277,80.628391
+vijayawada-LdbdxXGv,Godavarru X Road,16.38684,80.66784
+vijayawada-LdwBHlee,Rayapudi,16.546474,80.483048
+vijayawada-LjHRSUKS,Mile Stone,16.343712,80.80524
+vijayawada-LkokwAXW,Gollapudi Centre,16.544241,80.579352
+vijayawada-LlEFUuJN,Mulapudi X Road,16.338439,80.911126
+vijayawada-LnxnDiyH,Mile Stone,16.433206,80.734304
+vijayawada-LrBmltCh,Taluka Office,16.516077,80.625445
+vijayawada-LrWcdVgb,Kondapalli Ida,16.641346,80.557958
+vijayawada-LtVEBTCB,Teachers Colony,16.503645,80.665193
+vijayawada-LzENatLV,Munnaluru Xroad,16.630532,80.343396
+vijayawada-MAYHhptZ,Chinna Kakani,16.412323,80.55859
+vijayawada-MCMSrZoF,Kondaparava Road,16.909729,80.818761
+vijayawada-MCNmhTpL,Mile Stone,16.713279,80.856706
+vijayawada-MCRHgvIv,Vattigudipadu,16.73158,80.868389
+vijayawada-MCcoBGsw,Challapalli Bunglaw,16.511322,80.622599
+vijayawada-MDmJLAHX,Gandigunta,16.373427,80.835284
+vijayawada-MFfZJZFD,Ameenapuram,16.306594,80.847533
+vijayawada-MHYBgOKH,Ramanakkapeta X Road,16.873636,80.82904
+vijayawada-MITYIpnq,Nidamanuru Centre,16.509392,80.720261
+vijayawada-MLBORIJF,Kondapalli Khila Road,16.620733,80.540598
+vijayawada-MMZnJltu,Duggirala Ravamma Temple,16.627915,80.782101
+vijayawada-MNgTVNXI,RTC Workshop,16.536271,80.601599
+vijayawada-MODiUJRM,Bettenapadu,16.650435,80.376949
+vijayawada-MQmoOWxB,Sarada College,16.519699,80.631711
+vijayawada-MRfrQbXK,Krishna Hotel Or Ajit Singh Nagar,16.540385,80.641935
+vijayawada-MSAPZui,Singannagudem,16.673728,80.767823
+vijayawada-MVFKNwwm,Ganguru,16.475389,80.740552
+vijayawada-MZAEQHkq,Mangalagiri Or Mile Stone,16.431362,80.870944
+vijayawada-McMKlOKH,Raman Bhavan,16.510947,80.734071
+vijayawada-McXCcTcz,Mile Stone,16.435662,80.646047
+vijayawada-MdCbtDMK,Mulapudi X Road,16.338572,80.911143
+vijayawada-MdFLxlz,Banjar,16.834748,80.508047
+vijayawada-MdupBtbt,Chinavaripuram,16.335677,80.949553
+vijayawada-MguqeVUR,Kaluvapamula,16.442914,80.87979
+vijayawada-MkUWzPGn,Yerrupalem Police Station,16.82169,80.46688
+vijayawada-MkYHuWG,Holy Spirit School,16.247467,80.911805
+vijayawada-MlJaowgp,Mile Stone Or Kothapalem,16.793882,80.496199
+vijayawada-MmzNNADB,Chaitanya Collage,16.499465,80.716516
+vijayawada-MpoDZtK,Iti College,16.506546,80.652163
+vijayawada-MpygiPtu,Vagu Vanthena,16.704438,80.652778
+vijayawada-MqKKhBi,Sri Chaitanya Techno,16.442316,80.756936
+vijayawada-MrqWdIsg,Loco Shed Vja,16.55008,80.60989
+vijayawada-MtjWCURF,Eluru Lakulu,16.516427,80.622248
+vijayawada-MuWNGLjD,Iluru,16.263024,80.830367
+vijayawada-MvGSXEIq,Tadigadapa Centre,16.479259,80.698732
+vijayawada-MyyfhsLV,Jnnurm Colony Vijayawada,16.55719,80.61002
+vijayawada-NAWYjIvG,Gunadala Centre,16.523119,80.6637
+vijayawada-NCJlBFgZ,Koduru,16.726014,80.679901
+vijayawada-NCythKGE,Kanchikacherla Petrol Pump,16.680774,80.39293
+vijayawada-NHlFiBwP,Chvr Chettu Nutakki X Road,16.420592,80.649009
+vijayawada-NIsKhmpB,Veeravalli,16.613847,80.9176
+vijayawada-NMYmfQcF,Pipula Road,16.544637,80.643371
+vijayawada-NNYFuolv,Varadhi Ice Factory,16.500855,80.633466
+vijayawada-NNkeskjY,Mandadam Cinema Hall,16.521593,80.520806
+vijayawada-NNujhAxg,Zstc,16.533166,80.792344
+vijayawada-NOqzedEk,All India Radio Station,16.504312,80.635596
+vijayawada-NPJATIQE,Jupudi,16.604838,80.499089
+vijayawada-NPpeBUXm,Nunna Bus Stop,16.578988,80.684733
+vijayawada-NTdxteUE,Mustabad Masjid Centre,16.556794,80.72504
+vijayawada-NVXWjoqv,Venkatapalem X Road,16.504171,80.541087
+vijayawada-NWZblyPl,Pipula Road,16.544386,80.643413
+vijayawada-NXUcdjyx,Chegireddypadu,16.664995,80.624772
+vijayawada-NXrXVwfd,Munnangi,16.328339,80.721348
+vijayawada-NYzXrAfs,Pathuru X Road,16.474583,80.616288
+vijayawada-NZweKFYd,Pedapulipaka 1,16.461545,80.686332
+vijayawada-NaazImbT,Gateway Hotel Or Joy Alukas,16.50265,80.640306
+vijayawada-NejWDqZz,Kuderu,16.255275,80.844335
+vijayawada-NeoIiHwH,Ramesh Hospital,16.504838,80.661289
+vijayawada-NgScrNul,Kankipadu,16.434464,80.767967
+vijayawada-NhutfhFU,Siddhartha Engineering College,16.482034,80.691144
+vijayawada-NjocFUKT,Nandamuru X Road Or Mile Stone,16.444616,80.863924
+vijayawada-NkKFnOuh,Gurunanak Colony,16.503055,80.667317
+vijayawada-NkxYUkCQ,Gandhi Bomma,16.535224,80.614058
+vijayawada-NmiHNTwj,NTR Colony,16.292779,80.86342
+vijayawada-NnGyCYlw,Mittagudem,16.859813,80.834686
+vijayawada-NpIrJHCX,Mile Stone,16.425533,80.700611
+vijayawada-NpWkXLuZ,Mango Research Station,16.812881,80.846072
+vijayawada-NqLjufba,Budameru Vantena,16.529494,80.63824
+vijayawada-NrBheQKv,Malkapuram,16.523803,80.518818
+vijayawada-NrSTJYmT,Vijayawada Bus Station,16.50794,80.61708
+vijayawada-NuGbZiVd,Dabakotlu Centre,16.5373,80.636461
+vijayawada-NvFmRcWK,Andhra Hospital,16.511233,80.629587
+vijayawada-NxIZzwVp,Pathuru,16.468791,80.6373
+vijayawada-NzehoYdI,Guntupalli,16.566606,80.548177
+vijayawada-OBSnmpTR,Y S R Bus Shelter,16.536833,80.653098
+vijayawada-OCXqTEwE,Alankar Theatre,16.515851,80.6278
+vijayawada-OEEOGsMG,Chandra Gudem,16.802121,80.629849
+vijayawada-OFJTvsoN,Santhi Nagar Kavuluru X,16.628851,80.550855
+vijayawada-OGqSwLM,Pipula Road,16.544654,80.643804
+vijayawada-OHqnIFOA,Chirivada,16.551454,80.929532
+vijayawada-OKCyCbcd,Kandhari,16.501005,80.644883
+vijayawada-OLhVOmNW,Venkateswara Swamy Temple,16.357542,80.867178
+vijayawada-OOxSDuOH,Nagendra Swamy Temple,16.438598,80.701464
+vijayawada-OOznIWhU,Maseedu Centre,16.479111,80.67404
+vijayawada-OPzppvcE,Bhaskar Nagar,16.75995,80.654316
+vijayawada-ORoPQbfi,Yakamaru,16.359691,80.831557
+vijayawada-OSKxqUHS,Gosala Bus Stand,16.443067,80.742016
+vijayawada-OSLeWTjg,Komaravolu Centre,16.369017,80.981349
+vijayawada-OUpjGvTA,Ramana Nagar,16.51163,80.712283
+vijayawada-OXsvgvTR,Kondapalli Ida,16.64692,80.55568
+vijayawada-ObxTOGI,Eedara X Road,16.65422,80.731991
+vijayawada-OeFugabC,Sri Rangapuram,16.222467,80.862214
+vijayawada-OfGOyiUT,Christian Palem,16.268646,80.769222
+vijayawada-OgxTFjrY,Tumula Centre,16.477335,80.703536
+vijayawada-OhWrBGYm,Ganguru Centre,16.466074,80.730712
+vijayawada-OioQhDv,Konnamgunta,16.747676,80.825987
+vijayawada-OlRBnGRR,Mile Stone,16.564898,80.371564
+vijayawada-OlyoZmjv,Cement Factory,16.524664,80.630926
+vijayawada-OmnLeJNP,Nunna Charuvu,16.577122,80.683473
+vijayawada-OqZxPJxA,Eedhula Gudem,16.68638,80.841154
+vijayawada-OsMrwDZg,Undavalli Centre,16.4914,80.601481
+vijayawada-OwKpiiAV,Venakatapuram,16.848963,80.551637
+vijayawada-OzKwjJOA,Eenadu,16.497215,80.655966
+vijayawada-PAyOXlkO,Bettenapadu,16.650493,80.376983
+vijayawada-PDxoDMA,Payakapuram,16.548749,80.655167
+vijayawada-PFmNiqum,Vellaturu,16.685543,80.636064
+vijayawada-PMAtxwvD,Dondapadu Colony,16.541314,80.454225
+vijayawada-PMtPjMpN,Mamidithota,16.718953,80.661872
+vijayawada-PQPFMcgK,Gollanapalli Mill,16.590038,80.782231
+vijayawada-PSEfAKRb,Krishnapuram,16.257491,80.869444
+vijayawada-PZKtmozn,Maruthi Nagar,16.517818,80.646589
+vijayawada-PbxzAAPh,Kbn College,16.522581,80.611473
+vijayawada-PeOJZPev,Chinavaripuram,16.335766,80.949591
+vijayawada-PegMWMbm,Good News School,16.48048,80.62279
+vijayawada-PfdbiCrK,Railway Parcel Office,16.513123,80.61683
+vijayawada-PgErqrwP,Polytechnic College,16.503079,80.658639
+vijayawada-PhsSMpTD,Sitara,16.533274,80.605789
+vijayawada-PjTEDMFI,Rail Gate,16.555051,80.776015
+vijayawada-PlhZDhTH,Sunrise City,16.637277,80.338627
+vijayawada-PmPwZxib,Ambedkar Chatu,16.552768,80.730839
+vijayawada-PnoTvlAD,Ice Factory,16.526741,80.633954
+vijayawada-PrLcmBP,Kandulapadu,16.665627,80.623127
+vijayawada-PrcyMLVI,Aanaya Apartments,16.537564,80.594125
+vijayawada-PsisionK,Velagapudi,16.526904,80.511277
+vijayawada-PtCbqkGM,High Court,16.520952,80.486896
+vijayawada-PvQmcbcc,Penamakuru,16.322981,80.828273
+vijayawada-PxhbXTpR,Babai Hotel,16.51733,80.62651
+vijayawada-QBRXGIrx,Autonagar Panta Kaluva,16.495929,80.67112
+vijayawada-QEWklKfn,Kothavanthena,16.515952,80.639687
+vijayawada-QFZCcSjP,Gvrm X Road,16.477626,80.771042
+vijayawada-QGlLAdjt,Vidhyadharpuram Depot,16.534662,80.602125
+vijayawada-QHYsgGzm,Government Press,16.527282,80.638626
+vijayawada-QJQGANtY,Adavinekkalam,16.630963,80.722196
+vijayawada-QKxZbNaN,Chinnaogirala X Road,16.382348,80.826263
+vijayawada-QMdTSInQ,Chikinala Bokinala,16.462354,80.84656
+vijayawada-QMvFAABJ,Chemical Factory,16.455746,80.771745
+vijayawada-QOHvppqC,Kotturu Tadepalli,16.607609,80.618161
+vijayawada-QPUnGwkW,Munagapadu Or Mile Stone,16.776984,80.487144
+vijayawada-QPUrVKQz,Chakalivaripalem,16.392504,80.909582
+vijayawada-QPlOXkZU,Esi Bus Stop,16.523219,80.668766
+vijayawada-QPlyGYqw,Kotturu,16.618646,80.619376
+vijayawada-QRHuSenD,Venakatapuram,16.848989,80.551518
+vijayawada-QSXAqURn,Airport X Road,16.52755,80.78562
+vijayawada-QVuczSpA,Theater Centre,16.52858,80.466702
+vijayawada-QXyjODQt,Ranga Boma,16.496569,80.690576
+vijayawada-QYLBEqOE,Mile Stone,16.210743,80.845883
+vijayawada-QeWZmvAV,Yerrabalem,16.463604,80.566277
+vijayawada-QfFlRVue,Nandamuru,16.45242,80.86232
+vijayawada-QiIQZGxR,Nakkala Road,16.509608,80.631244
+vijayawada-QkjkWSKW,High School Road,16.493261,80.66474
+vijayawada-QnRzxxIm,Ser Centre,16.520332,80.693026
+vijayawada-QrDoVmXS,Gundemeda,16.445658,80.632322
+vijayawada-QzCNslI,Venkatadri Puram,16.842035,80.841082
+vijayawada-RBjWRqeN,Cinemahall Centre,16.673992,80.39776
+vijayawada-RCSFBtSf,Sri Viswasanthi Schools And College,16.377627,80.847944
+vijayawada-RDvhwswe,Tandava Lakshmi By Pass,16.36996,80.838462
+vijayawada-REGTYAdQ,Sitara Centre,16.532855,80.606113
+vijayawada-RIhOQdAM,Boppana Oil Mill,16.452245,80.771371
+vijayawada-RKcbwWHS,Sai Baba Temple,16.54199,80.637684
+vijayawada-RLLYikOv,Arugolanu,16.56171,80.95669
+vijayawada-RMlsSTn,Vadlapudi Centre,16.429766,80.572027
+vijayawada-RRAJDpEW,Gollapudi High School,16.537275,80.584159
+vijayawada-RRuuNze,Sathyanarayanapuram,16.522701,80.643936
+vijayawada-RWsLFyhA,Pedapalem,16.38291,80.65988
+vijayawada-RZMjZjuM,Siris Company,16.488795,80.674561
+vijayawada-RZzAPHLI,Vissannapeta,16.93999,80.78439
+vijayawada-RcMUOuiH,Sun Light,16.504664,80.675447
+vijayawada-RhkDYFku,Vellaturu,16.685601,80.635822
+vijayawada-RlEAFtsz,Old Bus Stand,16.511499,80.620382
+vijayawada-RlxGweTs,Aacham Palam,16.221546,80.871271
+vijayawada-RngQrLjs,P Patnam X Road,16.543743,80.794358
+vijayawada-RoIGRzRw,Budameru Bridge,16.627855,80.553867
+vijayawada-RvXLnlql,RCM Church,16.387958,80.695813
+vijayawada-SBQlRyGD,Nidamanuru Godowns,16.509565,80.724265
+vijayawada-SCKhNUGq,Prasadampadu Or Toyoto Showroom,16.522445,80.68901
+vijayawada-SCnOzBpD,Kondapalli,16.623398,80.546104
+vijayawada-SEyKtsHZ,Pottipadu Toll Plaza,16.572518,80.862612
+vijayawada-SHJbzDV,Kotha Gate,16.60431,80.532815
+vijayawada-SIWMaFxl,Nandigama X Road,16.755991,80.296271
+vijayawada-SLlAvPhC,Ramalayam,16.430969,80.696792
+vijayawada-SLunyXmF,Vidhyadharpuram,16.535252,80.603046
+vijayawada-SMBEgWuH,Chaitanya College,16.486697,80.69923
+vijayawada-SPlAVlpt,Nandigama X Road,16.755948,80.29628
+vijayawada-STZXKUQr,Food Junction,16.521477,80.638211
+vijayawada-SWBnFOBA,Jemigolepalli,16.368131,80.961037
+vijayawada-SXmOxKsb,Mile Stone,16.572736,80.762269
+vijayawada-SZUDgwqG,Mile Stone,16.534419,80.453807
+vijayawada-SbVgoecd,Green Lands,16.718395,80.863972
+vijayawada-SbbGDoIl,Cheruvu Gattu,16.561814,80.742937
+vijayawada-SebkMVtY,Godavarru,16.383474,80.701894
+vijayawada-Sghirfy,Chopparametla,16.678303,80.814852
+vijayawada-ShlQUGPd,Ntpc Vij Or Bodapadu,16.571893,80.682055
+vijayawada-SlGCbNG,Penumaka Guhalu Or Mile Stone,16.484426,80.576312
+vijayawada-SlNefdrn,Jeevan Nagar,16.695554,80.647856
+vijayawada-SpCvzZOP,Rayapudi X Road,16.529497,80.487802
+vijayawada-SrTitOOO,Chirravuru,16.427546,80.65594
+vijayawada-SscZYyRO,Kr Market,16.511837,80.61339
+vijayawada-SuHrLcEv,Atmakuru X Road,16.431116,80.580761
+vijayawada-SuJYEfzx,RTC Workshop,16.53629,80.601707
+vijayawada-SwsSfwDQ,Payakapuram,16.548826,80.655126
+vijayawada-SxtwtfFj,Thumuluru,16.27125,80.749977
+vijayawada-SyNGgBYf,Adavinekkalam,16.630778,80.722107
+vijayawada-TDRqXSsz,Besantroad Or NTR Complex,16.512057,80.62573
+vijayawada-TDYGUAOz,Nidumolu X Road,16.254548,80.93591
+vijayawada-TEWWIup,Mangalapuram,16.584163,80.653067
+vijayawada-TFlkIvV,Kankipadu,16.434258,80.768063
+vijayawada-TGyfHFyS,New Rajarajeswaripeta,16.536369,80.628669
+vijayawada-TISRZCXH,Rice Mill,16.359825,80.838259
+vijayawada-TIclnixl,Undavalli Centre,16.491301,80.601516
+vijayawada-TKOKNyZ,Velvadam By Pass,16.758154,80.649818
+vijayawada-TKTGazio,Mile Stone,16.463659,80.696925
+vijayawada-TMRMePjK,Joji Nagar Church,16.537711,80.599481
+vijayawada-TNOhotcD,Auto Nagar Colony,16.501802,80.670555
+vijayawada-TPyWFNff,Chinna Agiripalli,16.661345,80.784769
+vijayawada-TSUogWLo,Vykuntapuram Clony,16.561277,80.412396
+vijayawada-TTXPBmSK,Mile Stone,16.68464,80.788167
+vijayawada-TTpPJGan,Kesarapalli Panchayat,16.51994,80.777672
+vijayawada-TVwihMBc,Rajeev Gandhi Park,16.508032,80.612264
+vijayawada-TWjHTFqk,Kanchikacherla,16.686062,80.389092
+vijayawada-TYLuSyMH,Veerlapalem Or Mile Stone,16.405607,80.672633
+vijayawada-TYZptBdC,Mile Stone,16.720752,80.809421
+vijayawada-TZoPJJvl,Telladevarapadu Or Ramanannapalem,16.734193,80.525585
+vijayawada-TZqXWwUM,Mile Stone,16.371208,80.897319
+vijayawada-TanmcEZV,Attaluri Vari Palem,16.373589,80.710528
+vijayawada-TbJhJcy,Vedhuru Pavuluru,16.556515,80.73288
+vijayawada-TbwOYAT,Anr College,16.430207,80.969304
+vijayawada-TctIsXiH,Attaluri Vari Palem,16.373536,80.710546
+vijayawada-TnKsyLIH,Vuyyuru Centre,16.365118,80.842403
+vijayawada-ToGMeRu,Veleru X Road,16.63051,80.948438
+vijayawada-TqMKzxZG,Thummalapalli,16.512317,80.617214
+vijayawada-TuHVYGaK,Railway Parcel Office,16.513052,80.616888
+vijayawada-TvBUrQwY,Mustabad Gandhi Bomma,16.552459,80.726653
+vijayawada-TvHkisQ,Siddhartha College,16.505855,80.647411
+vijayawada-TyIXTXMR,Gunadala Vantena,16.523099,80.666299
+vijayawada-TzhWpBdw,Komaravolu Centre,16.369125,80.981384
+vijayawada-UDbpRZih,Chirravuru,16.427544,80.655957
+vijayawada-UERHgWpk,Kolanukonda,16.459049,80.608724
+vijayawada-UIUFlsDR,Mile Stone,16.454726,80.778747
+vijayawada-UJwPoauk,Mustabad Ramalayam,16.55426,80.724144
+vijayawada-UNEwsUSV,Esi Bus Stop,16.523369,80.66873
+vijayawada-UPGrVlrm,A N M High School,16.330388,80.957053
+vijayawada-USlBjkAa,Venu Gopala Swamy Temple,16.41664,80.649165
+vijayawada-UVRGArnJ,Gandhi Bomma,16.497677,80.690815
+vijayawada-UVkrgiOm,Gaddamanugu,16.680154,80.565456
+vijayawada-UWBopShA,Chevuturu,16.695572,80.60043
+vijayawada-UZWJoCWu,Narayanapuram,16.25712,80.882818
+vijayawada-UaFisUIc,Kuderu,16.25529,80.844323
+vijayawada-UcLPScsx,Manipal Or Sundharayya Nagar,16.483875,80.619683
+vijayawada-UdpWGuVw,Duggiralapadu X Road,16.76403,80.51388
+vijayawada-UeDJGpbj,Mile Stone,16.309767,80.749368
+vijayawada-UhvxkDeN,Uppaluru B C Colony,16.488931,80.776992
+vijayawada-UiXpKZTy,Davuluru Cross Road,16.411552,80.789448
+vijayawada-UjKHrqiI,Mile Stone,16.462295,80.805578
+vijayawada-UluQwYCk,Mile Stone,16.461206,80.696735
+vijayawada-UqQKhLLM,Challapalli Bunglaw,16.513478,80.623084
+vijayawada-UqzkcBTU,Mile Stone,16.399298,80.769934
+vijayawada-UuQFUvYJ,Pathapadu,16.579689,80.66466
+vijayawada-UwbLjgMT,Thumuluru,16.271306,80.749824
+vijayawada-UzkMwdIQ,Gollapudi Village,16.54033,80.57765
+vijayawada-VEUDeSnu,Inampudi,16.300183,80.904371
+vijayawada-VEfotShz,Vidhyadharpuram,16.535357,80.603042
+vijayawada-VExmrcZW,Donabanda,16.634406,80.436796
+vijayawada-VJqFZKxl,Swathi Theater,16.526013,80.593707
+vijayawada-VKPCfzbB,Gaddamanugu X Road,16.677361,80.572745
+vijayawada-VOrLTKgE,Ithavaram,16.736862,80.305019
+vijayawada-VQmiryPI,Gaddamanugu,16.68011,80.56547
+vijayawada-VSlVsPEt,Bhagya Nagar,16.490618,80.688778
+vijayawada-VTGYuKKZ,Nagarjuna Hospita,16.485914,80.686707
+vijayawada-VUWGHIO,Narayana College,16.513818,80.754268
+vijayawada-VVLKDDbC,Pedaparupudi X Road,16.431412,80.956755
+vijayawada-VVLiFfOn,H P Petrol Pump,16.568622,80.856916
+vijayawada-VYjizbHA,Hanumantapuram,16.302818,80.88546
+vijayawada-VbqciVb,Lakshmi Talkies,16.361715,80.849004
+vijayawada-VbssTWSN,G Konduru Bank Centre,16.683223,80.57783
+vijayawada-VcdCNoS,Agiripalli,16.679817,80.782886
+vijayawada-VeNqHYYv,Ibrahimpatnam,16.589527,80.521347
+vijayawada-VejGSdp,Bb Gudem Rice Mill,16.57814,80.788321
+vijayawada-VfhvuIeN,Kr Market,16.512404,80.615046
+vijayawada-VhDQYrNt,Pamarru Centre,16.322826,80.960767
+vijayawada-VjXINfDA,Kasariready Plan,16.811871,80.468603
+vijayawada-VksbxJCD,Budameru Vantena,16.529606,80.637935
+vijayawada-VlKoJvNM,Prasadampadu Or Toyoto Showroom,16.522287,80.689099
+vijayawada-VlXsMMnp,Vagu Vanthena,16.704358,80.652729
+vijayawada-VnCtrJav,Pamidimukkala,16.280955,80.865655
+vijayawada-VnHfyoPK,Surampalli X Road,16.601895,80.716
+vijayawada-VnwhiVcT,Makka Masjid,16.570705,80.633122
+vijayawada-VpTYNUEH,Gosala Centre,16.448275,80.748549
+vijayawada-VraepxuJ,Mile Stone,16.625811,80.587958
+vijayawada-VrkPKYda,K L Rao Nagar,16.543547,80.641479
+vijayawada-VtXcFGPh,Mile Stone Or Kothapalem,16.793812,80.496133
+vijayawada-VuwlqLmr,Mile Stone,16.671356,80.400077
+vijayawada-WAQuGwiW,Cheruvu Gattu,16.561861,80.742929
+vijayawada-WBufTFMM,Four Pillar Centre,16.524386,80.604076
+vijayawada-WElYCtou,Andhra Hospital,16.534679,80.586235
+vijayawada-WFUISWY,Pedda Gandhi Bomma Or Mile Stone,16.791332,80.846913
+vijayawada-WFklcTFp,Cinemahall Centre,16.674035,80.397754
+vijayawada-WFxoBQhX,Kr Market,16.51322,80.613538
+vijayawada-WHGxjDxg,Rotari Nagar,16.540543,80.608213
+vijayawada-WKKeFf,Mustabad Gandhi Bomma,16.552465,80.726603
+vijayawada-WKhxDMSn,Kommamuru,16.344902,80.826095
+vijayawada-WKrEcVkj,Ambapuram Panchayat,16.565707,80.628588
+vijayawada-WOexZTXu,Uppaluru Bus Stop,16.484474,80.775255
+vijayawada-WPXDKXSU,Gopuvanipalem Adda Road,16.348634,80.891898
+vijayawada-WRbvolwK,Gaddipadu X Road Or Mile Stone,16.303483,80.867148
+vijayawada-WUNocdCP,Kotha Gate,16.604403,80.532733
+vijayawada-WYHgJdWf,Davuluru Cross Road,16.411316,80.789503
+vijayawada-WgCJMJHE,Barlapudi,16.258079,80.897589
+vijayawada-WgvWrEyq,Aarupampula Centre,16.621173,80.543215
+vijayawada-WhPzHfvk,Surampalli X Road,16.601994,80.71619
+vijayawada-WjXKwmZC,Pedda Gandhi Bomma Or Mile Stone,16.791494,80.846889
+vijayawada-WjcyzDh,Amaravati,16.5696,80.35867
+vijayawada-WkAYlFKw,Madhunapuram,16.27568,80.82742
+vijayawada-WneenbVl,Machavaram Down,16.52146,80.653553
+vijayawada-WpHwjbsn,Apparao Peta,16.581674,80.644709
+vijayawada-WsGQhFTj,Vanukuru Panchayat,16.440924,80.738012
+vijayawada-WscyZzTM,Bsnl Chuttugunta,16.517349,80.644794
+vijayawada-WuutzkwC,Kanumuru,16.340937,80.904897
+vijayawada-WxYctwyC,Mile Stone,16.539831,80.475547
+vijayawada-WxneCFOw,Vallurupalem,16.370621,80.768153
+vijayawada-WxrbZJCJ,Pipula Road,16.54443,80.643319
+vijayawada-XCvlNed,Hanumantulavari Gudem,16.853932,80.833919
+vijayawada-XDBBIlzb,Donka,16.562815,80.727231
+vijayawada-XHMgFTKC,Sss Colony,16.548799,80.575942
+vijayawada-XHZCTLId,Kondapavuluru Church,16.567293,80.761478
+vijayawada-XIdDcZXX,Kadavakollu,16.395828,80.852567
+vijayawada-XIrfuHua,Central Exchange Colony,16.510736,80.6663
+vijayawada-XSBevzYT,Chittinagar,16.530678,80.612138
+vijayawada-XSvNGhNj,Stella College,16.501615,80.657804
+vijayawada-XaiSvjBU,Pathuru,16.468814,80.637195
+vijayawada-XcfMSZV,Venkatapalem X Road,16.504133,80.541127
+vijayawada-XdTApfzX,Thotlavalluru,16.347216,80.784707
+vijayawada-XdqJfLvl,Nandigama,16.77453,80.28964
+vijayawada-XgOviZIe,Pinnamaneni Hospital,16.553803,80.830037
+vijayawada-XgkZBBYc,Gurunanaka SBI Branch,16.504166,80.663952
+vijayawada-XjyLtMuO,Konnamgunta,16.747367,80.825765
+vijayawada-XkbetmhL,Gopavarapu Gudem,16.5882,80.7666
+vijayawada-XpOVoSfz,Komatigunta Lakulu,16.456068,80.797203
+vijayawada-XqyziAey,Yakamaru,16.359675,80.831562
+vijayawada-XspdBMFN,Gudlavalleru Panchayat Office,16.347066,81.05063
+vijayawada-XtpcPtIE,Pamarru Petrol Bunk,16.325794,80.951753
+vijayawada-XuljAeFn,Gandhi Bomala Centre,16.509428,80.639855
+vijayawada-XySZBQfR,Maruthi Nagar,16.763724,80.29212
+vijayawada-XzWThwvw,Pedasanagallu,16.273815,80.926257
+vijayawada-YAHOZypf,Barlapudi X Road,16.257938,80.903049
+vijayawada-YBOPScLA,Jakkampudi,16.583817,80.615334
+vijayawada-YBdcyumy,Chirivada,16.5515,80.92959
+vijayawada-YCYEHjzX,Pidikondalapalem,16.294415,80.853577
+vijayawada-YCoFAJTq,Nidamanuru Village,16.509288,80.725375
+vijayawada-YDKMyLoz,Addada,16.357532,80.986048
+vijayawada-YIkZDYqu,Jammichettu,16.506847,80.644688
+vijayawada-YOYsFSVl,Mudunuru,16.405746,80.904144
+vijayawada-YOlBigrl,Vemanda,16.460464,80.897595
+vijayawada-YVDpqNQX,Kotturu,16.618565,80.619381
+vijayawada-YYxAXhuR,Chinna Avutapalle,16.554464,80.831472
+vijayawada-YbAhbz,Vadlamaanu,16.698492,80.796644
+vijayawada-YbZILvCg,Ramesh Hospital,16.505288,80.660531
+vijayawada-YboDohqO,Kummaripalem,16.520081,80.601366
+vijayawada-YfjtGFGx,Komaravolu,16.366381,80.990032
+vijayawada-YgWQXbOZ,Taluka Office,16.516046,80.625401
+vijayawada-YiadrPmV,Ankammagunta,16.331993,80.971238
+vijayawada-YjeXkLlp,Sitara,16.533595,80.605965
+vijayawada-YkhelxCi,NTR Veternary University Bus Stop,16.523942,80.781953
+vijayawada-YuGaWwxb,Mile Stone,16.589688,80.786674
+vijayawada-ZAnrjrbF,Gangineni,16.75319,80.52258
+vijayawada-ZBRpkeeP,Joji Nagar Church,16.537816,80.599515
+vijayawada-ZBflLlJY,Telaprolu,16.5755,80.894639
+vijayawada-ZCxOABOp,Cinemahall Centre,16.542057,80.805232
+vijayawada-ZDFIoWY,Power Factory Vanthena,16.27776,80.94557
+vijayawada-ZEqVuRJV,Government Hospital,16.51562,80.670594
+vijayawada-ZKTKJAvN,Kothavanthena Samba Murthy Road,16.518743,80.637397
+vijayawada-ZLIMOJWM,Pulluru X Road Or HP Petrol Pump,16.828366,80.628213
+vijayawada-ZLrtCDA,Lenin Centre,16.514465,80.626389
+vijayawada-ZQAIJBXy,Veerankilakulu,16.290796,80.865997
+vijayawada-ZTsimeXl,Food Junction,16.521462,80.638218
+vijayawada-ZUqpexwc,Venkateswara Foundries,16.531749,80.588771
+vijayawada-ZWAkOvwK,Juvvanapudi,16.411404,80.926278
+vijayawada-ZWuvhGJr,Aakunuru,16.388907,80.819074
+vijayawada-ZWwqkVLZ,Government Press,16.52751,80.63898
+vijayawada-ZZiwWrQJ,Kasaranenivaripalem,16.41789,80.71511
+vijayawada-ZcEPVOAB,Rayapudi Centre,16.546275,80.478467
+vijayawada-ZcMVADfd,City Terminal 5,16.5101,80.61662
+vijayawada-ZeWVbRHq,Benz Circle,16.498141,80.652962
+vijayawada-ZgDXZNZ,Ramesh Hospital,16.505372,80.661597
+vijayawada-ZgzhxNmj,Ramanakkapeta X Road,16.873505,80.829057
+vijayawada-ZkOYOllz,Eluru Lakulu,16.51645,80.622264
+vijayawada-ZlxlOMP,Gopalapuram,16.659572,80.744391
+vijayawada-ZpgEIUPc,Power Factory Vanthena,16.277898,80.945598
+vijayawada-ZsBtnGUa,Pidaparthi Palem,16.315669,80.742256
+vijayawada-ZtllhyEK,Kotturu,16.584372,80.879149
+vijayawada-ZuiIfgVj,Kbn College,16.522723,80.611369
+vijayawada-ZwhhQJQK,Godavarru,16.42002,80.755629
+vijayawada-ZwsTEPtI,Saakalapalem,16.305418,80.812077
+vijayawada-ZxSaCzKT,Drain Bridge,16.404181,80.744172
+vijayawada-ZygPxgrL,Sri Viswasanthi Schools And College,16.377623,80.847964
+vijayawada-ZyypgXRu,Chevitikallu X Road,16.683385,80.390419
+vijayawada-aAUEEcEP,Gandhi Bomma,16.49767,80.690834
+vijayawada-aAnNoCUC,Ramalayam,16.347672,80.826793
+vijayawada-aBpajJtM,Mango Research Station,16.812857,80.846122
+vijayawada-aCmRQcQP,Vijaya Spinning Mills,16.460886,80.735541
+vijayawada-aEISJZps,Devarapalli Bus Stand,16.296664,80.821942
+vijayawada-aEbvXmJk,Kothavanthena Samba Murthy Road,16.518647,80.637553
+vijayawada-aGeICtnw,Kondapaneni,16.423384,80.574902
+vijayawada-aMnJAVuY,Inampudi,16.30022,80.904361
+vijayawada-aPPYmlYJ,Vambay Colony,16.541579,80.650714
+vijayawada-aPdmpkph,Happy Resort,16.442068,80.590001
+vijayawada-aQxFcrcf,Jakkampudi,16.583753,80.615455
+vijayawada-agajFdKw,Chagantipadu,16.322433,80.80487
+vijayawada-akZxTzBR,Batlapenumarru,16.288497,80.913182
+vijayawada-atdPytBP,K L Rao Nagar,16.54364,80.641438
+vijayawada-avyXDBqy,Cheruvu Katta,16.577112,80.570338
+vijayawada-bAJvupEu,Babai Hotel,16.517302,80.626477
+vijayawada-bBKoIxrE,InduPalli,16.468211,80.876538
+vijayawada-bCNlpG,Government Hospital,16.515667,80.670446
+vijayawada-bEMGiZyk,Chodavaram,16.428377,80.701058
+vijayawada-bERJlNmP,Mustabad Archi,16.561636,80.732304
+vijayawada-bEToDQM,Penamaluru Centre,16.471063,80.720253
+vijayawada-bEeNhRlD,Kollipara,16.290824,80.748957
+vijayawada-bEqXnQna,Mile Stone,16.570179,80.364205
+vijayawada-bFBKAAdu,Devarapalli Gudem,16.293462,80.825387
+vijayawada-bHJZyCpF,Pt Colony Or Big C,16.499193,80.650384
+vijayawada-bIkPEbZK,Kallam varipalem,16.309384,80.809767
+vijayawada-bPLDILHj,Urvasi Theater,16.518454,80.630786
+vijayawada-bRxkpMnT,Pedda Avutapalle,16.5588,80.839676
+vijayawada-bTDCPv,Koduru,16.726007,80.679972
+vijayawada-bTtFLPGe,Mile Stone,16.316464,80.728824
+vijayawada-bZagGDms,Appikatta,16.410951,80.919775
+vijayawada-beNwNNyi,Lbr Engineering College,16.748489,80.637188
+vijayawada-bgZrQSuA,Mantada Cheruvu,16.341128,80.873242
+vijayawada-bhBKzXac,Ambedkar Chatu,16.552769,80.730907
+vijayawada-bicMWeOB,Pottipadu Toll Plaza,16.572412,80.862687
+vijayawada-bjnazqMm,Guruvindapalli X Road,16.285947,80.829278
+vijayawada-blEmXCDF,Pwd Grounds American Hospital,16.50625,80.631108
+vijayawada-blPibFSn,Tenneru,16.483459,80.815243
+vijayawada-bmCtUUq,Penumaka Guhalu Or Mile Stone,16.484342,80.576142
+vijayawada-bmPezPfY,Mile Stone,16.671368,80.400128
+vijayawada-bsEOFfcK,Sbi,16.591866,80.524663
+vijayawada-bsqkyrUg,Lankapalli,16.221863,80.844451
+vijayawada-buYVhaZs,Gurunanaka SBI Branch,16.504025,80.664038
+vijayawada-buxnEuzo,Telaprolu X Road,16.591161,80.886007
+vijayawada-bzpidQnD,Penumaka,16.485847,80.577108
+vijayawada-cAImEsOH,American Hospital,16.50349,80.63113
+vijayawada-cDgETjdq,Budameru Bridge,16.627793,80.553908
+vijayawada-cEXtfDbt,Kanumuru,16.341454,80.903977
+vijayawada-cGfhHkWW,Telaprolu,16.57551,80.89469
+vijayawada-cHRMSjp,Kotta Vantena Centre,16.515397,80.636864
+vijayawada-cLPsHCmV,Kandulapadu,16.665431,80.623379
+vijayawada-cMfCQWGT,Chittinagar,16.530693,80.612439
+vijayawada-cRVAlnvX,Kamayyatopu,16.483947,80.685961
+vijayawada-cSdayTxr,Pathuru X Road,16.481797,80.621674
+vijayawada-cTgmzRfu,Pedda Avutapalle,16.558686,80.839727
+vijayawada-cUgkGyre,Veerlapalem Or Mile Stone,16.405613,80.672659
+vijayawada-cXARDxVM,Vanthena,16.70454,80.85018
+vijayawada-cXCEtnJg,Chinnaogirala X Road,16.382294,80.826364
+vijayawada-cXbDMrip,Sivaji Cafe,16.522823,80.632257
+vijayawada-cYoSlpp,Amaravati Centre,16.574598,80.359188
+vijayawada-cbSMvRVG,Moguluru Centre,16.635332,80.335351
+vijayawada-ccIVvDxp,Dondapadu Centre,16.545704,80.453592
+vijayawada-ccPeLdoM,Bhaskar Nagar,16.759937,80.654363
+vijayawada-ccUbvxRN,Vidya Nagar,16.661082,80.565469
+vijayawada-cdDhZqgW,Akunuru Malli Pelli,16.398637,80.823929
+vijayawada-cduClUND,Krishnayapalem,16.488576,80.558341
+vijayawada-ciLPLMGo,Pt Colony Or Big C,16.499124,80.6502
+vijayawada-ciNrMxfM,Varadhi Ice Factory,16.502143,80.633341
+vijayawada-cmSNMRZZ,Kunderu,16.418193,80.828674
+vijayawada-cnJOQxWx,Ramakrishnapuram,16.580133,80.554103
+vijayawada-cnUnbvdw,Rajarajeswaripeta,16.53587,80.62592
+vijayawada-coAsYRzM,Ganganamma Temple,16.555366,80.966063
+vijayawada-coBTTbal,Mailurai Or Mile Stone,16.569134,80.631857
+vijayawada-cocpHSRF,Eedara X Road,16.654435,80.732411
+vijayawada-crnrYjtI,Choragudi,16.243445,80.873112
+vijayawada-ctTSMLwb,Madduru,16.40219,80.72872
+vijayawada-cycJeniK,Kattubadipalem,16.65341,80.562678
+vijayawada-cylxQMrD,Uppaluru Bus Stop,16.484325,80.775243
+vijayawada-dBmHitvt,City Terminal 3,16.51018,80.6163
+vijayawada-dDDsUsDe,Yanamalakuduru Ntr Bus,16.483908,80.664744
+vijayawada-dEKoCZAu,Undavalli,16.495594,80.586653
+vijayawada-dEWgcTkj,Christarajapuram,16.50783,80.652822
+vijayawada-dFxzmokS,Mantada Cheruvu,16.341097,80.873251
+vijayawada-dHiZRgEW,Kanasanapalli,16.63616,80.7463
+vijayawada-dLJpiQxE,Satyanarayana Swamy Gudi,16.519152,80.629319
+vijayawada-dMYXWgLi,Chirravuru,16.430082,80.657929
+vijayawada-dOBzgyuZ,Raghavaiah Park Or VCC Bank,16.507926,80.625919
+vijayawada-dOpUPpIg,Banjar,16.834734,80.508032
+vijayawada-dRAqxBBR,Penamaluru Centre,16.471265,80.720545
+vijayawada-dRfLDxFc,Krishnapuram,16.257511,80.869429
+vijayawada-dSNTjtTT,Pappula Millu Or Seetannapeta Gate,16.521164,80.628466
+vijayawada-dUDPqBXM,Ramalayam,16.346118,80.875138
+vijayawada-dUEulwDK,Rk Engineering College,16.61272,80.46785
+vijayawada-dUkgUUsl,Chandra Gudem,16.802039,80.629874
+vijayawada-dXWrKhtj,Ibrahimpatnam,16.589218,80.520395
+vijayawada-dYZoGNfO,Sunnam Padu,16.72368,80.53058
+vijayawada-dYhILTVk,Penumaka,16.485992,80.577131
+vijayawada-dZZPJmeC,Ramalayam,16.347707,80.826827
+vijayawada-dbILxhEy,Ogirala V,16.38917,80.80664
+vijayawada-dbtHDEHx,Ayyanki,16.267978,80.942957
+vijayawada-ddxTdUML,Jemigolepalli,16.368135,80.961017
+vijayawada-dgALTDi,Vijayawada Bus Station,16.50827,80.615365
+vijayawada-dgZiyser,Vidhyadharpuram Depot,16.535357,80.603042
+vijayawada-dkijuZLv,Taluka Office,16.516025,80.625458
+vijayawada-dlXLDMmW,Vtps A Colony,16.598202,80.525891
+vijayawada-dnpwWzOg,Mangalapuram,16.584157,80.653005
+vijayawada-drpfpxGm,Gunadala Centre,16.523018,80.663714
+vijayawada-dsGVwkqo,Gateway Hotel Or Joy Alukas,16.502774,80.640361
+vijayawada-duTSpsmY,Thotlavalluru,16.347197,80.784706
+vijayawada-dzAgYPfJ,Munnaluru Xroad,16.630503,80.343415
+vijayawada-eBmhdhgx,Moguluru By Pass,16.673513,80.385154
+vijayawada-eFyHEvQI,Duggirala Ravamma Temple,16.627868,80.782122
+vijayawada-eGdpvMBN,Rcm High School Mahila,16.600678,80.620089
+vijayawada-eHkdNvpE,Tadigadapa Centre,16.479196,80.698416
+vijayawada-eIcNjQeO,Narayanapuram,16.257104,80.882828
+vijayawada-eQubrUvz,Edupugallu,16.461875,80.755342
+vijayawada-eRbRNBly,Nuzvidu Bus Stand,16.781579,80.848072
+vijayawada-eTzxjUgf,Madhu Garden,16.507629,80.642646
+vijayawada-eYLPjmFd,Aarupampula Centre,16.621153,80.543218
+vijayawada-eYwuQzOB,Apna Bazar,16.534679,80.592946
+vijayawada-ebEYOJx,Cinemahall Centre,16.437652,80.763668
+vijayawada-ebXjYMvp,Gollagudem,16.43992,80.781675
+vijayawada-ecmQpJtW,Kummaripalem,16.51981,80.6023
+vijayawada-edBqEoF,City Terminal 2,16.51024,80.61603
+vijayawada-edsxwjz,Gandhi Bommalu,16.539826,80.64979
+vijayawada-edwjOcii,Madduru,16.545502,80.397093
+vijayawada-ehXOBfAq,Eluru Lakulu,16.516686,80.622996
+vijayawada-eiYMTMHs,Babu Rao Meda,16.520121,80.633886
+vijayawada-einpzovs,Boppana Oil Mill,16.452312,80.771387
+vijayawada-ekbiNBUl,Kuchipudi Grama Panchayat Office,16.254563,80.919284
+vijayawada-elVghxsc,Edupugallu,16.461878,80.755374
+vijayawada-emWvXZfz,H B Colony Gate,16.535817,80.590365
+vijayawada-emgVHTiT,City Terminal 6,16.51,80.61633
+vijayawada-eqbRbQDr,Jagannathapuram,16.728831,80.409401
+vijayawada-etJlFBpe,Peddaogirala,16.393525,80.814129
+vijayawada-etLRUcvL,City Terminal,16.509297,80.615623
+vijayawada-euBRTFEm,C R D A Approved Residential,16.638252,80.340786
+vijayawada-ewkCWEzy,Kotturu Or Ravicherla,16.756132,80.830749
+vijayawada-eyynzWlg,Jakkampudi X Road,16.581985,80.620125
+vijayawada-ezxPWtew,Kennedy Narayana,16.493488,80.689832
+vijayawada-fARLKehC,Gandhi Bomma,16.535226,80.613972
+vijayawada-fAaLTUCW,Rayanapadu,16.572856,80.566771
+vijayawada-fBSLxM,Mandadam Centre,16.520225,80.523602
+vijayawada-fCYvbFcb,Mile Stone,16.411715,80.817472
+vijayawada-fCmCvoax,Gosala Post Office,16.444488,80.744246
+vijayawada-fIcoQzcK,NTR Complex,16.510737,80.625455
+vijayawada-fKKIsUpZ,Srinivasa Mahal,16.524842,80.611418
+vijayawada-fKRRJmoK,Shabad,16.58434,80.61109
+vijayawada-fKbYCtZQ,Mylavaram Centre,16.756182,80.641352
+vijayawada-fMmBncLR,Boppana Oil Mill,16.452274,80.771408
+vijayawada-fQVncjlF,Jeevan Nagar,16.695077,80.647974
+vijayawada-fTbPnlUO,Kallam varipalem,16.309384,80.809744
+vijayawada-fUzuivvl,Venkatapuram,16.719481,80.619772
+vijayawada-fVoWZvMY,Mbt,16.518902,80.69591
+vijayawada-fWZYVxLn,All India Radio Station,16.504915,80.63441
+vijayawada-fbTSwGDH,Rcm Church,16.484367,80.71323
+vijayawada-fbaIWTpx,Siddhartha Medical Hospital,16.516969,80.672101
+vijayawada-fcYqslM,Kr Market,16.51182,80.61252
+vijayawada-fcrlmGUQ,Darga Point,16.539124,80.592145
+vijayawada-fcuCHUcw,Gunadala Panchayat,16.517903,80.664651
+vijayawada-fddDKDFa,Kabela,16.542112,80.609158
+vijayawada-fdoHTBfJ,Moguluru By Pass,16.673239,80.385087
+vijayawada-fhGvoXsc,Agiripalli X Road,16.584948,80.784112
+vijayawada-fkeeksbs,NTR Colony,16.491713,80.604083
+vijayawada-fkkxZsxt,Bapulapadu X Road,16.633606,80.961784
+vijayawada-fmxKASyB,Kuchipudi Centre,16.257937,80.912603
+vijayawada-fpoZtsAm,Food Junction,16.521604,80.637708
+vijayawada-fwdwKUjG,Dornakal Road,16.510051,80.634619
+vijayawada-fxKOVUDz,Penjendra,16.352471,81.00943
+vijayawada-fySokUtI,Pedapulipaka Road,16.460015,80.682481
+vijayawada-gAtbwrtn,Madhu Garden,16.507636,80.642441
+vijayawada-gBKRieij,Wholesale Market,16.534773,80.590356
+vijayawada-gCvWPDLl,Gudavalli,16.512295,80.749568
+vijayawada-gENrgzLd,Royyala Factory,16.290598,80.950997
+vijayawada-gGBgRbOo,Chagantipadu,16.32239,80.80486
+vijayawada-gGWXmdWA,Thulluru Bus Stop,16.529502,80.470271
+vijayawada-gHpsLItK,Chanupallivarigudem,16.621078,80.720354
+vijayawada-gNOpFSqs,Chirivada Or Mile Stone,16.55408,80.92382
+vijayawada-gNcBfvxL,Santhi Nagar,16.568721,80.568638
+vijayawada-gOLDgHVQ,Rayapudi,16.546588,80.482798
+vijayawada-gPVvDZeo,Royal Hotel,16.519338,80.61499
+vijayawada-gQRvihK,Jupudi,16.604912,80.497445
+vijayawada-gRPIurex,Tarigoppala,16.48709,80.83137
+vijayawada-gTOEZeMw,Ankammagunta,16.331983,80.971256
+vijayawada-gUEmCgWK,Chemical Factory,16.712027,80.344492
+vijayawada-gUdSlLye,Gundemeda Donka Road,16.448631,80.649932
+vijayawada-gZIwEfM,Kileswarapuram,16.604808,80.486204
+vijayawada-gbMQbNKh,Narayana College,16.513843,80.753922
+vijayawada-gbzUzovJ,Poranki,16.476224,80.706911
+vijayawada-gcauQihA,Kaluvapamula,16.44286,80.879861
+vijayawada-gfPLFlCc,Kandrika,16.835111,80.497785
+vijayawada-ghHKDdh,Nepalle,16.410433,80.807997
+vijayawada-gkPDwBSm,Sunnapu Battelu Or Siddharth Nagar,16.507468,80.650171
+vijayawada-gmGGgaEH,Panta Kaluva,16.632688,80.616523
+vijayawada-gmJxgRJV,Sri Kanaka Durga Matha Temple,16.561382,80.844507
+vijayawada-gnJuNrB,Iti College,16.507309,80.654196
+vijayawada-gpdzRkQA,Gandhi Mahila Kalasala Or Gandhi Park,16.515991,80.6139
+vijayawada-gqqEgwo,Nri Hospital,16.41511,80.560155
+vijayawada-gvZYLmqJ,Joji Nagar Church,16.537675,80.599448
+vijayawada-gwQkcNBS,Ogirala,16.55402,80.97269
+vijayawada-gxYltHEL,Srikakulam,16.194165,80.847427
+vijayawada-gyTEYdbC,InduPalli,16.468198,80.876523
+vijayawada-gyTfsMur,Borupalem,16.562808,80.456088
+vijayawada-hFjiRgcE,Hanumantulavari Gudem,16.853768,80.833918
+vijayawada-hGKcHOYN,Jammichettu,16.506962,80.644028
+vijayawada-hGbdeJeo,Varadhi Ice Factory,16.502389,80.63318
+vijayawada-hLUgEBkA,Uppaluru Bus Stop,16.48446,80.775359
+vijayawada-hOKOknRq,Mile Stone,16.689538,80.791489
+vijayawada-hOcvILEQ,Andhra Prabha Colony,16.547759,80.638594
+vijayawada-hOkCVZJI,Uma Shankar Nagar,16.488658,80.68768
+vijayawada-hUxcyfsg,Akunuru,16.391516,80.819721
+vijayawada-hVTzeItW,Punadipadu,16.444701,80.770132
+vijayawada-hVUDjmnh,Aakunuru,16.389324,80.818849
+vijayawada-haWOzftc,Mile Stone,16.919981,80.809402
+vijayawada-hbeOXzJx,Thummalapalli,16.512433,80.617388
+vijayawada-hcEIhXLW,Milk Factory,16.541083,80.613283
+vijayawada-hdtOPiid,Nunna High School,16.576582,80.68162
+vijayawada-heYESPdC,Swathi Theater,16.525866,80.593957
+vijayawada-hejMJxEB,Mile Stone,16.411699,80.817492
+vijayawada-heoNTZQU,Velpuru,16.494265,80.759014
+vijayawada-hguXGzlA,Mile Stone,16.433185,80.734222
+vijayawada-hgyVjvKz,Mile Stone,16.570256,80.36423
+vijayawada-hjSshSir,Hanuman Palem,16.267488,80.780709
+vijayawada-hnMRneCh,Mile Stone,16.411164,80.804324
+vijayawada-hpAzuknV,Nunna,16.577008,80.684129
+vijayawada-hqQiVURd,Ramchandrapuram Road,16.413069,80.666958
+vijayawada-hqeCdiUJ,Vtps Old Gate,16.595566,80.528045
+vijayawada-hxbQotuw,Mile Stone,16.411166,80.804304
+vijayawada-hxiHiAiN,Pnbs,16.50907,80.61626
+vijayawada-hyDRtjKZ,Autonagar Gate,16.491635,80.668342
+vijayawada-iAdTrBvV,Chittinagar,16.530562,80.612484
+vijayawada-iBDKWQiM,Srk Engineering College,16.517179,80.699383
+vijayawada-iEGfizqI,Iti College,16.507289,80.654578
+vijayawada-iLXPDFll,Devarapalli Bus Stand,16.297642,80.817845
+vijayawada-iMSiQFO,City Terminal 4,16.50998,80.6161
+vijayawada-iMtEpLvT,Enikepadu,16.514277,80.705833
+vijayawada-iNlRgmYB,Bandar Vantana Tvlr,16.355656,80.808852
+vijayawada-iOArBgeq,Chevipikallu,16.622088,80.363634
+vijayawada-iOtBpJmH,Fire Station,16.505336,80.628071
+vijayawada-iPQIteFZ,Venu Gopala Swamy Temple,16.416646,80.649147
+vijayawada-iSuQqjoK,NTR Veternary University Bus Stop,16.524054,80.781843
+vijayawada-iSwIZnjU,Iron Yard,16.538855,80.596009
+vijayawada-iTZVuDws,Kolavennu,16.434072,80.794532
+vijayawada-iWPTdphZ,Vellaturu Church,16.684504,80.640973
+vijayawada-iWzwEvOB,Manikonda,16.447923,80.833341
+vijayawada-ibzrPRiO,Barlapudi,16.25811,80.897559
+vijayawada-idyDygMR,Chevitikallu X Road,16.683303,80.390421
+vijayawada-ifMcrPSu,Vijaya Spinning Mills,16.460899,80.735754
+vijayawada-igVeUAcy,Inapur Bus Stand,16.247099,80.834124
+vijayawada-ihkfcilV,Vallurupalem,16.370618,80.768169
+vijayawada-iiBVOFu,Nutakki,16.413849,80.649762
+vijayawada-iknPBjFO,Mile Stone,16.413803,80.711377
+vijayawada-iksWHUMu,Mustabad Masjid Centre,16.556797,80.725022
+vijayawada-imqbqhUQ,Kavuluru,16.62837,80.58355
+vijayawada-ioUISWJB,NTR Colony,16.292796,80.863428
+vijayawada-ioiDEGn,Sarada College,16.519566,80.631211
+vijayawada-ipyyRqxy,Harichandrapuram,16.570537,80.439728
+vijayawada-irLVNAWW,Darga,16.529534,80.590188
+vijayawada-iraJDxNk,Tippanagunta,16.571967,80.942211
+vijayawada-isglcMQE,Benz Circle,16.498687,80.654752
+vijayawada-itHGebij,Iluru,16.26302,80.83039
+vijayawada-ithQHSWF,Dav School,16.609479,80.535267
+vijayawada-ivDNBqpB,West Ibrahimpatnam,16.597867,80.512479
+vijayawada-ivNKfchm,Addada,16.357474,80.98614
+vijayawada-ivaDZKIM,Sai Baba Temple,16.526579,80.635325
+vijayawada-iwDkHWei,Mandadam  Cinema Hall,16.521578,80.520848
+vijayawada-iwdZpnb,Venkatapuram,16.719389,80.619759
+vijayawada-ixCoxGDQ,Vallabhpuram,16.35261,80.722983
+vijayawada-izCsJHWP,Mile Stone,16.43568,80.646062
+vijayawada-jALjuzII,Prodduturu X Road,16.417358,80.782319
+vijayawada-jAfFLetx,Sss Colony,16.548945,80.576017
+vijayawada-jBdklqCF,Manthena,16.484357,80.798736
+vijayawada-jBknbxQg,Satyanarayanapuram,16.627297,80.446515
+vijayawada-jCbQqoYz,Kesarapalli X Road,16.520729,80.775698
+vijayawada-jFkBuupz,Mile Stone,16.713272,80.856787
+vijayawada-jHVdIuyt,Tummalapalem,16.573777,80.531114
+vijayawada-jJFimILu,Sunrise City,16.637323,80.338663
+vijayawada-jOGqPAgn,Mile Stone,16.4432,80.651114
+vijayawada-jQsDmweg,Madhura Nagar Gate,16.526358,80.646395
+vijayawada-jQskJjtx,Bandar Vantana Tvlr,16.355676,80.808866
+vijayawada-jYNYYYGk,Mile Stone,16.589667,80.786675
+vijayawada-jYyFzInv,Gaddamanugu X Road,16.67735,80.57273
+vijayawada-jaSvSEMb,Panchayat Office,16.429212,80.699185
+vijayawada-jjqhlMQr,Pedaparupudi X Road,16.43142,80.956816
+vijayawada-jkUPYweq,Vedhuru Pavuluru,16.556493,80.732858
+vijayawada-jmEEwWiS,Currancy Nagar,16.519959,80.675209
+vijayawada-jmPHnMKG,Pothavarappadu,16.667463,80.754964
+vijayawada-jmyVejfh,Pasuvula Hospital Or Indira Gandhi Stadium,16.503532,80.638327
+vijayawada-jnvKxfXN,Balliparru,16.340067,80.951269
+vijayawada-jqiGkBvg,Kanakavalli,16.33401,80.829227
+vijayawada-jqwwzBQJ,Eluru Lakulu,16.516723,80.622668
+vijayawada-jryxXAXX,Pamula Kaluva,16.56303,80.621233
+vijayawada-jsgUjbpP,Nunna,16.577003,80.684109
+vijayawada-jzFBFRsw,Ravicherla X Road,16.724881,80.81197
+vijayawada-kBlZnxhk,Patamata,16.495153,80.660752
+vijayawada-kFYAKwyS,Jamalapuram,16.830818,80.52003
+vijayawada-kFkFTZec,Kurumaddali,16.332097,80.92858
+vijayawada-kIjKqjtt,Velvadam,16.761011,80.663023
+vijayawada-kIuWophm,Kobbari Thota,16.552936,80.617694
+vijayawada-kOxQzdhu,Chinnaogirala X Road,16.382322,80.826512
+vijayawada-kPPmmTcg,Mustabad Ramalayam,16.55425,80.72416
+vijayawada-kQTdpsAi,Benz Circle,16.498378,80.652736
+vijayawada-kUyayBJU,Kadavakollu,16.395833,80.852587
+vijayawada-kXINYpWQ,Kankipadu,16.434504,80.767972
+vijayawada-kXINlFpu,Paidurupadu,16.600163,80.579332
+vijayawada-kXJbxCBP,Mile Stone,16.462272,80.805589
+vijayawada-kXXjpYNR,Gollapudi Or Mile Stone,16.539881,80.582665
+vijayawada-kaMYCKnu,Pedamaddali X Road,16.347688,80.980846
+vijayawada-kiOGleeU,Chirivada Or Mile Stone,16.55408,80.923781
+vijayawada-kikiRcRN,Velagaleru,16.645649,80.612355
+vijayawada-kilzWnyq,Mangalagiri,16.43386,80.56555
+vijayawada-kiqUbyGU,Chittinagar,16.530534,80.61237
+vijayawada-kktPiZsW,Penamakuru,16.32302,80.82826
+vijayawada-kltsjboL,Autonagar Gate,16.491609,80.668598
+vijayawada-knwxjdMm,Pedamaddala,16.346443,80.953223
+vijayawada-koHrIcqI,Zstc,16.533394,80.792372
+vijayawada-koMjZPwJ,Seetanagaram Boat Gate,16.493024,80.602243
+vijayawada-kpjqtGyy,Hanuman Temple,16.807859,80.630032
+vijayawada-ksjbjYGU,Veranki Village,16.298392,80.854715
+vijayawada-kuZPSMrR,Essar Oil Bunk,16.277082,80.746857
+vijayawada-kwBHmwWz,Bhavanipuram Police Station Or Water Tank,16.536055,80.593504
+vijayawada-kwxOerUD,Mile Stone,16.883503,80.825848
+vijayawada-kxpIcvog,C R D A Approved Residential,16.638267,80.340818
+vijayawada-kzvenESg,Vidya Nagar,16.66093,80.56544
+vijayawada-lBDImkpT,Ser Centre,16.520249,80.692948
+vijayawada-lCUWFiHZ,Ayyappa Nagar,16.487004,80.670316
+vijayawada-lDChbocI,Mamidithota,16.725262,80.312285
+vijayawada-lDbsWtJC,Panja Centre,16.52124,80.615712
+vijayawada-lFBZMLYD,Kondaparava Road,16.9096,80.818925
+vijayawada-lFiIrwzn,Pedamaddali X Road,16.347701,80.980826
+vijayawada-lJtIFjdb,Appikatta,16.41097,80.919774
+vijayawada-lKDVJee,Peddaogirala,16.393492,80.813947
+vijayawada-lKstpiyk,C Block Apartment,16.537517,80.656083
+vijayawada-lOdyCIOi,Babu Rao Meda,16.5204,80.634226
+vijayawada-lOlEZuZe,Budameru Vantena Djr Engineering,16.515911,80.76075
+vijayawada-lPdMSeyH,Sri Venkateswara Swamy Temple,16.307967,80.956726
+vijayawada-lPfaLMpZ,Mile Stone,16.474082,80.836414
+vijayawada-lRfnehds,Sathyanarayanapuram,16.52272,80.64393
+vijayawada-lRpLULgv,Vijaya Talkies,16.514357,80.632579
+vijayawada-lRtYepn,Kabela,16.541761,80.608911
+vijayawada-lTVOXPFg,Meri Matha Church,16.523241,80.660024
+vijayawada-lWGxoovE,Kummaripalem,16.52009,80.60264
+vijayawada-lZzgCfFi,Komatigunta Lakulu,16.456082,80.797219
+vijayawada-laBswTHj,Mile Stone,16.443196,80.651093
+vijayawada-lbprEmk,Manipal Or Sundharayya Nagar,16.48383,80.619722
+vijayawada-lcnxRFiW,Sachivalayam,16.514314,80.516816
+vijayawada-lmOgGeFz,Holy Spirit School,16.247484,80.911783
+vijayawada-lnrRemg,Apsp Betalien,16.43426,80.584015
+vijayawada-loCsNXEL,Venkatadri Puram,16.842023,80.841106
+vijayawada-loXJqXPJ,Balaji Nagar,16.472315,80.697425
+vijayawada-lpYLesmh,Yerrupalem Railway,16.82434,80.47141
+vijayawada-lsrZKA,Yanamalakuduru Lakulu,16.482294,80.668197
+vijayawada-mBpkkxEm,Vtps B Colony,16.61347,80.53704
+vijayawada-mGqJTTk,Eenadu,16.497039,80.656129
+vijayawada-mHxeBFNE,Mamidithota,16.725274,80.31245
+vijayawada-mKCsDPO,Shivalayam,16.531385,80.596682
+vijayawada-mKJbxgss,Pidaparthi Palem,16.315681,80.742193
+vijayawada-mMjEFDmd,Kothapalem,16.77887,80.515643
+vijayawada-mNJyzksu,High School,16.655646,80.61596
+vijayawada-mPSDrAiG,Veerankilakulu,16.290733,80.866115
+vijayawada-mSydvTUf,Budameru Vantena,16.529588,80.638164
+vijayawada-mThvyfed,Kollipara,16.290907,80.748929
+vijayawada-mUJRPmCo,Siris Company,16.488721,80.674968
+vijayawada-mWBwcvJo,Ramavarappadu Ring,16.524232,80.677112
+vijayawada-mWSyfpgR,G Konduru,16.678998,80.574534
+vijayawada-mbkviNx,Kotta Vantena Centre,16.515314,80.637111
+vijayawada-mbrimpsJ,Annavaram,16.827965,80.843669
+vijayawada-mcEOzvV,Gollagudem,16.640513,80.725187
+vijayawada-mcZswknO,Teachers Colony,16.503756,80.665187
+vijayawada-mclrmHoY,Old Bus Stand,16.511995,80.620065
+vijayawada-mdhtQTop,Kunderu,16.41821,80.828633
+vijayawada-mjQcQLhG,Ganganamma Gudi,16.538272,80.640955
+vijayawada-mleiMST,Radham Centre,16.51246,80.60776
+vijayawada-mnGJSjEv,Mile Stone,16.348406,81.038251
+vijayawada-mnKxpOeP,Pamula Kaluva,16.563007,80.621489
+vijayawada-mnbtSsqm,Mile Stone,16.534474,80.453839
+vijayawada-mqdGQtue,Madhura Nagar,16.527754,80.646989
+vijayawada-mrGIqoBV,Penamaluru,16.460809,80.717006
+vijayawada-msPbQBqZ,City Terminal 1,16.51011,80.61578
+vijayawada-msyNqLVg,Bank Colony,16.513219,80.66842
+vijayawada-muZDdABp,Jakkampudi X Road,16.581872,80.620181
+vijayawada-mwqeulVI,Prodduturu X Road,16.417258,80.782307
+vijayawada-mxxndTVK,Lotus Landmark Road Or Prabhas College,16.525442,80.631953
+vijayawada-myDjdKl,Ganguru Centre,16.466201,80.730309
+vijayawada-myMAuQmB,Shivalayam,16.531437,80.596804
+vijayawada-mzZasaha,Kavvuluru Centre,16.629846,80.583448
+vijayawada-mzirePVb,Ramachandra Puram X Road,16.590972,80.703728
+vijayawada-nBgZjxPW,Saakalapalem,16.305673,80.811973
+vijayawada-nDslTXIU,Mantada,16.35581,80.877991
+vijayawada-nEaPdmQe,Gosala Bus Stand,16.443079,80.742005
+vijayawada-nFiqcJDV,Gunadala Power Office,16.523686,80.672857
+vijayawada-nFnXaiRS,Mile Stone,16.210749,80.845864
+vijayawada-nFvMZDxm,Surampalli Village Or Surampalli Centre,16.585853,80.723321
+vijayawada-nGmNOouq,Pottipadu,16.575941,80.867851
+vijayawada-nHmmgvRD,Dondapadu Colony,16.541534,80.454333
+vijayawada-nKBPAGOq,Iron Yard,16.538963,80.596016
+vijayawada-nLDHAYn,Pamarru Bus Stand,16.323745,80.95739
+vijayawada-nPvsKGoZ,Poranki,16.476147,80.706749
+vijayawada-nSVFPFRz,Gundemeda,16.445663,80.632304
+vijayawada-nSwANefz,Machavaram Down,16.521719,80.653799
+vijayawada-nTeJStFD,Keesara Toll Gate,16.717789,80.323914
+vijayawada-nTgVvumn,Chopparametla,16.678328,80.814713
+vijayawada-nYRQBDZl,H B Colony Gate,16.535803,80.59036
+vijayawada-nYhiXjD,West Ibrahimpatnam,16.597444,80.512858
+vijayawada-ncYcnIh,Zonal Work Shop,16.53113,80.6006
+vijayawada-neByerCi,Mile Stone,16.425523,80.700591
+vijayawada-neKxaoyI,Aanaya Apartments,16.53762,80.594168
+vijayawada-neimUgHg,Bhadirajpallem,16.33215,80.79331
+vijayawada-nfEYIKDy,Tumula Centre,16.477529,80.703389
+vijayawada-nhAXKgxN,Priya Pickles,16.473219,80.715156
+vijayawada-njLFFco,Wagon Work Shop Colony,16.586566,80.550209
+vijayawada-nktDmAkz,Seetharamapuram,16.582215,80.657141
+vijayawada-nljhigBC,Cinemahall Centre,16.541973,80.805297
+vijayawada-nmVvKwDA,Mutyalampadu X Road,16.662698,80.61863
+vijayawada-nnwsJyGD,Mile Stone,16.901392,80.823971
+vijayawada-nprxOrdd,Ayyanki,16.267969,80.942976
+vijayawada-nrFBustR,Sreenagar Supar Bazar,16.525098,80.638621
+vijayawada-nrKjiei,Tadepalli Toll Gate,16.479936,80.617854
+vijayawada-nsFprAxr,Pedaparupudi X Road,16.431409,80.956774
+vijayawada-nsMFChkP,Madhura Nagar Gate,16.526339,80.64649
+vijayawada-nswMVDl,Surampalli Village Or Surampalli Centre,16.585868,80.723307
+vijayawada-nubqVISQ,Peddapuram,16.7918,80.45384
+vijayawada-nvsoQjnN,G Konduru,16.679018,80.574583
+vijayawada-nytsUmsS,Dulipudipalem,16.28965,80.83264
+vijayawada-nzRLbymB,Kesarapalli X Road,16.520748,80.775704
+vijayawada-oAHgUxlB,Autonagar Uc Centre,16.50314,80.67454
+vijayawada-oAJOiCxf,Besantroad,16.510559,80.626455
+vijayawada-oALrjQrz,Vijayawada Railway Station,16.517546,80.619769
+vijayawada-oBhCKTOQ,Kkr College,16.511604,80.743077
+vijayawada-oCBGTISj,Sri Sitaramulu Temple,16.463757,80.718017
+vijayawada-oDdewbZ,Cement Factory,16.524048,80.630451
+vijayawada-oECrwjPp,Kamineni Hospital,16.496157,80.702741
+vijayawada-oEyMrRdQ,Uppaluru B C Colony,16.48891,80.776969
+vijayawada-oJnwlsvL,Sikhamani Centre,16.507175,80.64013
+vijayawada-oKcskdEp,Santhi Nagar Kavuluru X,16.628759,80.55073
+vijayawada-oLZGMDEC,Kr Market,16.512307,80.614765
+vijayawada-oOOxAzTz,Kondapavuluru,16.5711,80.76178
+vijayawada-oQWfkVtc,Ramalayam,16.346125,80.87512
+vijayawada-oRVwKoxN,Challapalli Bunglaw,16.512919,80.622948
+vijayawada-oTvGqRXL,Edupugallu X Road,16.450773,80.745314
+vijayawada-oUoXvMcl,Kothavanthena,16.516004,80.639453
+vijayawada-oXRGFus,G Konduru Bank Centre,16.68335,80.57792
+vijayawada-oXWQPNMz,Manthena,16.48435,80.79875
+vijayawada-oYiFvJgw,Mustabad Archi,16.561648,80.732349
+vijayawada-oaTEdzhB,Bollapadu,16.40981,80.884227
+vijayawada-omPmSano,Rayanapadu X Road Or Nallakunta,16.558269,80.567924
+vijayawada-ongmwZfe,Gollapudi Or Mile Stone,16.540231,80.582791
+vijayawada-osBmBUPB,Balliparru,16.340059,80.951287
+vijayawada-osNdqsP,Fire Station,16.505185,80.628563
+vijayawada-oswOxrNs,P Patnam X Road,16.54362,80.794435
+vijayawada-ovHZRRAf,Ibrahimpatnam,16.588978,80.521435
+vijayawada-oyuEzBKB,Madduru,16.545502,80.396959
+vijayawada-ozGGsHgq,Pamarru Bus Stand,16.323117,80.957584
+vijayawada-pAhxHiMP,Kennedy Narayana,16.493483,80.689851
+vijayawada-pBMdTHdu,Gunadala Power Office,16.52376,80.672487
+vijayawada-pBhVnoE,Sai Hotel,16.500089,80.673046
+vijayawada-pEJDwDoW,Gundemeda Donka Road,16.448716,80.64984
+vijayawada-pEtzOqdC,Taluka Office,16.516056,80.625427
+vijayawada-pFitJyLt,Undavalli Guhalu,16.497936,80.583403
+vijayawada-pHUgrugo,Garegepadu,16.341741,80.830512
+vijayawada-pJvtHVfW,Gollapudi Centre,16.544246,80.579486
+vijayawada-pNGQVqze,Anr College,16.430184,80.969321
+vijayawada-pNLfZGyO,Gopavarapu Gudem,16.588339,80.766608
+vijayawada-pOSDCYnC,A N M High School,16.33036,80.957083
+vijayawada-pPMrCeKL,Gandhi Bomma Centre,16.539651,80.800173
+vijayawada-pPVphSEW,Mile Stone,16.399328,80.769973
+vijayawada-pSdITUTQ,Atkuru,16.564996,80.851088
+vijayawada-pTiWCxOC,Autonagar Bus Terminal,16.49065,80.67106
+vijayawada-pTraSLND,Kanuru,16.500118,80.691072
+vijayawada-pXrHwuEV,Harichandrapuram,16.570602,80.43967
+vijayawada-pXsCUcyV,Kodurupadu,16.607508,80.905484
+vijayawada-pXyVMZJk,STBL Colony,16.458919,80.719697
+vijayawada-pYThKiZf,Mile Stone,16.920031,80.809425
+vijayawada-paooxEIU,Penamaluru,16.460812,80.716988
+vijayawada-pcTPkkfc,Chirivada X Road,16.566883,80.901316
+vijayawada-peFLeYCL,Vtps B Colony,16.613249,80.537055
+vijayawada-peZuOfdq,Kandhari,16.500722,80.646084
+vijayawada-peskOXkX,Agiripalli X Road,16.584997,80.784098
+vijayawada-pnAOUnKv,Kotturu,16.58442,80.879397
+vijayawada-pniCGvOS,Munnangi,16.328258,80.721353
+vijayawada-powkcJHi,Srinivasa Theater,16.474047,80.712863
+vijayawada-prXGyre,Swathi Theater,16.526092,80.593935
+vijayawada-pspgQCeJ,Chevitikallu X Road,16.683317,80.390407
+vijayawada-pwpJAPR,Mandadam Gachhu Centre,16.519149,80.525847
+vijayawada-pwtohFf,Veeravalli High School,16.610877,80.912239
+vijayawada-pxPcjvxH,Krishna Hotel Or Ajit Singh Nagar,16.540419,80.641947
+vijayawada-pzDyujVl,Kondapalli Khila Road,16.620692,80.540482
+vijayawada-qBinIqtt,Ketanakonda Kotikalapudi,16.623144,80.45247
+vijayawada-qDjLzHcH,Pamarru Petrol Bunk,16.325787,80.951715
+vijayawada-qEIBTCqi,Mile Stone,16.625691,80.587993
+vijayawada-qEiPirDE,Sai Hotel,16.499854,80.673044
+vijayawada-qEmqntzc,Kondapavuluru Church,16.567301,80.761497
+vijayawada-qEzYQJcG,Kasaranenivaripalem Road,16.416896,80.72949
+vijayawada-qFJZMy,Raghavaiah Park Or VCC Bank,16.508254,80.625643
+vijayawada-qFhPUfYh,Gollapudi Centre,16.544112,80.579409
+vijayawada-qHCJHFBT,Kuntamukkala X Road,16.724604,80.625923
+vijayawada-qIMKNVfa,Wholesale Market H B Colony,16.536778,80.588348
+vijayawada-qMdBSEjx,NTR Circle,16.496874,80.658051
+vijayawada-qOLMottA,Kesarapalli Panchayat,16.519926,80.777684
+vijayawada-qQKdSdji,Kankipadu,16.434115,80.768215
+vijayawada-qRDsHErB,Ramannagudem,16.750754,80.859897
+vijayawada-qUXpTGBs,Yerrupalem,16.82635,80.471839
+vijayawada-qVpfltHK,Vuyyuru Centre,16.365369,80.842725
+vijayawada-qYgLmReA,Mile Stone,16.454706,80.778744
+vijayawada-qYhTqZke,Chikinala Bokinala,16.4624,80.846547
+vijayawada-qcDWcxmN,Partha Sarthi Nagar,16.550048,80.632632
+vijayawada-qcFYRzLf,Kapileswarapuram,16.323971,80.865065
+vijayawada-qffTdUkn,Vykuntapuram,16.568366,80.413263
+vijayawada-qfnDTGY,Nuzvidu Centre,16.786901,80.84687
+vijayawada-qgtvMLjd,Vtps A Colony,16.598389,80.525925
+vijayawada-qiuPVhGg,C Colony,16.59792,80.51524
+vijayawada-qlZBtCwZ,Anuradha Chemicals,16.55037,80.822852
+vijayawada-qnZZqKRD,Manikonda High School,16.449394,80.824868
+vijayawada-qoCpxZAi,Gopavanipalem X Road,16.357065,80.894827
+vijayawada-qpHPdGlj,Good News School,16.480454,80.622782
+vijayawada-qqUcinMZ,Ramesh Nagar,16.562072,80.557428
+vijayawada-qtbngjTi,Sfs School,16.680922,80.798682
+vijayawada-qxdPIcFo,Chaitanya College,16.468568,80.726701
+vijayawada-qzMWWeux,Gollapudi High School,16.53745,80.584163
+vijayawada-qzduwLi,Santhi Nagar,16.568739,80.568611
+vijayawada-rBgBpgoW,Sarada College,16.519971,80.631523
+vijayawada-rDMcVfPN,Ananthavaram Or Mile Stone,16.546762,80.406681
+vijayawada-rDnpMWHh,Chinaparupudi,16.397162,80.926576
+vijayawada-rGqsvCp,Kuntamukkala X Road,16.724654,80.625949
+vijayawada-rHhbJovW,Kattubadipalem,16.653689,80.56277
+vijayawada-rKGNDmV,Maseedu Centre,16.363055,80.84526
+vijayawada-rKRggBvk,Anuradha Chemicals,16.550692,80.823212
+vijayawada-rKZxpHvT,Tadigadapa Centre,16.479173,80.699228
+vijayawada-rKgZcBOD,Andhra Hospital,16.534727,80.586358
+vijayawada-rOSGxLYS,S M I House,16.635946,80.336817
+vijayawada-rQNdMOt,Tenneru,16.48347,80.815279
+vijayawada-rVGFZVYL,Therissa Nagar,16.763789,80.857953
+vijayawada-rXJtpuB,Santhi Nagar Kavuluru X,16.628827,80.550799
+vijayawada-rcLkjMBQ,Brundavan Centre,16.513824,80.628049
+vijayawada-reBJvEoI,Sitara,16.53346,80.606075
+vijayawada-reHdEnfC,Guest House,16.509681,80.636141
+vijayawada-rfliauUg,Movva,16.225173,80.913342
+vijayawada-rgXxSJyL,Munagapadu Or Mile Stone,16.776941,80.487175
+vijayawada-rgqQrmTP,Kotturu Or Ravicherla,16.756219,80.830828
+vijayawada-rhEuwyLv,Gudavalli,16.512396,80.749448
+vijayawada-rhbEMixZ,Nakkala Road,16.510766,80.63148
+vijayawada-ribylTj,Gannavaram,16.543618,80.8075
+vijayawada-rimQlFgR,Vadlamaanu,16.698599,80.796735
+vijayawada-riuDNVJO,Usha Rama Engineering College,16.580421,80.874257
+vijayawada-rkTwEZPW,Sri Chaitanya Techno,16.442242,80.757339
+vijayawada-rmKvhAHO,Panta Kaluva,16.63251,80.616623
+vijayawada-rmXnFaKa,NTR Circle,16.496353,80.657322
+vijayawada-rotTXqKF,Gunadala Vantena,16.523213,80.666599
+vijayawada-rqtltDqB,Nagendra Swamy Temple,16.438613,80.701443
+vijayawada-rqwpKZpf,Bollapadu,16.409792,80.884238
+vijayawada-rugBdljp,Godawarulakulu,16.430049,80.763059
+vijayawada-rwSPzZng,Kamayyatopu,16.483838,80.685962
+vijayawada-rwXAKDN,Telaprolu X Road,16.591265,80.885926
+vijayawada-rwdwwRnE,Mamidithota,16.718511,80.661473
+vijayawada-sClJXrYT,Sub Collector Office Rythu,16.506894,80.628346
+vijayawada-sEyxyJGM,Uma Shankar Nagar,16.488663,80.687662
+vijayawada-sGZmvQU,Kondapavuluru,16.571051,80.76174
+vijayawada-sJAVuAYB,Mulapadu,16.609101,80.472569
+vijayawada-sJhJCPFR,NTR Circle 1,16.496472,80.658806
+vijayawada-sKMAIrFF,Rayanapadu,16.572843,80.566756
+vijayawada-sLFhJOe,Tadepalli Toll Gate,16.480267,80.61716
+vijayawada-sRvWwLZg,Nuts Foundry,16.564661,80.676884
+vijayawada-sTpFTJVx,Munagapadu Or Mile Stone,16.705099,80.545888
+vijayawada-sUAmcqzQ,Neppallimaseedu Centre,16.403166,80.79999
+vijayawada-sVvqclvK,Kanakavalli,16.33398,80.82926
+vijayawada-sWSnXDgj,Lenin Centre,16.514655,80.627284
+vijayawada-sbelVmKL,Gopuvanipalem Adda Road,16.348557,80.892198
+vijayawada-scxQQtqQ,Bandaru Lakulu,16.508486,80.622881
+vijayawada-sgIZApX,Chanupallivarigudem,16.621073,80.720332
+vijayawada-shslQmNg,Dabakotlu Centre,16.537947,80.636417
+vijayawada-soFUkvyq,Madhura Nagar,16.527657,80.646862
+vijayawada-ssxFevtN,Vagu Centre,16.527026,80.611146
+vijayawada-stzCKjPP,Darga,16.529687,80.59013
+vijayawada-sunuxhUU,Kundavari Kandrika,16.579145,80.668834
+vijayawada-sxFubihO,Chinna Avutapalle,16.554893,80.832039
+vijayawada-syClKzeE,Kaluvapamula,16.442826,80.879829
+vijayawada-szeWdCsq,Yanamalakuduru Lakulu,16.482282,80.668183
+vijayawada-tExEdVov,Sri Venkateswara Swamy Temple,16.308091,80.956777
+vijayawada-tJvGtWBl,Gudem Madhavaram,16.79397,80.47619
+vijayawada-tMmPicUE,Guest House,16.509095,80.633946
+vijayawada-tNtwMDOz,Mile Stone,16.414252,80.77695
+vijayawada-tOydyZKv,Apparao Street,16.516082,80.616739
+vijayawada-tQBDVElL,Srr College,16.518181,80.64832
+vijayawada-tQQACfbi,Undavalli,16.495873,80.586397
+vijayawada-tScgHvXj,Kandrika,16.551345,80.659423
+vijayawada-tTfjNcSA,Mailurai Or Mile Stone,16.569145,80.631844
+vijayawada-tXCVPmmS,Gurrajupalem,16.73813,80.632415
+vijayawada-tgREDBFs,Akunuru,16.391529,80.819694
+vijayawada-thsigUyc,Malkapuram,16.523669,80.519002
+vijayawada-tikOwDVI,Mvr College,16.645732,80.4271
+vijayawada-tlhVdJYm,Undavalli Guhalu,16.497915,80.5834
+vijayawada-tnsxXRPF,Ravicherla X Road,16.724826,80.811957
+vijayawada-tqAJLpgs,Neppallimaseedu Centre,16.403269,80.800065
+vijayawada-tvDPIWFH,Penjendra,16.352538,81.009096
+vijayawada-tvjTPbHz,Tippanagunta,16.571994,80.942305
+vijayawada-txcnBJQJ,Ramalayam Moguluru Bus Station,16.637153,80.333444
+vijayawada-tyqwrJpk,Devi Nagar,16.531279,80.647448
+vijayawada-uAvvnbDY,Andhra Bank,16.594193,80.527219
+vijayawada-uChEgAAn,Kondavaram,16.235558,80.939845
+vijayawada-uDyPvKOR,Juvvanapudi Bridge,16.433023,80.936815
+vijayawada-uEDKrbbC,Vinayakudi Gudi,16.51205,80.61104
+vijayawada-uGGSKFlX,Kandrika X Road,16.722799,80.672774
+vijayawada-uHVwPkYD,Sreenagar Supar Bazar,16.525572,80.638667
+vijayawada-uHgGpOLz,Kannur Shivalayam,16.499041,80.690953
+vijayawada-uIxkppRn,Purushottampatnam,16.560382,80.759191
+vijayawada-uJRnwvzd,Makka Masjid,16.570696,80.633138
+vijayawada-uLqJyAkq,Gas Company,16.651157,80.562134
+vijayawada-uOinWdvx,Surampalli X Road,16.601849,80.716056
+vijayawada-uQzlAWVJ,Siddhartha Medical Hospital,16.516589,80.671811
+vijayawada-uRUXeGDN,Kesarapalli X Road,16.521405,80.775703
+vijayawada-uRWMhpEs,Wholesale Market H B Colony,16.536754,80.588362
+vijayawada-uRdmsWdi,Mylavaram Centre,16.756088,80.64135
+vijayawada-uTirxTRj,Pinapaka,16.65824,80.57721
+vijayawada-uUruepAi,Sitapuram Colony,16.47684,80.71698
+vijayawada-uVxAGFzo,Pamidimukkala,16.28094,80.865671
+vijayawada-ucmvVAFc,Kunchanapalli,16.464666,80.612946
+vijayawada-uctxCOQb,Mullapudi,16.303866,80.897285
+vijayawada-ucwLiUrG,Eluru Lakulu,16.516921,80.623194
+vijayawada-uczDiMsf,Pedayerukapadu,16.429394,80.977238
+vijayawada-udhljDrg,Devi Nagar,16.531296,80.647459
+vijayawada-uhLHMPeL,Merusumalli,16.854695,80.576009
+vijayawada-ukGGZyRD,Gudlavalleru Centre,16.343689,81.054522
+vijayawada-ulPfPnRE,Nuzvidu Centre,16.787586,80.848909
+vijayawada-unAlTEKy,Nidamanuru By Pass,16.510895,80.715909
+vijayawada-upIyZKIG,Godavarru,16.420038,80.755655
+vijayawada-upaGdIYK,Santhi Theater,16.517963,80.628852
+vijayawada-utYfWsIu,Vanukuru Panchayat,16.440918,80.73803
+vijayawada-uyyNtqo,Narayana College,16.457959,80.738242
+vijayawada-uzPZefhv,Srinivasa Mahal,16.524858,80.611513
+vijayawada-uzqWHcis,Vtps Old Gate,16.59556,80.52803
+vijayawada-vBFUiMUi,Mile Stone,16.414265,80.776938
+vijayawada-vBTMNEHK,Gollagudem,16.439942,80.781672
+vijayawada-vFXIiuzt,Uppaluru Bus Stop,16.484475,80.775281
+vijayawada-vFsNJCeJ,Vykuntapuram,16.5684,80.413168
+vijayawada-vGjLOVbp,Guruvindapalli X Road,16.285942,80.829295
+vijayawada-vHBkokmN,Ramana Baddilu,16.53711,80.607065
+vijayawada-vIJJUUWI,Eedhula Gudem,16.686402,80.841196
+vijayawada-vINjLEpu,Gas Company,16.650941,80.562062
+vijayawada-vIgwHnMB,Nidamanuru Centre,16.509529,80.720101
+vijayawada-vIqGVMRE,Merusumalli,16.854715,80.57601
+vijayawada-vKurxUYV,Ganapavaram,16.738363,80.689646
+vijayawada-vQEvNYDM,Kuchipudi Centre,16.257924,80.912588
+vijayawada-vQXMKnls,Ramana Nagar,16.511731,80.712313
+vijayawada-vTrHCoIk,Challapalli Bunglaw,16.512964,80.622688
+vijayawada-vVPzImzw,Anjaneya Swamy Temple,16.519093,80.651891
+vijayawada-vVfItQhm,Sai Baba Tempal,16.5421,80.637625
+vijayawada-vXWkAduM,Gudivada,16.43184,80.99731
+vijayawada-vYoKdbfd,Gopalapuram,16.659509,80.744217
+vijayawada-vdmiqiqW,Velvadam,16.761184,80.663875
+vijayawada-viFhsnSm,Sugar Factory,16.622553,80.934368
+vijayawada-viwRFosv,Mittagudem,16.860384,80.834381
+vijayawada-vlyKOmrA,Paidurupadu,16.600148,80.579344
+vijayawada-vlzshmPF,Ibrahimpatnam Depot,16.590127,80.520057
+vijayawada-vsTsMhYs,Ramesh Nagar,16.561962,80.557967
+vijayawada-vvZWzZOG,Vuyyuru Centre,16.365086,80.842598
+vijayawada-vzUVptDP,Nizam Gate Centre Bus Stop,16.526024,80.619926
+vijayawada-vzmgxEeK,Uppaluru,16.493043,80.776869
+vijayawada-wAbFebKN,Vaddeswaram,16.44949,80.59947
+vijayawada-wAdvqQi,Gollanapalli Mill,16.590053,80.782246
+vijayawada-wBoSzCZn,Nri College,16.659096,80.742935
+vijayawada-wCKqORdR,Lingaiah Palem,16.539328,80.494548
+vijayawada-wFnyLviD,Rayapudi X Road,16.529416,80.487752
+vijayawada-wFpEyBnj,Undrapudi,16.301745,80.955253
+vijayawada-wGuhpNqv,Ganganamma Temple,16.555357,80.966049
+vijayawada-wIdLEQqW,Pamarru Centre,16.32295,80.96056
+vijayawada-wQsnnCUG,Gudlavalleru Panchayat Office,16.34726,81.050491
+vijayawada-wScjRuL,Ramannagudem,16.750699,80.859894
+vijayawada-wTGhtNox,Time Hospital Ashok Nagar,16.487531,80.677383
+vijayawada-wUHDMozw,Pedamaddala,16.346466,80.953236
+vijayawada-wUQJdFiS,Siddhartha Engineering College,16.481887,80.691867
+vijayawada-wUvQrGbD,Ramavarappadu Ring,16.523731,80.677451
+vijayawada-wVDELFB,Gunadala Panchayat,16.517931,80.664638
+vijayawada-wXqldvg,Kobbari Thota,16.552889,80.617798
+vijayawada-wZzxfLUl,Fish Market,16.521761,80.613683
+vijayawada-wdhncPaD,Chirivada X Road,16.566909,80.901276
+vijayawada-wfuRKUFQ,Yerrupalem,16.826348,80.471869
+vijayawada-wfxFqdyR,Rayanapadu Station,16.578243,80.561242
+vijayawada-wgUMIsHJ,Komatigunta Lakulu,16.456108,80.797252
+vijayawada-wgwfyvVQ,Milk Factory,16.541917,80.613173
+vijayawada-wjJTLKRN,Rayanapadu X Road Or Nallakunta,16.558244,80.567862
+vijayawada-wjhMjdvc,Nidumolu X Road,16.254396,80.935839
+vijayawada-wlNjwuQT,Apna Bazar,16.534801,80.593012
+vijayawada-wnjbkr,Pulluru X Road Or HP Petrol Pump,16.828483,80.628087
+vijayawada-wnzomaej,Sri Sitaramulu Temple,16.463756,80.718036
+vijayawada-wotUpkRg,Esi Bus Stop,16.523262,80.668627
+vijayawada-wzEDwCVl,Monja Nagar,16.470117,80.697685
+vijayawada-xAoWKxUL,Shri Sai English Medium School,16.680575,80.575888
+vijayawada-xBPFLvUt,Bsnl Chuttugunta,16.516472,80.641774
+vijayawada-xErmsDxK,Ithavaram,16.736704,80.305028
+vijayawada-xFvfYbJe,Nagarjuna Hospital,16.485921,80.686688
+vijayawada-xGXUhCXO,Vellaturu Church,16.684525,80.641013
+vijayawada-xHQwyNuH,Ainampudi,16.352262,81.001537
+vijayawada-xIGIEJRF,Pushpa Hotel Red Circle,16.508487,80.637239
+vijayawada-xNGILbiy,Happy Resort,16.441657,80.590597
+vijayawada-xONdMOOB,Uppaluru,16.493061,80.776869
+vijayawada-xOhsYRKk,Maadalavarigudem,16.614442,80.719803
+vijayawada-xOopwlwl,Budameru Vantena Djr Engineering,16.516062,80.760765
+vijayawada-xQDypCJA,Sai Ram Theater,16.538262,80.613913
+vijayawada-xQnolrEY,Chinnaogirala X Road,16.382295,80.826228
+vijayawada-xQzSOMJg,Sun Light,16.504776,80.675362
+vijayawada-xRcdcYlY,Godavarru,16.383514,80.701877
+vijayawada-xWtLnHVf,Neppallimaseedu Centre,16.403115,80.800297
+vijayawada-xXCwvqIe,Kondapalli Bridge Or Station,16.627872,80.54699
+vijayawada-xZMEAaNr,Rajulapalem,16.854483,80.563197
+vijayawada-xcCGjtWB,Panchayat Office,16.429229,80.699187
+vijayawada-xdyrCfgE,Godawarulakulu,16.430031,80.763076
+vijayawada-xfSexEvj,Old Bus Stand,16.511857,80.61995
+vijayawada-xjxdxjqO,Andhra Bank,16.594203,80.527204
+vijayawada-xmHwkalB,Sri Rangapuram,16.22249,80.862211
+vijayawada-xmivLew,Vinayak Theater,16.508385,80.664312
+vijayawada-xqXHMBtA,Tummalapalem,16.573441,80.531318
+vijayawada-xrWQEdgt,Pedda Avutapalli,16.55598,80.84079
+vijayawada-xsHVfiMh,Katuru,16.421974,80.858641
+vijayawada-xuKLTLfk,Kummaripalem,16.519744,80.601654
+vijayawada-xuKnebVl,Mile Stone,16.572755,80.762289
+vijayawada-xuLYpnHC,NTR Colony,16.491694,80.604075
+vijayawada-xysgXus,Vanthena,16.704228,80.850247
+vijayawada-yATuSZQF,Raman Bhavan,16.510801,80.734125
+vijayawada-yAokhTA,High School,16.65559,80.615958
+vijayawada-yBwXzZPX,Mile Stone,16.413785,80.711359
+vijayawada-yGloRCCD,Autonagar Panta Kaluva,16.495989,80.671059
+vijayawada-yMLYMeqy,Neppallimaseedu Centre,16.403065,80.800132
+vijayawada-yTGkOXUN,Modu Lingaiah Palem,16.531286,80.508331
+vijayawada-yUlswshb,Ganapavaram X Road,16.758692,80.679538
+vijayawada-yUqvDNk,Velagaleru,16.645751,80.612416
+vijayawada-yVpirACo,Kcp Colony,16.359303,80.840443
+vijayawada-yWOmQzLh,Nidamanuru Centre,16.509547,80.720105
+vijayawada-yYqTUmxQ,Ambedkar Colony,16.455512,80.713917
+vijayawada-yZUGZFS,Kandrika X Road,16.722866,80.6729
+vijayawada-yZxunEqd,Uppaluru Railway Gate,16.492735,80.77672
+vijayawada-yZyfssAH,Amaravati Gudi,16.579719,80.358957
+vijayawada-yevoVrog,Gas Pipeline,16.613638,80.587023
+vijayawada-ygGfNrvb,Munagapadu,16.703226,80.547005
+vijayawada-ygevdvNR,The Gandhi Co op Bank,16.75478,80.641028
+vijayawada-yhHQsZFr,Kamayyatopu,16.483798,80.686242
+vijayawada-ykMAVLaq,Autonagar Kata,16.507576,80.676853
+vijayawada-yksFruxU,Gollanapalli Centre,16.603952,80.777723
+vijayawada-ykspUCpL,Veeravalli High School,16.610911,80.91192
+vijayawada-ylAHHNdi,Ck Reddy Road,16.519541,80.626363
+vijayawada-ylRRglDl,Ntpc Vij Or Bodapadu,16.571913,80.682042
+vijayawada-ypNMNRig,Mandadam Centre,16.520101,80.523872
+vijayawada-yrIByhzZ,Vambay Colony,16.54086,80.652494
+vijayawada-ywqtSLma,Urvasi Theater,16.518435,80.63079
+vijayawada-yyVJVVwh,Pamula Kaluva,16.563278,80.621116
+vijayawada-yzowFDNs,Bhagya Nagar,16.490636,80.68878
+vijayawada-yzquulXX,Sunnapu Battelu Or Amma Kalyana Mandapam,16.508314,80.65052
+vijayawada-zAfkaVTc,Gopal Krishna Talkies,16.427294,80.565936
+vijayawada-zBZTtqix,Surampalli Ramalayam,16.593358,80.723673
+vijayawada-zBquqNcv,Kavvuluru Centre,16.629829,80.583453
+vijayawada-zEOAvjkk,Pedamuthevi,16.22863,80.96337
+vijayawada-zGMQkxeE,Chevipikallu,16.622062,80.363633
+vijayawada-zHyUvsic,Currancy Nagar,16.520058,80.675087
+vijayawada-zJhIVsYi,Kunchanapalli,16.464867,80.612814
+vijayawada-zLBDcdIv,Garegepadu,16.341723,80.830512
+vijayawada-zQbvHlcz,Surayapalem,16.558739,80.565412
+vijayawada-zRFfzDww,S M I House,16.635931,80.336832
+vijayawada-zRbXJHRT,Royyala Factory,16.290503,80.950994
+vijayawada-zUCnnwcf,Velvadam By Pass,16.758246,80.649598
+vijayawada-zUbacJOQ,Ganguru Ramalayam,16.472956,80.739577
+vijayawada-zWdmgZSV,Kuchipudi Grama Panchayat Office,16.254572,80.919341
+vijayawada-zWhvlZFV,Velagapudi,16.526917,80.511186
+vijayawada-zXCNtIhP,Radharanga Nagar,16.437342,80.586424
+vijayawada-zXWKDLpO,Kondavaram,16.235513,80.939886
+vijayawada-zbEtXGm,Sunnam Padu,16.72355,80.53056
+vijayawada-zenvOMTl,Sai Ram Theater,16.539345,80.613551
+vijayawada-zfChKuLY,Padmanabhapuram,16.490457,80.713645
+vijayawada-zhYovYfb,Geeta Mandhram,16.552016,80.728093
+vijayawada-zjMvEOFg,Chennupati Petrol Bunk Or Pvp Mall,16.502091,80.641863
+vijayawada-zjWkfGEP,Undavalli Centre,16.491222,80.601265
+vijayawada-zjwqBlQP,Postal Colony,16.494342,80.662742
+vijayawada-zlRFFLhf,Vaddeswaram,16.449679,80.598621
+vijayawada-zlUVVgfc,Ganguru Ramalayam,16.472945,80.73955
+vijayawada-zmJMuJMP,Atmakuru X Road,16.430774,80.581326
+vijayawada-zqFdeAl,Mandadam Colony,16.517625,80.528306
+vijayawada-zqrsHSBo,Agiripalli,16.679801,80.782903
+vijayawada-zrsYRXJD,Mantada,16.35569,80.878193
+vijayawada-zwAwPyHB,Gosala Post Office,16.444475,80.744261
+vijayawada-zwWkfyqP,Kothapalem,16.77884,80.51562
+vijayawada-zyzNqXza,Marrivada,16.36454,80.895219
+vijayawada-zzuTYSfL,Cement Factory,16.523835,80.631621

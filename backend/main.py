@@ -380,22 +380,39 @@ def get_fleet_risk(
     else:
         filtered = filtered.sort_values(by=sort_col, ascending=ascending, na_position="last")
 
-    items = [
-        FleetRiskItem(
-            bus_id=str(r.bus_id),
-            day=int(r.day),
-            risk_score=float(r.risk_score),
-            risk_band=r.risk_band,
-            verification_status=str(getattr(r, "verification_status", "verified")),
-            tyre_alert_level=r.tyre_alert_level,
-            tyre_message=str(r.tyre_message),
-            top_reason_1=str(r.top_reason_1),
-            top_reason_2=str(r.top_reason_2),
-            top_reason_3=str(r.top_reason_3),
-            delta=None if pd.isna(r.delta) else float(r.delta),
+    from fleet_engine.gtfs_sync import build_gtfs_allocation
+
+    alloc_df = build_gtfs_allocation()
+    alloc_map: dict[str, dict] = (
+        {str(row["bus_id"]): row for row in alloc_df.to_dict("records")}
+        if not alloc_df.empty
+        else {}
+    )
+
+    items = []
+    for r in filtered.itertuples(index=False):
+        a = alloc_map.get(str(r.bus_id), {})
+        items.append(
+            FleetRiskItem(
+                bus_id=str(r.bus_id),
+                day=int(r.day),
+                risk_score=float(r.risk_score),
+                risk_band=r.risk_band,
+                verification_status=str(getattr(r, "verification_status", "verified")),
+                tyre_alert_level=r.tyre_alert_level,
+                tyre_message=str(r.tyre_message),
+                top_reason_1=str(r.top_reason_1),
+                top_reason_2=str(r.top_reason_2),
+                top_reason_3=str(r.top_reason_3),
+                delta=None if pd.isna(r.delta) else float(r.delta),
+                gtfs_route_id=str(a.get("gtfs_route_id", "")),
+                route_short_name=str(a.get("gtfs_short_name", "")),
+                route_long_name=str(a.get("gtfs_long_name", "")),
+                first_departure_time=str(a.get("first_departure_time", "")),
+                stops_count=int(a.get("stops_count", 0)),
+                bus_daily_trips=int(a.get("bus_daily_trips", 0)),
+            )
         )
-        for r in filtered.itertuples(index=False)
-    ]
     return FleetRiskResponse(
         banner=BANNER_TEXT,
         day=selected_day,
@@ -1397,6 +1414,189 @@ def get_ops_model_reports() -> OpsModelReportsResponse:
         fuel_report_md=fuel_md,
         oil_report_md=oil_md,
         data_note="synthetic",
+    )
+
+
+@router.get("/api/gtfs/summary")
+def api_gtfs_summary() -> dict:
+    """Return Vijayawada GTFS counts and APCRDA/CMP/JICA demand-weight methodology."""
+    from fleet_engine.gtfs_loader import get_gtfs_summary
+
+    return get_gtfs_summary()
+
+
+@router.get("/api/gtfs/routes")
+def api_gtfs_routes(
+    search: str = Query(default=""),
+    limit: int = Query(default=400, ge=1, le=500),
+) -> dict:
+    """Search across all Vijayawada GTFS routes with assigned Fleet Health bus counts."""
+    from fleet_engine.gtfs_loader import list_gtfs_routes
+    from fleet_engine.gtfs_sync import build_gtfs_allocation
+
+    res = list_gtfs_routes(search=search, limit=limit)
+    alloc = build_gtfs_allocation()
+    counts: dict[str, list[str]] = {}
+    if not alloc.empty:
+        for r in alloc.itertuples(index=False):
+            counts.setdefault(str(r.gtfs_route_id), []).append(str(r.bus_id))
+    for item in res["items"]:
+        buses = counts.get(item["route_id"], [])
+        item["assigned_buses"] = buses
+        item["assigned_bus_count"] = len(buses)
+    # Show routes with assigned Fleet Health buses first when not searching
+    if not search.strip():
+        res["items"].sort(
+            key=lambda x: (x["assigned_bus_count"], x["trips_count"], x["stops_count"]),
+            reverse=True,
+        )
+    return res
+
+
+@router.get("/api/gtfs/routes/{route_id}/detail")
+def api_gtfs_route_detail(
+    route_id: str,
+    hour: int = Query(default=15, ge=0, le=23),
+    weekend: bool = Query(default=False),
+) -> dict:
+    """Return real GTFS shape polyline, stops, assigned buses, live load & traffic curve."""
+    from fleet_engine.gtfs_loader import get_route_detail
+    from fleet_engine.gtfs_sync import get_buses_for_gtfs_route
+    from fleet_engine.passenger_sim import simulate_route_trip
+    from fleet_engine.traffic_model import predict_hourly_curve, predict_trip_duration
+
+    detail = get_route_detail(route_id)
+    if detail is None:
+        raise HTTPException(status_code=404, detail=f"GTFS route '{route_id}' not found.")
+
+    assigned_buses = get_buses_for_gtfs_route(detail["route_id"])
+    traffic_now = predict_trip_duration(
+        length_km=detail["length_km"] or 10.0,
+        stop_count=detail["stops_count"] or 8,
+        hour=hour,
+        weekend=weekend,
+    )
+    hourly_curve = predict_hourly_curve(
+        length_km=detail["length_km"] or 10.0,
+        stop_count=detail["stops_count"] or 8,
+        weekend=weekend,
+    )
+    passengers = simulate_route_trip(
+        route_id=detail["route_id"],
+        seats=52,
+        hour=hour,
+        minute=0,
+        weekend=weekend,
+    )
+    return {
+        **detail,
+        "assigned_buses": assigned_buses,
+        "traffic": traffic_now,
+        "hourly_traffic": hourly_curve,
+        "passengers": passengers,
+    }
+
+
+@router.get("/api/traffic/predict")
+def api_traffic_predict(
+    route_id: str = Query(default="301"),
+    hour: int = Query(default=15, ge=0, le=23),
+    minute: int = Query(default=0, ge=0, le=59),
+    weekend: bool = Query(default=False),
+) -> dict:
+    """Return ML-predicted trip duration & 5 AM-11 PM congestion curve for a route."""
+    from fleet_engine.gtfs_loader import get_route_detail
+    from fleet_engine.traffic_model import predict_hourly_curve, predict_trip_duration
+
+    detail = get_route_detail(route_id)
+    km = detail["length_km"] if detail and detail["length_km"] > 0 else 15.0
+    stops = detail["stops_count"] if detail and detail["stops_count"] > 0 else 12
+    return {
+        "route_id": detail["route_id"] if detail else route_id,
+        "route_name": detail["route_long_name"] if detail else route_id,
+        "selected": predict_trip_duration(km, stops, hour=hour, minute=minute, weekend=weekend),
+        "afternoon_3pm": predict_trip_duration(km, stops, hour=15, minute=0, weekend=weekend),
+        "evening_6pm": predict_trip_duration(km, stops, hour=18, minute=0, weekend=weekend),
+        "hourly": predict_hourly_curve(km, stops, weekend=weekend),
+    }
+
+
+@router.get("/api/buses/{bus_id}/synced")
+def api_bus_synced(
+    bus_id: str,
+    hour: int = Query(default=15, ge=0, le=23),
+    weekend: bool = Query(default=False),
+) -> dict:
+    """Return unified GTFS route, stops, trips/day, live passengers & traffic timings for a bus."""
+    from fleet_engine.gtfs_sync import get_bus_allocation
+    from fleet_engine.passenger_sim import simulate_route_trip
+    from fleet_engine.traffic_model import predict_hourly_curve, predict_trip_duration
+
+    store = get_store()
+    _require_bus(store, bus_id)
+    alloc = get_bus_allocation(bus_id)
+    if alloc is None:
+        raise HTTPException(status_code=404, detail=f"No GTFS allocation found for '{bus_id}'.")
+
+    km = float(alloc["length_km"]) or 15.0
+    stops = int(alloc["all_stops_count"]) or 10
+    traffic_selected = predict_trip_duration(km, stops, hour=hour, weekend=weekend)
+    traffic_3pm = predict_trip_duration(km, stops, hour=15, weekend=weekend)
+    traffic_6pm = predict_trip_duration(km, stops, hour=18, weekend=weekend)
+    hourly = predict_hourly_curve(km, stops, weekend=weekend)
+    passengers = simulate_route_trip(
+        route_id=str(alloc["gtfs_route_id"]),
+        seats=int(alloc["seats"]),
+        hour=hour,
+        minute=0,
+        weekend=weekend,
+        bus_id=bus_id,
+    )
+    return {
+        **alloc,
+        "traffic": traffic_selected,
+        "compare_3pm": traffic_3pm,
+        "compare_6pm": traffic_6pm,
+        "hourly_traffic": hourly,
+        "live_passengers": {
+            "peak_occupancy": passengers["peak_occupancy"],
+            "peak_load_pct": passengers["peak_load_pct"],
+            "crowding": passengers["crowding"],
+            "total_boardings": passengers["total_boardings"],
+            "period": passengers["period"],
+        },
+    }
+
+
+@router.get("/api/passengers/live")
+def api_passengers_live(
+    hour: int | None = Query(default=None, ge=0, le=23),
+    minute: int | None = Query(default=None, ge=0, le=59),
+    weekend: bool | None = Query(default=None),
+) -> dict:
+    """Return live simulated anonymous APC/ETM occupancy per bus and per route."""
+    from fleet_engine.passenger_sim import simulate_live_fleet_passengers
+
+    return simulate_live_fleet_passengers(hour=hour, minute=minute, weekend=weekend)
+
+
+@router.get("/api/passengers/route/{route_id}")
+def api_passengers_route(
+    route_id: str,
+    hour: int = Query(default=8, ge=0, le=23),
+    minute: int = Query(default=30, ge=0, le=59),
+    weekend: bool = Query(default=False),
+    seats: int = Query(default=52, ge=10, le=120),
+) -> dict:
+    """Return stop-by-stop simulated anonymous boarding/alighting counts for a route."""
+    from fleet_engine.passenger_sim import simulate_route_trip
+
+    return simulate_route_trip(
+        route_id=route_id,
+        seats=seats,
+        hour=hour,
+        minute=minute,
+        weekend=weekend,
     )
 
 app.include_router(router)

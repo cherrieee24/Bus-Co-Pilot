@@ -29,7 +29,7 @@ function BusSparklineCard({ item }: { item: FleetRiskItem }) {
     >
       <Card className="p-4 hover:border-indigo-300 dark:hover:border-indigo-600 transition-colors h-full flex flex-col gap-3">
         <div className="flex items-start justify-between gap-2">
-          <div>
+          <div className="min-w-0">
             <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
               {item.bus_id}
             </div>
@@ -39,6 +39,17 @@ function BusSparklineCard({ item }: { item: FleetRiskItem }) {
           </div>
           <RiskBadge band={item.risk_band} />
         </div>
+
+        {item.route_short_name && (
+          <div className="rounded-lg bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 px-2.5 py-1.5 text-[11px]">
+            <span className="font-bold text-emerald-800 dark:text-emerald-200">
+              Route {item.route_short_name}
+            </span>{' '}
+            <span className="text-slate-700 dark:text-slate-300">
+              {item.route_long_name}
+            </span>
+          </div>
+        )}
 
         <div
           className="h-14 w-full"

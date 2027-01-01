@@ -1,0 +1,332 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
+vijayawada-AAbgcbLM,APSRTC,241E,Gannavaram to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-ABBtSkhl,APSRTC,301,Amaravati to Vijayawada Bus Station,Chalo Vijayawada; direction UP,3
+vijayawada-APnyDPsD,APSRTC,239,Kanasanapalli to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-AbCmzkDb,APSRTC,122,Kr Market to Madduru,Chalo Vijayawada; direction UP,3
+vijayawada-AeLZdlJI,APSRTC,3,Sitara to Government Press,Chalo Vijayawada; direction UP,3
+vijayawada-AsnezQSb,APSRTC,241H,Hanuman Junction to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-BKItXwcJ,APSRTC,203C,Kr Market to Proddutur Village,Chalo Vijayawada; direction UP,3
+vijayawada-BvuCmpiH,APSRTC,47V,Mangalagiri to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-CAgEtbVx,APSRTC,241H,Vuyyuru to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-CCtdpzQI,APSRTC,23PZ,Panja Centre to Ganguru,Chalo Vijayawada; direction UP,3
+vijayawada-CfTPNxfP,APSRTC,309R,Jamalapuram to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-DDVwigqj,APSRTC,309J,Jamalapuram to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-DIIFpFpz,APSRTC,250V,Vemanda to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-DKYfdxgd,APSRTC,309J,Pnbs to Jamalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-DVbHfLVS,APSRTC,VDPM KRM,Vidhyadharpuram Depot to Kr Market,Chalo Vijayawada; direction DOWN,3
+vijayawada-DoIqktqN,APSRTC,241,Gannavaram to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-DudveLGW,APSRTC,350A,Mylavaram to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-EAqkIOuG,APSRTC,23P,Vijayawada Railway Station to Penamaluru,Chalo Vijayawada; direction UP,3
+vijayawada-EGXFnxnC,APSRTC,144,Ibrahimpatnam Depot to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-EHjTAmiE,APSRTC,302,Hanuman Palem to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-EIeNgZIl,APSRTC,350M,Mylavaram to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-ETqCnEwL,APSRTC,215S,Nutakki to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-EdyyhRBj,APSRTC,55S,Kanuru to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-EecgYqpy,APSRTC,1P,Poranki to Kondapalli Bridge Or Station,Chalo Vijayawada; direction UP,3
+vijayawada-EoWSYqWN,APSRTC,122,Madduru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-EtVlWErg,APSRTC,350M,Pnbs to Mylavaram,Chalo Vijayawada; direction DOWN,3
+vijayawada-EzoDFWFG,APSRTC,77S,Vidhyadharpuram to Nidamanuru Village,Chalo Vijayawada; direction UP,3
+vijayawada-FJDHYJud,APSRTC,5G,Autonagar Uc Centre to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-FJUUhftJ,APSRTC,144,Surayapalem to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-FVePvtZB,APSRTC,1S,Ibrahimpatnam to Sitapuram Colony,Chalo Vijayawada; direction UP,3
+vijayawada-FcUzDqJq,APSRTC,145,Donabanda to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-FdQPshSy,APSRTC,188,Kondapalli Bridge Or Station to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-FpMwkNMw,APSRTC,150,Kondapalli Bridge Or Station to City Terminal 6,Chalo Vijayawada; direction UP,3
+vijayawada-FqzEnuVM,APSRTC,145,Kondapalli Bridge Or Station to Nidamanuru Godowns,Chalo Vijayawada; direction UP,3
+vijayawada-FuQjfNvf,APSRTC,144,Kondapalli Ida to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-FwOTGEzA,APSRTC,222S,Vijayawada Railway Station to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-GzFBzDvO,APSRTC,252,Kr Market to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-HAohtuYB,APSRTC,220,Kr Market to Tenneru,Chalo Vijayawada; direction UP,3
+vijayawada-HCodecIK,APSRTC,3J,Government Press to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-HEOAllLg,APSRTC,350A,Autonagar Uc Centre to Mylavaram,Chalo Vijayawada; direction UP,3
+vijayawada-HNSIxoWN,APSRTC,252S,City Terminal 2 to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-HPNcVBP,APSRTC,7R,Yanamalakuduru Ntr Bus to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-HPlLrqqM,APSRTC,203C,Proddutur Village to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-HPuJkZdc,APSRTC,302,Pnbs to Hanuman Palem,Chalo Vijayawada; direction UP,3
+vijayawada-HQadxvDO,APSRTC,3,Government Press to Sitara,Chalo Vijayawada; direction UP,3
+vijayawada-HTZIqPHz,APSRTC,211S,Kolavennu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-HbROetrT,APSRTC,1,Gollapudi Village to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-HpJjCpGJ,APSRTC,215P,Pedapalem to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-HsfXTiMi,APSRTC,333G,Kr Market to Gudlavalleru Centre,Chalo Vijayawada; direction UP,3
+vijayawada-HwiypwuM,APSRTC,252B,Hanuman Junction to Ibrahimpatnam,Chalo Vijayawada; direction DOWN,3
+vijayawada-HyslTTFm,APSRTC,HBC-VDPM,Wholesale Market H B Colony to Vidhyadharpuram Depot,Chalo Vijayawada; direction DOWN,3
+vijayawada-IAdARGG,APSRTC,5,Autonagar Uc Centre to Kabela,Chalo Vijayawada; direction UP,3
+vijayawada-IMpHOcYD,APSRTC,1P,Kondapalli Bridge Or Station to Poranki,Chalo Vijayawada; direction UP,3
+vijayawada-IYrMHMtZ,APSRTC,JNC-VDPM,Jnnurm Colony Vijayawada to Vidhyadharpuram,Chalo Vijayawada; direction DOWN,3
+vijayawada-IcDYAkBr,APSRTC,144,Surayapalem to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-IqAEOwbZ,APSRTC,250T,Kr Market to Tarigoppala,Chalo Vijayawada; direction UP,3
+vijayawada-JCikZwFh,APSRTC,266N,Pnbs to Nandigama,Chalo Vijayawada; direction UP,3
+vijayawada-JEnHOciF,APSRTC,333,Pamarru Centre to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-JWyTQfOk,APSRTC,201C,Kr Market to Pedda Avutapalli,Chalo Vijayawada; direction UP,3
+vijayawada-JefIftoi,APSRTC,23H,Ambedkar Colony to Wholesale Market H B Colony,Chalo Vijayawada; direction UP,3
+vijayawada-JgUCaJOR,APSRTC,14S,Devi Nagar to Wagon Work Shop Office,Chalo Vijayawada; direction UP,3
+vijayawada-JhcsuzIv,APSRTC,150,Kankipadu to Kondapalli,Chalo Vijayawada; direction DOWN,3
+vijayawada-JxZWcKPd,APSRTC,208,Kr Market to Nuzvidu Bus Stand,Chalo Vijayawada; direction UP,3
+vijayawada-KDaPXPkm,APSRTC,77S,Nidamanuru Village to Vidhyadharpuram,Chalo Vijayawada; direction UP,3
+vijayawada-KMBGCbud,APSRTC,144,Ibrahimpatnam to Surayapalem,Chalo Vijayawada; direction UP,3
+vijayawada-KVQHjWgG,APSRTC,144,Autonagar Uc Centre to City Terminal 1,Chalo Vijayawada; direction UP,3
+vijayawada-KgiJolqy,APSRTC,77,Kr Market to Nidamanuru Village,Chalo Vijayawada; direction UP,3
+vijayawada-KjDhwqIj,APSRTC,5SG,Autonagar Uc Centre to Vidhyadharpuram,Chalo Vijayawada; direction UP,3
+vijayawada-KmpJSoM,APSRTC,RLY VDPM,Vijayawada Railway Station to Vidhyadharpuram Depot,Chalo Vijayawada; direction DOWN,3
+vijayawada-KrHfWcAR,APSRTC,211S,Kr Market to Kolavennu,Chalo Vijayawada; direction UP,3
+vijayawada-KtBxHnKM,APSRTC,208A,Agiripalli to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-KukkygKo,APSRTC,252,Hanuman Junction to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-KzMTorBU,APSRTC,103,Kankipadu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-LESZmRZf,APSRTC,222SK,Vijayawada Railway Station to Srikakulam,Chalo Vijayawada; direction UP,3
+vijayawada-LHlezhGZ,APSRTC,14E,Ibrahimpatnam Depot to Kotturu,Chalo Vijayawada; direction UP,3
+vijayawada-LLMIwktG,APSRTC,10,Penamaluru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-LObVWJDc,APSRTC,55,Kanuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-LdBfwLPd,APSRTC,333PB,City Terminal 1 to Pedamuthevi,Chalo Vijayawada; direction UP,3
+vijayawada-LoSkxMTP,APSRTC,203K,Vuyyuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-MAgJfXtr,APSRTC,16RR,Rajarajeswaripeta to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-MlWqlzEI,APSRTC,1P,C Colony to Poranki,Chalo Vijayawada; direction UP,3
+vijayawada-MqrUXADQ,APSRTC,145,Pinapaka to Nidamanuru Godowns,Chalo Vijayawada; direction UP,3
+vijayawada-NDcsfvun,APSRTC,250T,Tarigoppala to Kr Market,Chalo Vijayawada; direction DOWN,3
+vijayawada-NEDvPIZv,APSRTC,23K,Kr Market to Kasaranenivaripalem,Chalo Vijayawada; direction UP,3
+vijayawada-NEgakTAD,APSRTC,49,Nunna Bus Stop to Kr Market,Chalo Vijayawada; direction DOWN,3
+vijayawada-NGwiXVBt,APSRTC,212P,Kr Market to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-NXNwWEZk,APSRTC,10S,STBL Colony to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-NYBXPAlS,APSRTC,5,Kabela to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-NeeuIHVX,APSRTC,Jnnurmcol-Secret,Jnnurm Colony Vijayawada to Velagapudi,Chalo Vijayawada; direction UP,3
+vijayawada-NhulElpg,APSRTC,208A,Gannavaram to Agiripalli,Chalo Vijayawada; direction UP,3
+vijayawada-OPslDUuu,APSRTC,333P,City Terminal 1 to Pedamuthevi,Chalo Vijayawada; direction UP,3
+vijayawada-OUnOSvNK,APSRTC,345V,Vuyyuru to High Court,Chalo Vijayawada; direction UP,3
+vijayawada-OWGCImD,APSRTC,116M,Gannavaram to City Terminal 2,Chalo Vijayawada; direction UP,3
+vijayawada-OYClhyIq,APSRTC,234,Thulluru Bus Stop to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-OlJXdNlG,APSRTC,1S,Sitapuram Colony to City Terminal 7,Chalo Vijayawada; direction UP,3
+vijayawada-PNZGSohX,APSRTC,5U,Urmila Nagar to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-PaUjxAbO,APSRTC,14S,Ibrahimpatnam Depot to Devi Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-PblbUWtO,APSRTC,VDPM-JNC,Vidhyadharpuram Depot to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-PrNVKUnP,APSRTC,223M,Vuyyuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-PujcvlKs,APSRTC,241K,Kankipadu to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-PwEKWrWC,APSRTC,7ST,Pnbs to Pedapulipaka 1,Chalo Vijayawada; direction UP,3
+vijayawada-QFSTlcen,APSRTC,222G,Gudivada to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-QJJTwzwS,APSRTC,33J,Autonagar Kata to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-QSXNkaEh,APSRTC,10C,Penamaluru to City Terminal 1,Chalo Vijayawada; direction UP,3
+vijayawada-QccuqTaX,APSRTC,1G,Kankipadu to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-QlAVtvVw,APSRTC,239,Kr Market to Kanasanapalli,Chalo Vijayawada; direction UP,3
+vijayawada-QpoXQEkS,APSRTC,333K,Kr Market to Komaravolu,Chalo Vijayawada; direction UP,3
+vijayawada-QsKdnAFI,APSRTC,3D,Devi Nagar to Loco Shed Vja,Chalo Vijayawada; direction UP,3
+vijayawada-QuhNjKjN,APSRTC,222C,Kr Market to Chinaparupudi,Chalo Vijayawada; direction UP,3
+vijayawada-RANlcoUj,APSRTC,241,Kankipadu to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-RMySFuR,APSRTC,145,Ibrahimpatnam to Nidamanuru Godowns,Chalo Vijayawada; direction UP,3
+vijayawada-RZjeCDoj,APSRTC,Kalavapamula-Vuyyuru,Kaluvapamula to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-RgSbDwrn,APSRTC,234,Pnbs to Thulluru Bus Stop,Chalo Vijayawada; direction UP,3
+vijayawada-RveCLZyi,APSRTC,333G,Gudlavalleru Centre to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-SCGuirRY,APSRTC,31,Milk Factory to Autonagar Kata,Chalo Vijayawada; direction UP,3
+vijayawada-SSdjHlwr,APSRTC,MPF-VDPM,Milk Factory to Vidhyadharpuram,Chalo Vijayawada; direction DOWN,3
+vijayawada-SWCuMIKu,APSRTC,5HG,Wholesale Market H B Colony to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-SgJoRIKd,APSRTC,222P,Kr Market to Pedasanagallu,Chalo Vijayawada; direction UP,3
+vijayawada-SuIeenks,APSRTC,333P,Vijayawada Railway Station to Pedamuthevi,Chalo Vijayawada; direction UP,3
+vijayawada-TOsELfXd,APSRTC,305M,Pnbs to Ramalayam Moguluru Bus Station,Chalo Vijayawada; direction UP,3
+vijayawada-TVUaFyPQ,APSRTC,7R,Kr Market to Yanamalakuduru Ntr Bus,Chalo Vijayawada; direction UP,3
+vijayawada-ThOueWXg,APSRTC,333K,Komaravolu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-ThlVqEx,APSRTC,222,Vuyyuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-TvXboHSb,APSRTC,222G,Kr Market to Gudivada,Chalo Vijayawada; direction UP,3
+vijayawada-UIebBLbi,APSRTC,55Z,Kanuru to Zonal Work Shop,Chalo Vijayawada; direction UP,3
+vijayawada-UJVsfsTc,APSRTC,345,Vijayawada Bus Station to High Court,Chalo Vijayawada; direction UP,3
+vijayawada-UOYkvUu,APSRTC,222C,Chinaparupudi to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-UPfjJmeb,APSRTC,48N,Mangalapuram to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-UQZgoClX,APSRTC,1S,City Terminal 7 to Sitapuram Colony,Chalo Vijayawada; direction UP,3
+vijayawada-UbmlbPih,APSRTC,3D,Vidhyadharpuram Depot to Devi Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-Ucmhbvrm,APSRTC,141,Kr Market to Uppaluru B C Colony,Chalo Vijayawada; direction UP,3
+vijayawada-UoLDwRKv,APSRTC,222B,Vuyyuru to Bhadirajpallem,Chalo Vijayawada; direction UP,3
+vijayawada-UtGJszww,APSRTC,209,Kr Market to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-VNUzxHDW,APSRTC,10KP,Priya Pickles to Kasaranenivaripalem,Chalo Vijayawada; direction UP,3
+vijayawada-VRfyeQFy,APSRTC,10KP,Kasaranenivaripalem to Priya Pickles,Chalo Vijayawada; direction UP,3
+vijayawada-VVGLjGU,APSRTC,141,Uppaluru B C Colony to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-VYLJkrtM,APSRTC,49M,Mangalapuram to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-VbZAHunP,APSRTC,23PZ,Ganguru to Panja Centre,Chalo Vijayawada; direction UP,3
+vijayawada-VeAcIwuL,APSRTC,212P,Gannavaram to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-VhynnihM,APSRTC,222B,Bhadirajpallem to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-VivkZDu,APSRTC,07A,Pedapulipaka 1 to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-VmfpDOCb,APSRTC,218,Mylavaram to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-VyOznoq,APSRTC,5G,Kr Market to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-VzOrxCco,APSRTC,31,Autonagar Kata to Milk Factory,Chalo Vijayawada; direction DOWN,3
+vijayawada-WRvkTwkI,APSRTC,209A,Kr Market to Royyuru,Chalo Vijayawada; direction UP,3
+vijayawada-WhQiDLtZ,APSRTC,116,Gannavaram to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-WlPXXTnW,APSRTC,222,Kr Market to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-WsdoEAWN,APSRTC,Secret-Government Press,Velagapudi to Government Press,Chalo Vijayawada; direction DOWN,3
+vijayawada-XDuzHnhw,APSRTC,121,Vijayawada Railway Station to Madduru,Chalo Vijayawada; direction UP,3
+vijayawada-XUYAdaYX,APSRTC,144,City Terminal 7 to Gudem Madhavaram,Chalo Vijayawada; direction UP,3
+vijayawada-XgWjQosV,APSRTC,1S,Jamalapuram to City Terminal 7,Chalo Vijayawada; direction UP,3
+vijayawada-XiVFoNjj,APSRTC,1S,Sitapuram Colony to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-XlKqNcgY,APSRTC,47V,Vijayawada Railway Station to Mangalagiri,Chalo Vijayawada; direction UP,3
+vijayawada-XwQNIlAf,APSRTC,152,Vijayawada Railway Station to Kondapalli,Chalo Vijayawada; direction UP,3
+vijayawada-YLixAzRO,APSRTC,54,Autonagar Uc Centre to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-YOcIxsCM,APSRTC,KRM VDPM,Kr Market to Vidhyadharpuram Depot,Chalo Vijayawada; direction UP,3
+vijayawada-YaqvkBLV,APSRTC,2J,Kr Market to Jakkulanekkalam,Chalo Vijayawada; direction DOWN,3
+vijayawada-Yggprsaw,APSRTC,252B,Hanuman Junction to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-YrCSadXr,APSRTC,49MZ,Mangalapuram to Zonal Work Shop,Chalo Vijayawada; direction UP,3
+vijayawada-ZUuJCTiR,APSRTC,212,Chikkavaram to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-ZZfezaRJ,APSRTC,150,City Terminal 6 to Kondapalli Bridge Or Station,Chalo Vijayawada; direction UP,3
+vijayawada-ZnKpBufq,APSRTC,31K,Autonagar Kata to Nunna Charuvu,Chalo Vijayawada; direction UP,3
+vijayawada-aeCfbsJl,APSRTC,152,Kondapalli to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-aebPcLwP,APSRTC,3D,Milk Factory to Devi Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-arsYfEbx,APSRTC,1G,Surayapalem to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-bMmJJKGv,APSRTC,14S,Devi Nagar to Ibrahimpatnam Depot,Chalo Vijayawada; direction UP,3
+vijayawada-bQPyflJo,APSRTC,3D,Devi Nagar to Milk Factory,Chalo Vijayawada; direction DOWN,3
+vijayawada-bYrROugL,APSRTC,222I,Inapur Bus Stand to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-beCoZIDt,APSRTC,222K,Kr Market to Kuchipudi Bus Stand,Chalo Vijayawada; direction UP,3
+vijayawada-cLeHglOV,APSRTC,16V,Kr Market to Gandhi Bommalu,Chalo Vijayawada; direction UP,3
+vijayawada-cYGfvhZq,APSRTC,8B,Kamineni Hospital to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-ckEzLvpE,APSRTC,14K,Wagon Work Shop Colony to Narayana Puram Colony,Chalo Vijayawada; direction UP,3
+vijayawada-cmYbVMCH,APSRTC,209C,Kr Market to Chinaorgirala,Chalo Vijayawada; direction UP,3
+vijayawada-dDbhLZNt,APSRTC,201T,Kr Market to Telaprolu,Chalo Vijayawada; direction UP,3
+vijayawada-dILHBcvE,APSRTC,5,Autonagar Uc Centre to Kabela,Chalo Vijayawada; direction UP,3
+vijayawada-dMDSAOFw,APSRTC,31K,Nunna Charuvu to Autonagar Kata,Chalo Vijayawada; direction UP,3
+vijayawada-dMoGGMxL,APSRTC,345V,High Court to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-dXEoywLv,APSRTC,116,Kr Market to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-dbttQQzx,APSRTC,7ST,Vidhyadharpuram Depot to Pedapulipaka 1,Chalo Vijayawada; direction UP,3
+vijayawada-dcZBgDIU,APSRTC,266,Pnbs to Mic College,Chalo Vijayawada; direction UP,3
+vijayawada-dsvwOgHA,APSRTC,23P,Penamaluru to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-duFZIjyN,APSRTC,252S,Ibrahimpatnam to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-eBwTcutT,APSRTC,224G,Gudivada to Vuyyuru Centre,Chalo Vijayawada; direction DOWN,3
+vijayawada-eFJFTrpA,APSRTC,49,Kr Market to Nunna Bus Stop,Chalo Vijayawada; direction UP,3
+vijayawada-eIXfhLRI,APSRTC,10K,Kasaranenivaripalem to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-eRSItKoz,APSRTC,Vuyyuru-Kalavapamula,Vuyyuru to Kaluvapamula,Chalo Vijayawada; direction UP,3
+vijayawada-ecmAXNjH,APSRTC,241E,Kankipadu to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-ediKMySe,APSRTC,224G,Vuyyuru Centre to Gudivada,Chalo Vijayawada; direction UP,3
+vijayawada-eePatvPW,APSRTC,222K,Kuchipudi Bus Stand to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-fCtENpun,APSRTC,215S,Vijayawada Railway Station to Nutakki,Chalo Vijayawada; direction UP,3
+vijayawada-fFMSNbcI,APSRTC,VDPM-MPF,Vidhyadharpuram Depot to Milk Factory,Chalo Vijayawada; direction UP,3
+vijayawada-fQJtBhhZ,APSRTC,266,Mic College to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-fRCdeVrd,APSRTC,100,City Terminal 3 to City Terminal 3,Chalo Vijayawada; direction UP,3
+vijayawada-fUORScTS,APSRTC,31J,Autonagar Kata to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-fUqrbcYc,APSRTC,23H,Wholesale Market H B Colony to Ambedkar Colony,Chalo Vijayawada; direction UP,3
+vijayawada-fVjxJncH,APSRTC,116,Gannavaram to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-gckpHywp,APSRTC,201OG,Ogirala to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-ghWMvyLA,APSRTC,222I,Vuyyuru to Inapur Bus Stand,Chalo Vijayawada; direction UP,3
+vijayawada-gqfAsEuu,APSRTC,112A,Kr Market to Mustabad Gandhi Bomma,Chalo Vijayawada; direction UP,3
+vijayawada-gqyfbUKV,APSRTC,1G,Kankipadu to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-hFBVSgqt,APSRTC,1,Kankipadu to Gollapudi Village,Chalo Vijayawada; direction UP,3
+vijayawada-hGXJRwfr,APSRTC,145,Kondapalli to Nidamanuru Godowns,Chalo Vijayawada; direction UP,3
+vijayawada-hHsfIzyu,APSRTC,215P,Vijayawada Railway Station to Pedapalem,Chalo Vijayawada; direction UP,3
+vijayawada-hRJAZriC,APSRTC,VDPM-UNR,Vidhyadharpuram to Urmila Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-hXNgCEJ,APSRTC,250V,Kr Market to Vemanda,Chalo Vijayawada; direction UP,3
+vijayawada-hYVHqEtN,APSRTC,11,Jnnurm Colony Vijayawada to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-hgLhcRmi,APSRTC,49M,Kr Market to Mangalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-hljpkgWq,APSRTC,5SG,Vijayawada Railway Station to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-hsZYkmwF,APSRTC,222SK,Srikakulam to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-iNQdMOze,APSRTC,222S,Vuyyuru to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-iTFinMp,APSRTC,07A,Kr Market to Pedapulipaka 1,Chalo Vijayawada; direction UP,3
+vijayawada-iYnlozpk,APSRTC,55Z,Zonal Work Shop to Kanuru,Chalo Vijayawada; direction UP,3
+vijayawada-ibiTQosu,APSRTC,222A,Ameenapuram to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-illjkLwp,APSRTC,257,Ogirala V to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-iqNoihtk,APSRTC,3J,Jnnurm Colony Vijayawada to Government Press,Chalo Vijayawada; direction DOWN,3
+vijayawada-jHmErNsZ,APSRTC,10K,Vijayawada Railway Station to Kasaranenivaripalem,Chalo Vijayawada; direction UP,3
+vijayawada-jJJESUvA,APSRTC,201T,Telaprolu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-jOcvfiyX,APSRTC,266N,Nandigama to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-jiSfndSz,APSRTC,209A,Royyuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-kBpIAtTQ,APSRTC,UNR-VDPM,Urmila Nagar to Vidhyadharpuram Depot,Chalo Vijayawada; direction DOWN,3
+vijayawada-kIqKOeuE,APSRTC,144,Kondapalli to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-khyhBUtb,APSRTC,350O,Pnbs to Mylavaram,Chalo Vijayawada; direction DOWN,3
+vijayawada-kmMdWMMq,APSRTC,144,Autonagar Uc Centre to Ibrahimpatnam Depot,Chalo Vijayawada; direction UP,3
+vijayawada-kqdZXSdR,APSRTC,144,Autonagar Uc Centre to Surayapalem,Chalo Vijayawada; direction UP,3
+vijayawada-kwWbdqPz,APSRTC,144,Autonagar Uc Centre to Kondapalli Bridge Or Station,Chalo Vijayawada; direction UP,3
+vijayawada-lAxQOiLD,APSRTC,14ES,Devi Nagar to Kotturu,Chalo Vijayawada; direction UP,3
+vijayawada-lDoBRBPA,APSRTC,208,Nuzvidu Bus Stand to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-lZQuiobP,APSRTC,55S,Vijayawada Railway Station to Kanuru,Chalo Vijayawada; direction UP,3
+vijayawada-ljKtAlae,APSRTC,145,Ibrahimpatnam Depot to Nidamanuru Godowns,Chalo Vijayawada; direction UP,3
+vijayawada-lokhbQrJ,APSRTC,218,Pnbs to Mylavaram,Chalo Vijayawada; direction UP,3
+vijayawada-lxkKWMYi,APSRTC,252B,Kr Market to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-mADrJKMQ,APSRTC,223M,Kr Market to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-mLBHGfDJ,APSRTC,333,Kr Market to Pamarru Centre,Chalo Vijayawada; direction UP,3
+vijayawada-mOyqhxnB,APSRTC,CT VDPM,City Terminal 6 to Vidhyadharpuram Depot,Chalo Vijayawada; direction UP,3
+vijayawada-mkjHenJs,APSRTC,241T,Vuyyuru to Telaprolu X Road,Chalo Vijayawada; direction UP,3
+vijayawada-mvPoVBAb,APSRTC,144,Autonagar Uc Centre to Kondapalli Ida,Chalo Vijayawada; direction UP,3
+vijayawada-nBHCzBZu,APSRTC,123,Shabad to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-nGTQDdMC,APSRTC,333PB,Pedamuthevi to City Terminal 1,Chalo Vijayawada; direction UP,3
+vijayawada-nVOhrlql,APSRTC,350O,Mylavaram to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-nexSDzIS,APSRTC,116K,Kr Market to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-ngkCmnKI,APSRTC,145,Nidamanuru Godowns to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-nkXzVfMl,APSRTC,145,Nidamanuru Godowns to Kondapalli,Chalo Vijayawada; direction UP,3
+vijayawada-nnttKmIt,APSRTC,14S,Wagon Work Shop Office to Devi Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-nsWZwuks,APSRTC,3D,Loco Shed Vja to Devi Nagar,Chalo Vijayawada; direction DOWN,3
+vijayawada-nwKycSP,APSRTC,1P,Ibrahimpatnam to Poranki,Chalo Vijayawada; direction UP,3
+vijayawada-nwOdkjJ,APSRTC,5,Kabela to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-oGvdieke,APSRTC,3D,Devi Nagar to Vidhyadharpuram Depot,Chalo Vijayawada; direction UP,3
+vijayawada-oQVjKTqD,APSRTC,301,Vijayawada Bus Station to Amaravati,Chalo Vijayawada; direction UP,3
+vijayawada-obFCUpi,APSRTC,79B,Vidhyadharpuram Depot to Nidamanuru Village,Chalo Vijayawada; direction UP,3
+vijayawada-pEDuKcZW,APSRTC,11J,Autonagar Uc Centre to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-pHZVGVNm,APSRTC,201B,Atkuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-pIjZDRWI,APSRTC,16V,Gandhi Bommalu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-pLLtNTwF,APSRTC,23K,Kasaranenivaripalem to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-pQeTZnTa,APSRTC,112A,Mustabad Gandhi Bomma to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-piVLaZNm,APSRTC,201OG,Kr Market to Ogirala,Chalo Vijayawada; direction UP,3
+vijayawada-ppRuhsMZ,APSRTC,14E,Kotturu to Ibrahimpatnam Depot,Chalo Vijayawada; direction UP,3
+vijayawada-qFZFPjoi,APSRTC,212S,Kr Market to Savarigudem,Chalo Vijayawada; direction UP,3
+vijayawada-qHdcDxgS,APSRTC,54,Vijayawada Railway Station to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-qKPDvkpB,APSRTC,252B,Hanuman Junction to City Terminal 2,Chalo Vijayawada; direction UP,3
+vijayawada-qOGNIxOA,APSRTC,77,Kr Market to Nidamanuru Village,Chalo Vijayawada; direction UP,3
+vijayawada-qOQshnGW,APSRTC,209C,Chinaorgirala to Kr Market,Chalo Vijayawada; direction DOWN,3
+vijayawada-qQkAqpLl,APSRTC,150,Kondapalli to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-qQtujSJX,APSRTC,103P,Kankipadu to Priya Pickles,Chalo Vijayawada; direction UP,3
+vijayawada-qVimaaOe,APSRTC,252B,City Terminal 2 to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-qdNkpnGr,APSRTC,309R,Pnbs to Jamalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-qmigbUBr,APSRTC,345,High Court to Vijayawada Bus Station,Chalo Vijayawada; direction UP,3
+vijayawada-rCLLptcy,APSRTC,308,Vissannapeta to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-rEeiAfRN,APSRTC,Government Press-Secret,Government Press to Velagapudi,Chalo Vijayawada; direction UP,3
+vijayawada-rNtRNrbN,APSRTC,188,Gannavaram to Kondapalli,Chalo Vijayawada; direction DOWN,3
+vijayawada-rSbIRDwl,APSRTC,220,Tenneru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-reYOqjIe,APSRTC,3U,Government Press to Urmila Nagar,Chalo Vijayawada; direction DOWN,3
+vijayawada-rmRSSVSF,APSRTC,16RR,Kr Market to Rajarajeswaripeta,Chalo Vijayawada; direction UP,3
+vijayawada-rnccoCFd,APSRTC,14ES,Kotturu to Devi Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-rvPrWWZY,APSRTC,305M,Ramalayam Moguluru Bus Station to Pnbs,Chalo Vijayawada; direction UP,3
+vijayawada-rwMpRmyv,APSRTC,252S,Hanuman Junction to Ibrahimpatnam,Chalo Vijayawada; direction DOWN,3
+vijayawada-sPvncSb,APSRTC,7ST,Pedapulipaka 1 to Vidhyadharpuram,Chalo Vijayawada; direction UP,3
+vijayawada-sqkPwYhd,APSRTC,1G,Ibrahimpatnam to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-srTVldnt,APSRTC,VDPM-HBC,Vidhyadharpuram to Wholesale Market H B Colony,Chalo Vijayawada; direction UP,3
+vijayawada-sxuyiWuZ,APSRTC,116,Vijayawada Railway Station to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-tAGNlgTG,APSRTC,7B,Maseedu Centre to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-tDYjekqA,APSRTC,7B,Kr Market to Maseedu Centre,Chalo Vijayawada; direction UP,3
+vijayawada-tJQYGwEf,APSRTC,123,Kankipadu to Shabad,Chalo Vijayawada; direction UP,3
+vijayawada-tnwTrmcD,APSRTC,23A,Ganguru to Foremen Bunglaw,Chalo Vijayawada; direction UP,3
+vijayawada-toRMjlhK,APSRTC,201B,Kr Market to Atkuru,Chalo Vijayawada; direction UP,3
+vijayawada-tymWCduz,APSRTC,212S,Savarigudem to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-uBvrvEsB,APSRTC,203K,Kr Market to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-uDOZnDHp,APSRTC,201C,Pedda Avutapalli to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-uFrSvLiu,APSRTC,10S,Vijayawada Railway Station to STBL Colony,Chalo Vijayawada; direction UP,3
+vijayawada-uPrZuRFh,APSRTC,241K,Hanuman Junction to Kankipadu,Chalo Vijayawada; direction UP,3
+vijayawada-uXItYfJZ,APSRTC,23A,Foremen Bunglaw to Ganguru,Chalo Vijayawada; direction UP,3
+vijayawada-uYWhbsNE,APSRTC,145,Nidamanuru Godowns to Pinapaka,Chalo Vijayawada; direction UP,3
+vijayawada-uoTQGzVm,APSRTC,116M,City Terminal 2 to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-usnspKOo,APSRTC,31T,Pedapulipaka 1 to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction DOWN,3
+vijayawada-uxuXZEcN,APSRTC,55,Kr Market to Kanuru,Chalo Vijayawada; direction UP,3
+vijayawada-vIBlCjQI,APSRTC,100,City Terminal 3 to City Terminal 3,Chalo Vijayawada; direction UP,3
+vijayawada-vcSkdlOQ,APSRTC,103L,Vijayawada Railway Station to Godawarulakulu,Chalo Vijayawada; direction UP,3
+vijayawada-vdxSGERc,APSRTC,11J,Jnnurm Colony Vijayawada to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-vfuKzSQq,APSRTC,31J,Jnnurm Colony Vijayawada to Autonagar Kata,Chalo Vijayawada; direction UP,3
+vijayawada-vkuydPKL,APSRTC,1G,Kankipadu to Surayapalem,Chalo Vijayawada; direction UP,3
+vijayawada-vliVQyCT,APSRTC,209,Vuyyuru to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-vmphlXxu,APSRTC,Secret-Jnnurmcol,Velagapudi to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction DOWN,3
+vijayawada-vnksAdmm,APSRTC,10V,Vanukuru Panchayat to Priya Pickles,Chalo Vijayawada; direction UP,3
+vijayawada-wHeolkIW,APSRTC,1S,City Terminal 7 to Jamalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-wXVcyTac,APSRTC,333P,Pedamuthevi to City Terminal 1,Chalo Vijayawada; direction UP,3
+vijayawada-wmYQcaBl,APSRTC,31T,Jnnurm Colony Vijayawada to Pedapulipaka 1,Chalo Vijayawada; direction UP,3
+vijayawada-wphsFgpo,APSRTC,5U,Autonagar Uc Centre to Urmila Nagar,Chalo Vijayawada; direction UP,3
+vijayawada-wsYBoVzI,APSRTC,1G,Ibrahimpatnam to Gollapudi Centre,Chalo Vijayawada; direction UP,3
+vijayawada-xGsufqyB,APSRTC,333P,Pedamuthevi to Vijayawada Railway Station,Chalo Vijayawada; direction DOWN,3
+vijayawada-xHSURunh,APSRTC,5HG,Autonagar Uc Centre to Wholesale Market H B Colony,Chalo Vijayawada; direction UP,3
+vijayawada-xTTzwqme,APSRTC,241T,Telaprolu X Road to Vuyyuru,Chalo Vijayawada; direction UP,3
+vijayawada-xbFzRpvT,APSRTC,1P,Poranki to C Colony,Chalo Vijayawada; direction UP,3
+vijayawada-xdjzDTHq,APSRTC,212,Kr Market to Chikkavaram,Chalo Vijayawada; direction UP,3
+vijayawada-xnkjWxXh,APSRTC,144,Autonagar Uc Centre to Kondapalli,Chalo Vijayawada; direction UP,3
+vijayawada-xxHkwKQn,APSRTC,48N,Autonagar Uc Centre to Mangalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-yCPCqBeC,APSRTC,252B,Ibrahimpatnam to Hanuman Junction,Chalo Vijayawada; direction UP,3
+vijayawada-yFdxeFsE,APSRTC,144,Kondapalli Bridge Or Station to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-yGLQliZ,APSRTC,10,Kr Market to Penamaluru,Chalo Vijayawada; direction UP,3
+vijayawada-yPRozUf,APSRTC,1P,Poranki to Ibrahimpatnam,Chalo Vijayawada; direction UP,3
+vijayawada-yUGARzpR,APSRTC,257,Kr Market to Ogirala V,Chalo Vijayawada; direction UP,3
+vijayawada-yWJuwAbY,APSRTC,222P,Pedasanagallu to Kr Market,Chalo Vijayawada; direction UP,3
+vijayawada-ygQmrXLy,APSRTC,121,Madduru to Vijayawada Railway Station,Chalo Vijayawada; direction UP,3
+vijayawada-ygfbCNIC,APSRTC,188,Kondapalli to Gannavaram,Chalo Vijayawada; direction UP,3
+vijayawada-yjqSbAWk,APSRTC,11,Autonagar Uc Centre to Jnnurm Colony Vijayawada,Chalo Vijayawada; direction UP,3
+vijayawada-yqpYdyCc,APSRTC,308,Pnbs to Vissannapeta,Chalo Vijayawada; direction UP,3
+vijayawada-yzVqTRZS,APSRTC,145,Nidamanuru Godowns to Ibrahimpatnam Depot,Chalo Vijayawada; direction UP,3
+vijayawada-zQIcuznz,APSRTC,103,Kr Market to Kankipadu,Chalo Vijayawada; direction DOWN,3
+vijayawada-zRYZqaLD,APSRTC,49MZ,Zonal Work Shop to Mangalapuram,Chalo Vijayawada; direction UP,3
+vijayawada-zTIrGxKt,APSRTC,252S,Hanuman Junction to City Terminal 2,Chalo Vijayawada; direction UP,3
+vijayawada-zrxqzgux,APSRTC,144,Gudem Madhavaram to City Terminal 7,Chalo Vijayawada; direction UP,3
+vijayawada-zuldUyVT,APSRTC,5SG,Vijayawada Railway Station to Autonagar Uc Centre,Chalo Vijayawada; direction UP,3
+vijayawada-zvFCQpID,APSRTC,222A,Kr Market to Ameenapuram,Chalo Vijayawada; direction UP,3

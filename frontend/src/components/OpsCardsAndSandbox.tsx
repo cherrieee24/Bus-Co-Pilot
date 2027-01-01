@@ -1,16 +1,20 @@
 import { useEffect, useState } from 'react';
 import {
   AlertTriangle,
+  Clock,
   Droplet,
   Fuel,
+  MapPin,
   Route as RouteIcon,
   Sliders,
+  Users,
   Wrench,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import {
   useBusOil,
   useBusOps,
+  useBusSynced,
   useFleetOpsSummary,
   useLogOilChange,
   useOpsWhatIf,
@@ -358,6 +362,7 @@ export function FleetOpsWatchlists() {
         )}
       </Card>
 
+      {/* Oil change due soon */}
       <Card className="p-4 space-y-3">
         <div className="flex items-center gap-2">
           <Wrench className="w-4 h-4 text-sky-600" aria-hidden="true" />
@@ -388,5 +393,145 @@ export function FleetOpsWatchlists() {
         )}
       </Card>
     </div>
+  );
+}
+
+/**
+ * Unified GTFS route, stops, trips, live passenger load & ML traffic-aware timing card
+ * synced directly with the Routes module (e.g. BUS-032 -> 301 Amaravati to Vijayawada).
+ */
+export function BusSyncedRouteCard({ busId }: { busId: string }) {
+  const [depHour, setDepHour] = useState(15);
+  const [weekend, setWeekend] = useState(false);
+  const syncedQuery = useBusSynced(busId, depHour, weekend);
+  const s = syncedQuery.data;
+  if (!s) return null;
+
+  return (
+    <Card className="p-5 space-y-4 no-print">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="space-y-0.5">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">
+            <MapPin className="w-4 h-4" aria-hidden="true" />
+            <span>Synced GTFS Route &amp; Traffic Timing</span>
+          </div>
+          <h2 className="text-lg font-bold text-primary dark:text-slate-100">
+            Route {s.gtfs_short_name} — {s.gtfs_long_name}
+          </h2>
+          <p className="text-xs text-slate-600 dark:text-slate-400">
+            {s.all_stops_count} stops · {s.bus_daily_trips} trips/day for {s.bus_id} ·{' '}
+            {s.route_total_trips} scheduled GTFS trips · {s.length_km.toFixed(1)} km one-way ·
+            First departure {s.first_departure_time}
+          </p>
+        </div>
+
+        <Link
+          to={`/routes?gtfs=${encodeURIComponent(s.gtfs_route_id)}`}
+          className="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold hover:opacity-90 shrink-0"
+        >
+          View on Routes map
+        </Link>
+      </div>
+
+      {/* Afternoon 3 PM vs Evening 5-8 PM Rush Comparison */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+        <div className="rounded-lg border border-emerald-200 dark:border-emerald-800 bg-emerald-50/70 dark:bg-emerald-950/30 p-3">
+          <div className="font-semibold text-emerald-800 dark:text-emerald-200 flex items-center gap-1">
+            <Clock className="w-3.5 h-3.5" aria-hidden="true" />
+            Afternoon 3:00 PM
+          </div>
+          <div className="text-xl font-bold tabular-nums mt-1">
+            {s.compare_3pm.predicted_duration_min} min
+          </div>
+          <div className="text-[11px] text-slate-600 dark:text-slate-400">
+            {s.compare_3pm.avg_speed_kmph} km/h · {s.compare_3pm.traffic_level}
+          </div>
+        </div>
+
+        <div className="rounded-lg border border-red-200 dark:border-red-800 bg-red-50/70 dark:bg-red-950/30 p-3">
+          <div className="font-semibold text-red-800 dark:text-red-200 flex items-center gap-1">
+            <Clock className="w-3.5 h-3.5" aria-hidden="true" />
+            Evening Rush 6:00 PM
+          </div>
+          <div className="text-xl font-bold tabular-nums mt-1">
+            {s.compare_6pm.predicted_duration_min} min
+          </div>
+          <div className="text-[11px] text-slate-600 dark:text-slate-400">
+            {s.compare_6pm.avg_speed_kmph} km/h · +{s.compare_6pm.traffic_delay_min} min delay
+          </div>
+        </div>
+
+        <div className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-3">
+          <div className="font-semibold flex items-center gap-1">
+            <Users className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
+            Live Passengers ({String(depHour).padStart(2, '0')}:00)
+          </div>
+          <div className="text-xl font-bold tabular-nums mt-1">
+            {s.live_passengers.peak_occupancy} / {s.seats}
+          </div>
+          <div className="text-[11px] text-slate-600 dark:text-slate-400">
+            {s.live_passengers.crowding} ({s.live_passengers.peak_load_pct.toFixed(0)}%)
+          </div>
+        </div>
+      </div>
+
+      {/* Interactive departure-hour selector */}
+      <div className="flex flex-wrap items-center gap-4 text-xs">
+        <label className="flex-1 min-w-[200px] space-y-1">
+          <div className="flex justify-between">
+            <span className="font-semibold">Check trip time at departure hour</span>
+            <span className="font-bold tabular-nums">
+              {String(depHour).padStart(2, '0')}:00 → {s.traffic.predicted_duration_min} min (
+              {s.traffic.traffic_level})
+            </span>
+          </div>
+          <input
+            type="range"
+            min={5}
+            max={23}
+            value={depHour}
+            onChange={(e) => setDepHour(Number(e.target.value))}
+            className="w-full accent-primary"
+          />
+        </label>
+        <div className="inline-flex rounded-lg border border-slate-300 dark:border-slate-700 overflow-hidden">
+          <button
+            type="button"
+            onClick={() => setWeekend(false)}
+            className={`px-3 py-1.5 font-semibold ${!weekend ? 'bg-primary text-white' : ''}`}
+          >
+            Weekday
+          </button>
+          <button
+            type="button"
+            onClick={() => setWeekend(true)}
+            className={`px-3 py-1.5 font-semibold ${weekend ? 'bg-primary text-white' : ''}`}
+          >
+            Weekend
+          </button>
+        </div>
+      </div>
+
+      <p className="text-xs text-slate-600 dark:text-slate-400">{s.traffic.reason}</p>
+
+      {/* Stops preview */}
+      {s.stops_preview.length > 0 && (
+        <div className="space-y-1">
+          <div className="text-[11px] font-bold uppercase text-slate-500">
+            Key Stops ({s.all_stops_count} total)
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {s.stops_preview.map((st, idx) => (
+              <span
+                key={`${st.stop_id}-${idx}`}
+                className="px-2 py-0.5 rounded-full text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700"
+              >
+                {st.stop_name}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+    </Card>
   );
 }

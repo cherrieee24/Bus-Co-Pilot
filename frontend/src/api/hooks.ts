@@ -236,3 +236,50 @@ export function useOpsModelReports() {
     queryFn: apiClient.getOpsModelReports,
   });
 }
+
+export function useGtfsSummary() {
+  return useQuery({
+    queryKey: ['gtfs-summary'],
+    queryFn: apiClient.getGtfsSummary,
+  });
+}
+
+export function useGtfsRoutes(search = '', limit = 400) {
+  return useQuery({
+    queryKey: ['gtfs-routes', search, limit],
+    queryFn: () => apiClient.getGtfsRoutes(search, limit),
+    staleTime: 120_000,
+    placeholderData: (prev) => prev,
+  });
+}
+
+export function useGtfsRouteDetail(routeId?: string | null, hour = 15, weekend = false) {
+  return useQuery({
+    queryKey: ['gtfs-route-detail', routeId, hour, weekend],
+    queryFn: () => apiClient.getGtfsRouteDetail(routeId!, hour, weekend),
+    enabled: Boolean(routeId),
+    placeholderData: (prev) => prev,
+  });
+}
+
+export function useBusSynced(busId?: string, hour = 15, weekend = false) {
+  return useQuery({
+    queryKey: ['bus-synced', busId, hour, weekend],
+    queryFn: () => apiClient.getBusSynced(busId!, hour, weekend),
+    enabled: Boolean(busId),
+    placeholderData: (prev) => prev,
+  });
+}
+
+export function useLivePassengers(params?: {
+  hour?: number;
+  minute?: number;
+  weekend?: boolean;
+}) {
+  return useQuery({
+    queryKey: ['live-passengers', params ?? 'now'],
+    queryFn: () => apiClient.getLivePassengers(params),
+    refetchInterval: 30_000,
+    placeholderData: (prev) => prev,
+  });
+}

@@ -35,7 +35,11 @@ import { ErrorState } from '../components/ErrorState';
 import { RiskBadge } from '../components/RiskBadge';
 import { RiskGauge } from '../components/RiskGauge';
 import { Skeleton, SkeletonCard } from '../components/Skeleton';
-import { BusOpsCards, OpsWhatIfSandbox } from '../components/OpsCardsAndSandbox';
+import {
+  BusOpsCards,
+  BusSyncedRouteCard,
+  OpsWhatIfSandbox,
+} from '../components/OpsCardsAndSandbox';
 import { TyreAndSandboxSection } from '../components/TyreAndSandboxSection';
 import { useSelectedDay } from '../context/DayContext';
 import { mapReasonToZone } from '../lib/componentMap';
@@ -443,7 +447,8 @@ export function BusDetailPage() {
         </Card>
 
         {/* 5) Tyre 6-chip card + history + sandbox */}
-        <BusOpsCards busId={busId!} />
+        <BusSyncedRouteCard busId={busId!} />
+      <BusOpsCards busId={busId!} />
       <OpsWhatIfSandbox busId={busId!} />
       <TyreAndSandboxSection busId={busId!} activeDay={activeDayPoint.day} />
 

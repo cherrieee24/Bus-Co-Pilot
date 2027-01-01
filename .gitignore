@@ -5,3 +5,7 @@
 frontend/node_modules/
 frontend/dist/
 backups/
+outputs/*.db-wal
+outputs/*.db-shm
+.DS_Store
+Thumbs.db

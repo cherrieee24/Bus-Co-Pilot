@@ -1,24 +1,26 @@
 import { createContext, useContext, useState, type ReactNode } from 'react';
 
 /**
- * Prototype role selector stored in React context + localStorage.
- * NOTE: There is NO real login or authentication here.
- * A production deployment must implement proper authentication and RBAC.
+ * Role and active-bus selector stored in React context + localStorage.
+ * Allows Drivers to pick which bus they are operating without login.
  */
 export type UserRole = 'driver' | 'mechanic' | 'manager' | 'route_planner';
 
 interface RoleContextValue {
   role: UserRole | null;
   setRole: (role: UserRole | null) => void;
+  selectedBusId: string | null;
+  setSelectedBusId: (busId: string | null) => void;
 }
 
-const STORAGE_KEY = 'fleet-user-role';
+const ROLE_KEY = 'fleet-user-role';
+const BUS_KEY = 'fleet-driver-bus-id';
 
 const RoleContext = createContext<RoleContextValue | null>(null);
 
 export function RoleProvider({ children }: { children: ReactNode }) {
   const [role, setRoleState] = useState<UserRole | null>(() => {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
+    const saved = window.localStorage.getItem(ROLE_KEY);
     if (
       saved === 'driver' ||
       saved === 'mechanic' ||
@@ -30,16 +32,33 @@ export function RoleProvider({ children }: { children: ReactNode }) {
     return null;
   });
 
+  const [selectedBusId, setSelectedBusIdState] = useState<string | null>(() => {
+    return window.localStorage.getItem(BUS_KEY);
+  });
+
   const setRole = (next: UserRole | null) => {
     setRoleState(next);
     if (next) {
-      window.localStorage.setItem(STORAGE_KEY, next);
+      window.localStorage.setItem(ROLE_KEY, next);
     } else {
-      window.localStorage.removeItem(STORAGE_KEY);
+      window.localStorage.removeItem(ROLE_KEY);
     }
   };
 
-  return <RoleContext.Provider value={{ role, setRole }}>{children}</RoleContext.Provider>;
+  const setSelectedBusId = (busId: string | null) => {
+    setSelectedBusIdState(busId);
+    if (busId) {
+      window.localStorage.setItem(BUS_KEY, busId);
+    } else {
+      window.localStorage.removeItem(BUS_KEY);
+    }
+  };
+
+  return (
+    <RoleContext.Provider value={{ role, setRole, selectedBusId, setSelectedBusId }}>
+      {children}
+    </RoleContext.Provider>
+  );
 }
 
 export function useRole(): RoleContextValue {

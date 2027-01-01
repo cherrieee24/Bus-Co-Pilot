@@ -29,7 +29,7 @@ export interface Translations {
 const EN: Translations = {
   skipToMain: 'Skip to main content',
   appTitle: 'Bus Co-Pilot',
-  appSubtitle: 'Fleet Health & Routes Decision Support',
+  appSubtitle: 'Public Bus Fleet Health & Route Rationalisation Co-Pilot',
   amberBanner: 'Bus Co-Pilot · Fleet Health & Routes Decision Support',
   navOverview: 'Overview',
   navBuses: 'Buses',
@@ -57,7 +57,7 @@ const EN: Translations = {
 const TE: Translations = {
   skipToMain: 'ప్రధాన విషయానికి వెళ్లండి', // needs native-speaker review
   appTitle: 'బస్ కో-పైలట్', // needs native-speaker review
-  appSubtitle: 'ఫ్లీట్ హెల్త్ & రూట్స్ నిర్ణయ సహాయం', // needs native-speaker review
+  appSubtitle: 'పబ్లిక్ బస్ ఫ్లీట్ హెల్త్ & రూట్ రేషనలైజేషన్ కో-పైలట్', // needs native-speaker review
   amberBanner: 'బస్ కో-పైలట్ · ఫ్లీట్ హెల్త్ & రూట్స్ నిర్ణయ సహాయం', // needs native-speaker review
   navOverview: 'అవలోకనం', // needs native-speaker review
   navBuses: 'బస్సులు', // needs native-speaker review

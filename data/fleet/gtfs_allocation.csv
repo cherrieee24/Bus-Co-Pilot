@@ -1,0 +1,61 @@
+bus_id,osm_route_id,gtfs_route_id,gtfs_short_name,gtfs_long_name,stops_count,length_km,route_total_trips,bus_daily_trips,first_departure_time,seats,depot
+BUS-001,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,06:00,52,PNBS Depot
+BUS-002,16RR,vijayawada-rmRSSVSF,16RR,Kr Market to Rajarajeswaripeta,16,7.57,56,10,05:00,44,Autonagar Depot
+BUS-003,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,08:45,40,Vijayawada Central
+BUS-004,GNT,vijayawada-oQVjKTqD,301,Vijayawada Bus Station to Amaravati,42,58.12,16,4,04:30,55,PNBS Depot
+BUS-005,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,17:50,52,Autonagar Depot
+BUS-006,16RR,vijayawada-HQadxvDO,3,Government Press to Sitara,25,10.32,110,10,04:55,44,Vijayawada Central
+BUS-007,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,09:00,40,PNBS Depot
+BUS-008,GNT,vijayawada-QlAVtvVw,239,Kr Market to Kanasanapalli,30,25.69,3,6,06:35,55,Autonagar Depot
+BUS-009,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:00,52,Vijayawada Central
+BUS-010,16RR,vijayawada-BKItXwcJ,203C,Kr Market to Proddutur Village,44,27.49,3,6,05:25,44,PNBS Depot
+BUS-011,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,09:40,40,Autonagar Depot
+BUS-012,GNT,vijayawada-yGLQliZ,10,Kr Market to Penamaluru,36,17.21,93,10,04:40,55,Vijayawada Central
+BUS-013,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:30,52,PNBS Depot
+BUS-014,16RR,vijayawada-XlKqNcgY,47V,Vijayawada Railway Station to Mangalagiri,22,20.63,56,6,05:59,44,Autonagar Depot
+BUS-015,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,10:00,40,Vijayawada Central
+BUS-016,GNT,vijayawada-uxuXZEcN,55,Kr Market to Kanuru,32,13.39,48,10,04:25,55,PNBS Depot
+BUS-017,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:50,52,Autonagar Depot
+BUS-018,16RR,vijayawada-cLeHglOV,16V,Kr Market to Gandhi Bommalu,20,10.31,41,10,05:30,44,Vijayawada Central
+BUS-019,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,11:10,40,PNBS Depot
+BUS-020,GNT,vijayawada-yPRozUf,1P,Poranki to Ibrahimpatnam,52,27.97,37,6,04:35,55,Autonagar Depot
+BUS-021,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,20:20,52,Vijayawada Central
+BUS-022,16RR,vijayawada-rmRSSVSF,16RR,Kr Market to Rajarajeswaripeta,16,7.57,56,10,05:28,44,PNBS Depot
+BUS-023,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,12:00,40,Autonagar Depot
+BUS-024,GNT,vijayawada-oQVjKTqD,301,Vijayawada Bus Station to Amaravati,42,58.12,16,4,05:20,55,Vijayawada Central
+BUS-025,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,06:00,52,PNBS Depot
+BUS-026,16RR,vijayawada-HQadxvDO,3,Government Press to Sitara,25,10.32,110,10,05:27,44,Autonagar Depot
+BUS-027,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,12:20,40,Vijayawada Central
+BUS-028,GNT,vijayawada-QlAVtvVw,239,Kr Market to Kanasanapalli,30,25.69,3,6,17:05,55,PNBS Depot
+BUS-029,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,17:50,52,Autonagar Depot
+BUS-030,16RR,vijayawada-BKItXwcJ,203C,Kr Market to Proddutur Village,44,27.49,3,6,06:35,44,Vijayawada Central
+BUS-031,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,13:00,40,PNBS Depot
+BUS-032,GNT,vijayawada-oQVjKTqD,301,Vijayawada Bus Station to Amaravati,42,58.12,16,4,06:15,55,Autonagar Depot
+BUS-033,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:00,52,Vijayawada Central
+BUS-034,16RR,vijayawada-XlKqNcgY,47V,Vijayawada Railway Station to Mangalagiri,22,20.63,56,6,06:15,44,PNBS Depot
+BUS-035,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,14:15,40,Autonagar Depot
+BUS-036,GNT,vijayawada-uxuXZEcN,55,Kr Market to Kanuru,32,13.39,48,10,06:00,55,Vijayawada Central
+BUS-037,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:30,52,PNBS Depot
+BUS-038,16RR,vijayawada-cLeHglOV,16V,Kr Market to Gandhi Bommalu,20,10.31,41,10,05:50,44,Autonagar Depot
+BUS-039,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,15:15,40,Vijayawada Central
+BUS-040,GNT,vijayawada-yPRozUf,1P,Poranki to Ibrahimpatnam,52,27.97,37,6,06:05,55,PNBS Depot
+BUS-041,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:50,52,Autonagar Depot
+BUS-042,16RR,vijayawada-rmRSSVSF,16RR,Kr Market to Rajarajeswaripeta,16,7.57,56,10,05:56,44,Vijayawada Central
+BUS-043,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,15:30,40,PNBS Depot
+BUS-044,GNT,vijayawada-oQVjKTqD,301,Vijayawada Bus Station to Amaravati,42,58.12,16,4,07:15,55,Autonagar Depot
+BUS-045,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,20:20,52,Vijayawada Central
+BUS-046,16RR,vijayawada-HQadxvDO,3,Government Press to Sitara,25,10.32,110,10,05:55,44,PNBS Depot
+BUS-047,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,16:00,40,Autonagar Depot
+BUS-048,GNT,vijayawada-QlAVtvVw,239,Kr Market to Kanasanapalli,30,25.69,3,6,21:45,55,Vijayawada Central
+BUS-049,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,06:00,52,PNBS Depot
+BUS-050,16RR,vijayawada-BKItXwcJ,203C,Kr Market to Proddutur Village,44,27.49,3,6,07:50,44,Autonagar Depot
+BUS-051,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,16:25,40,Vijayawada Central
+BUS-052,GNT,vijayawada-yGLQliZ,10,Kr Market to Penamaluru,36,17.21,93,10,05:12,55,PNBS Depot
+BUS-053,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,17:50,52,Autonagar Depot
+BUS-054,16RR,vijayawada-XlKqNcgY,47V,Vijayawada Railway Station to Mangalagiri,22,20.63,56,6,06:31,44,Vijayawada Central
+BUS-055,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,16:55,40,PNBS Depot
+BUS-056,GNT,vijayawada-uxuXZEcN,55,Kr Market to Kanuru,32,13.39,48,10,06:17,55,Autonagar Depot
+BUS-057,5G,vijayawada-VyOznoq,5G,Kr Market to Autonagar Uc Centre,24,9.05,6,10,19:00,52,Vijayawada Central
+BUS-058,16RR,vijayawada-cLeHglOV,16V,Kr Market to Gandhi Bommalu,20,10.31,41,10,06:10,44,PNBS Depot
+BUS-059,345,vijayawada-UJVsfsTc,345,Vijayawada Bus Station to High Court,21,28.93,17,6,17:55,40,Autonagar Depot
+BUS-060,GNT,vijayawada-yPRozUf,1P,Poranki to Ibrahimpatnam,52,27.97,37,6,06:20,55,Vijayawada Central
