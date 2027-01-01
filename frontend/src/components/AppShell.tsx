@@ -136,10 +136,13 @@ export function AppShell() {
       label: p.navFleetHealth,
       icon: Wrench,
       roles: ['mechanic', 'manager', 'route_planner'],
-      children: [
-        { to: '/overview', label: p.navBusesToCheck, icon: LayoutDashboard },
-        { to: '/buses', label: p.navAllBuses, icon: Bus },
-      ],
+      children:
+        role === 'mechanic'
+          ? [{ to: '/overview', label: p.navBusesToCheck, icon: LayoutDashboard }]
+          : [
+              { to: '/overview', label: p.navBusesToCheck, icon: LayoutDashboard },
+              { to: '/buses', label: p.navAllBuses, icon: Bus },
+            ],
     },
     {
       id: 'routes',

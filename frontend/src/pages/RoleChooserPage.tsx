@@ -144,7 +144,7 @@ export function RoleChooserPage() {
           {p.chooseRoleTitle}
         </h1>
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-          Pick your role to continue.
+          {p.chooseRoleSubtitle}
         </p>
       </div>
 

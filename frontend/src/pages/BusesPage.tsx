@@ -9,8 +9,18 @@ import { ErrorState } from '../components/ErrorState';
 import { RiskBadge } from '../components/RiskBadge';
 import { Skeleton, SkeletonCard } from '../components/Skeleton';
 import { useSelectedDay } from '../context/DayContext';
+import { useRole } from '../context/RoleContext';
 import { formatDelta, formatScore } from '../lib/format';
 import type { FleetRiskItem, RiskBand } from '../types';
+
+function needsMechanicAttention(item: FleetRiskItem): boolean {
+  return (
+    item.risk_band === 'High' ||
+    item.risk_band === 'Medium' ||
+    item.tyre_alert_level === 'critical' ||
+    item.tyre_alert_level === 'watch'
+  );
+}
 
 const SPARK_COLORS: Record<RiskBand, string> = {
   High: '#ef4444',
@@ -51,6 +61,19 @@ function BusSparklineCard({ item }: { item: FleetRiskItem }) {
           </div>
         )}
 
+        {(item.tyre_alert_level === 'critical' || item.tyre_alert_level === 'watch') && (
+          <div
+            className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold border ${
+              item.tyre_alert_level === 'critical'
+                ? 'bg-red-50 border-red-300 text-risk-high dark:bg-red-950/30 dark:border-red-800 dark:text-red-200'
+                : 'bg-amber-50 border-amber-300 text-risk-medium dark:bg-amber-950/30 dark:border-amber-800 dark:text-amber-200'
+            }`}
+          >
+            Tyre {item.tyre_alert_level === 'critical' ? 'Critical' : 'Watch'}:{' '}
+            {item.tyre_message || 'Low tyre pressure detected'}
+          </div>
+        )}
+
         <div
           className="h-14 w-full"
           role="img"
@@ -86,8 +109,10 @@ function BusSparklineCard({ item }: { item: FleetRiskItem }) {
 }
 
 export function BusesPage() {
+  const { role } = useRole();
   const { selectedDay } = useSelectedDay();
   const [search, setSearch] = useState('');
+  const isMechanic = role === 'mechanic';
 
   const riskQuery = useFleetRisk({
     day: selectedDay,
@@ -115,16 +140,20 @@ export function BusesPage() {
     );
   }
 
-  const items = riskQuery.data?.items ?? [];
+  const rawItems = riskQuery.data?.items ?? [];
+  const items = isMechanic ? rawItems.filter(needsMechanicAttention) : rawItems;
 
   return (
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
-          <h1 className="text-xl font-bold tracking-tight">Fleet Buses</h1>
+          <h1 className="text-xl font-bold tracking-tight">
+            {isMechanic ? 'Buses Needing Attention' : 'Fleet Buses'}
+          </h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Searchable grid of all {items.length} scored buses with risk-history sparklines (Day{' '}
-            {selectedDay})
+            {isMechanic
+              ? `Showing ${items.length} buses with engine risk or any tyre pressure alert (Day ${selectedDay}). Healthy buses are hidden.`
+              : `Searchable grid of all ${items.length} scored buses with risk-history sparklines (Day ${selectedDay})`}
           </p>
         </div>
 

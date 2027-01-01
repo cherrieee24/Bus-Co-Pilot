@@ -24,8 +24,18 @@ import { RiskBadge } from '../components/RiskBadge';
 import { Skeleton, SkeletonCard } from '../components/Skeleton';
 import { StatCard } from '../components/StatCard';
 import { useSelectedDay } from '../context/DayContext';
+import { useRole } from '../context/RoleContext';
 import { formatDelta, formatScore } from '../lib/format';
-import type { RiskBand } from '../types';
+import type { FleetRiskItem, RiskBand } from '../types';
+
+function needsMechanicAttention(item: FleetRiskItem): boolean {
+  return (
+    item.risk_band === 'High' ||
+    item.risk_band === 'Medium' ||
+    item.tyre_alert_level === 'critical' ||
+    item.tyre_alert_level === 'watch'
+  );
+}
 
 type SortField = 'bus_id' | 'risk_score' | 'risk_band' | 'delta';
 type BandFilter = 'All' | RiskBand;
@@ -73,7 +83,9 @@ function TrendIndicator({ delta }: { delta: number | null }) {
 
 export function OverviewPage() {
   const navigate = useNavigate();
+  const { role } = useRole();
   const { selectedDay } = useSelectedDay();
+  const isMechanic = role === 'mechanic';
   const [bandFilter, setBandFilter] = useState<BandFilter>('All');
   const [search, setSearch] = useState('');
   const [sortField, setSortField] = useState<SortField>('risk_score');
@@ -145,7 +157,8 @@ export function OverviewPage() {
     { name: 'Low', value: summary.band_counts.Low },
   ];
 
-  const rows = riskQuery.data?.items ?? [];
+  const rawRows = riskQuery.data?.items ?? [];
+  const rows = isMechanic ? rawRows.filter(needsMechanicAttention) : rawRows;
   const exportUrl = apiClient.getFleetExportUrl(
     selectedDay,
     bandFilter === 'All' ? undefined : bandFilter
@@ -221,10 +234,14 @@ export function OverviewPage() {
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
               <div>
                 <h2 className="text-base font-bold">
-                  Buses to check today
+                  {isMechanic
+                    ? `Buses needing your attention (${rows.length})`
+                    : 'Buses to check today'}
                 </h2>
                 <p className="text-xs text-slate-600 dark:text-slate-400">
-                  Click any row (or press Enter) to see this bus&apos;s usual level and job card
+                  {isMechanic
+                    ? 'Showing only High/Medium risk buses and any bus with a tyre pressure alert (even small watch alerts). Healthy buses are hidden.'
+                    : "Click any row (or press Enter) to see this bus's usual level and job card"}
                 </p>
               </div>
               <div className="relative">

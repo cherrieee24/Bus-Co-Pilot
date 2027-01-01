@@ -302,11 +302,15 @@ def _tyre_alert_for_bus(store: DataStore, bus_id: str, day: int) -> tuple[str, s
     critical_msgs: list[str] = []
     watch_msgs: list[str] = []
 
-    # Check condition history: "Inspect before reuse" MUST rank as critical
+    # Check condition history strictly up to the selected day (no future leak)
     if not store.tyre_history_df.empty:
         h_sub = store.tyre_history_df.loc[
             (store.tyre_history_df["bus_id"] == bus_id)
             & (store.tyre_history_df["flag"] == "Inspect before reuse")
+            & (
+                store.tyre_history_df["last_event_day"].isna()
+                | (store.tyre_history_df["last_event_day"] <= day)
+            )
         ]
         for row in h_sub.itertuples(index=False):
             critical_msgs.append(f"Inspect before reuse: {row.message}")

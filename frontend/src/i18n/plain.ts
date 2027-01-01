@@ -13,8 +13,8 @@ export const PLAIN_EN = {
   moduleFleetHealthDesc: 'Bus readiness, engine risk, tyres, diesel, oil changes, and job cards.',
 
   // Roles
-  chooseRoleTitle: 'Who are you today?',
-  chooseRoleSubtitle: 'Pick a module above or choose your role below.',
+  chooseRoleTitle: 'Welcome',
+  chooseRoleSubtitle: 'Select your role to continue.',
   prototypeNoLoginNote: '',
   roleDriver: 'Driver',
   roleDriverDesc: 'Report a puncture, engine issue, or roadside problem in a few taps.',
@@ -93,8 +93,8 @@ export const PLAIN_TE: typeof PLAIN_EN = {
   moduleFleetHealthDesc: 'బస్సు ఆరోగ్యం, ఇంజిన్ రిస్క్, టైర్లు, డీజిల్, ఆయిల్ మార్పు మరియు జాబ్ కార్డులు.', // needs native-speaker review
 
   // Roles
-  chooseRoleTitle: 'ఈరోజు మీరు ఎవరు?', // needs native-speaker review
-  chooseRoleSubtitle: 'పైన ఉన్న మాడ్యూల్ ఎంచుకోండి లేదా మీ పాత్రను ఎంచుకోండి.', // needs native-speaker review
+  chooseRoleTitle: 'స్వాగతం', // needs native-speaker review
+  chooseRoleSubtitle: 'కొనసాగడానికి మీ పాత్రను ఎంచుకోండి.', // needs native-speaker review
   prototypeNoLoginNote: '',
   roleDriver: 'డ్రైవర్', // needs native-speaker review
   roleDriverDesc: 'టైర్ పంక్చర్, ఇంజిన్ సమస్య లేదా రోడ్డుపై సమస్యను త్వరగా నివేదించండి.', // needs native-speaker review
